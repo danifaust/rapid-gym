@@ -11,7 +11,8 @@ from urllib.request import Request, urlopen
 
 PACKAGE = "com.danifoust.rapidgym"
 HOST = "https://androidpublisher.googleapis.com"
-EDITS = f"/androidpublisher/v3/applications/{PACKAGE}/edits"
+APPLICATION = f"/androidpublisher/v3/applications/{PACKAGE}"
+EDITS = f"{APPLICATION}/edits"
 
 
 class PlayError(Exception):
@@ -44,6 +45,20 @@ def play_request(token, method, path, *, payload=None, bundle=None):
         raise PlayError(f"Google Play returned HTTP {error.code}. {detail}".strip()) from error
     except (URLError, TimeoutError, ConnectionError) as error:
         raise PlayError(f"Connection failed during {method} to Google Play. Check the Play Console before retrying.") from error
+
+
+def check_access(token):
+    response = play_request(token, "GET", f"{APPLICATION}/tracks/internal/releases")
+    codes = {
+        int(artifact["versionCode"])
+        for release in response.get("releases", [])
+        for artifact in release.get("activeArtifacts", [])
+    }
+    print(f"Google Play read access verified for {PACKAGE} internal testing.")
+    if codes:
+        print("Version codes on the track: " + ", ".join(map(str, sorted(codes))))
+    else:
+        print("The track has no releases with active artifacts.")
 
 
 def publish(token, bundle_path, notes):
@@ -81,18 +96,23 @@ def publish(token, bundle_path, notes):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("bundle", type=Path)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("bundle", type=Path, nargs="?")
+    mode.add_argument("--check-access", action="store_true", help="Read the internal track without uploading.")
     args = parser.parse_args()
     token = os.environ.get("PLAY_API_ACCESS_TOKEN")
     if not token:
         parser.error("PLAY_API_ACCESS_TOKEN is required.")
-    if not args.bundle.is_file():
-        parser.error("The signed bundle was not found.")
-    notes = os.environ.get("PLAY_RELEASE_NOTES", "").strip()
-    if len(notes) > 500:
-        parser.error("Release notes must have at most 500 characters.")
     try:
-        publish(token, args.bundle, notes)
+        if args.check_access:
+            check_access(token)
+        else:
+            if not args.bundle.is_file():
+                parser.error("The signed bundle was not found.")
+            notes = os.environ.get("PLAY_RELEASE_NOTES", "").strip()
+            if len(notes) > 500:
+                parser.error("Release notes must have at most 500 characters.")
+            publish(token, args.bundle, notes)
     except (PlayError, OSError) as error:
         parser.exit(1, f"{error}\n")
 

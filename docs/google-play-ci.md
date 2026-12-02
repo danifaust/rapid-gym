@@ -1,6 +1,8 @@
 # Publicação do Rapid Gym pelo GitHub
 
-O workflow **Android** roda testes e gera o AAB de release. Em **Actions → Android → Run workflow**, use a branch `main`. A opção **Publish to Google Play internal testing** envia o pacote assinado à faixa **Teste interno**. Deixe a opção desmarcada para baixar o AAB sem assinatura em **Artifacts**. As notas em português são opcionais.
+O workflow **Android** roda testes e gera o AAB de release. Em **Actions → Android → Run workflow**, use a branch `main`. A opção **Publish to Google Play internal testing** envia o pacote assinado à faixa **Teste interno**. As notas em português são opcionais. Com ambas as opções desmarcadas, você pode baixar o AAB sem assinatura em **Artifacts**.
+
+A opção **Only verify the upload key and Google Play access** testa a chave de upload com um arquivo descartável e consulta a faixa interna pela API. Essa opção tem prioridade quando marcada e a execução termina sem enviar um AAB.
 
 ## Vincule o app novo no Play Console
 
