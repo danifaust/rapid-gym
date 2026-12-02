@@ -48,13 +48,23 @@ class TimedExerciseTimer(
     private val mutex = Mutex()
     private val current = MutableStateFlow(load())
     val countdown = current.asStateFlow()
+    private val configuration = MutableStateFlow(
+        if (storage.contains(AUTOMATIC_REST)) storage.getBoolean(AUTOMATIC_REST, false) else current.value?.automaticRest,
+    )
+    val automaticRest = configuration.asStateFlow()
 
-    suspend fun start(sessionId: UUID, setId: UUID, automaticRest: Boolean) = mutex.withLock {
-        if (current.value != null) return@withLock
+    suspend fun configure(automaticRest: Boolean) = mutex.withLock { saveConfiguration(automaticRest) }
+
+    suspend fun start(sessionId: UUID, setId: UUID, automaticRest: Boolean? = null) = mutex.withLock {
         val session = sessions.getSession(sessionId) ?: return@withLock
         val goal = session.pendingTimedSet(setId) ?: return@withLock
+        val previous = current.value
+        if (previous != null && previous.sessionId == sessionId && session.pendingTimedSet(previous.setId) != null) return@withLock
+        val configuredRest = automaticRest ?: configuration.value ?: return@withLock
+        if (previous != null) clear()
+        if (automaticRest != null || !storage.contains(AUTOMATIC_REST)) saveConfiguration(configuredRest)
         if (session.restEndsAt != null || session.restExpiredAt != null) sessions.skipRest(sessionId)
-        val value = ExerciseCountdown(UUID.randomUUID().toString(), sessionId, setId, clock.instant(), goal, automaticRest)
+        val value = ExerciseCountdown(UUID.randomUUID().toString(), sessionId, setId, clock.instant(), goal, configuredRest)
         save(value)
         schedule(value)
     }
@@ -148,6 +158,11 @@ class TimedExerciseTimer(
         current.value = value
     }
 
+    private fun saveConfiguration(automaticRest: Boolean) {
+        check(storage.edit().putBoolean(AUTOMATIC_REST, automaticRest).commit())
+        configuration.value = automaticRest
+    }
+
     private fun load() = storage.getString("active", null)?.split('|')?.let { v ->
         runCatching {
             ExerciseCountdown(v[0], UUID.fromString(v[1]), UUID.fromString(v[2]), Instant.ofEpochMilli(v[3].toLong()),
@@ -165,5 +180,6 @@ class TimedExerciseTimer(
     companion object {
         const val ACTION = "br.com.treino.EXERCISE_GOAL"
         const val EXTRA_TOKEN = "exercise_timer_token"
+        private const val AUTOMATIC_REST = "automatic_rest"
     }
 }

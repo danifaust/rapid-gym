@@ -39,6 +39,7 @@ data class WorkoutUiState(
     val achievements: Map<UUID, SetAchievement> = emptyMap(),
     val exerciseCountdown: ExerciseCountdown? = null,
     val exerciseTimerAvailable: Boolean = false,
+    val exerciseTimerAutomaticRest: Boolean? = null,
 )
 
 class WorkoutViewModel(
@@ -51,7 +52,8 @@ class WorkoutViewModel(
     private val exerciseTimer: TimedExerciseTimer? = null,
     private val onWorkoutSaved: () -> Unit = {},
 ) : ViewModel() {
-    private val _state = MutableStateFlow(WorkoutUiState(now = clock.instant(), exerciseTimerAvailable = exerciseTimer != null))
+    private val _state = MutableStateFlow(WorkoutUiState(now = clock.instant(), exerciseTimerAvailable = exerciseTimer != null,
+        exerciseTimerAutomaticRest = exerciseTimer?.automaticRest?.value))
     val state = _state.asStateFlow()
     private val requestedPrevious = mutableMapOf<UUID, UUID>()
     private val visible = MutableStateFlow(false)
@@ -65,6 +67,9 @@ class WorkoutViewModel(
     }
 
     init {
+        viewModelScope.launch {
+            exerciseTimer?.automaticRest?.collect { value -> _state.update { it.copy(exerciseTimerAutomaticRest = value) } }
+        }
         viewModelScope.launch {
             exerciseTimer?.countdown?.collect { value ->
                 _state.update { it.copy(exerciseCountdown = value?.takeIf { countdown -> countdown.sessionId == id }) }
@@ -199,13 +204,16 @@ class WorkoutViewModel(
         return true
     }
 
-    fun startExerciseTimer(setId: UUID, automaticRest: Boolean) {
+    fun startExerciseTimer(setId: UUID, automaticRest: Boolean? = null) {
         if (_state.value.finishing || exerciseTimer == null) return
         val duration = WorkoutFieldKey(setId, WorkoutField.DURATION)
         _state.update { it.copy(drafts = it.drafts - duration, invalid = it.invalid - duration) }
         command { exerciseTimer.start(id, setId, automaticRest) }
     }
 
+    fun configureExerciseTimer(automaticRest: Boolean) {
+        if (exerciseTimer != null) command { exerciseTimer.configure(automaticRest) }
+    }
     fun stopExerciseTimer() {
         if (exerciseTimer != null) command { exerciseTimer.stop(id) }
     }

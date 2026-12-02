@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="exercise_timer_open">Timer</string>
+    <string name="exercise_timer_open">Start timer</string>
     <string name="exercise_timer_title">Set timer</string>
     <string name="exercise_timer_goal">Minimum target: %1$s</string>
     <string name="exercise_timer_start">Start</string>
@@ -18,4 +18,7 @@
     <string name="automatic_backup_daily">Daily</string>
     <string name="automatic_backup_last">Last automatic backup: %1$s</string>
     <string name="automatic_backup_failed">Could not save the automatic backup. Check available storage and access to the folder.</string>
+    <string name="exercise_timer_configure">Settings</string>
+    <string name="exercise_timer_settings">Timer settings</string>
+    <string name="workout_alerts_configure">Set up alerts</string>
 </resources>

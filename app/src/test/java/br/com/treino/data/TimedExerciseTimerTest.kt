@@ -135,4 +135,22 @@ class TimedExerciseTimerTest {
         assertEquals(SetStatus.PENDING, timedSet().status)
         assertEquals(0, alerts)
     }
+
+    @Test fun timerReusesTheLastConfigurationAfterRecreation() = runBlocking {
+        val initial = timer()
+        assertNull(initial.automaticRest.value)
+        initial.start(sessionId, setId, automaticRest = true)
+        initial.stop(sessionId)
+        val restored = timer()
+        assertEquals(true, restored.automaticRest.value)
+        restored.start(sessionId, setId)
+        assertTrue(restored.countdown.value!!.automaticRest)
+        restored.stop(sessionId)
+        restored.configure(false)
+        val updated = timer()
+        assertEquals(false, updated.automaticRest.value)
+        assertNull(updated.countdown.value)
+        updated.start(sessionId, setId)
+        assertFalse(updated.countdown.value!!.automaticRest)
+    }
 }

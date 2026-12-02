@@ -65,26 +65,28 @@ fun WorkoutScreen(container: AppContainer, id: UUID, onBack: () -> Unit, onFinis
     }
     val countdownRunning = state.exerciseCountdown?.reached == false ||
         (state.settings.restTimerEnabled && state.session?.restEndsAt != null)
-    Column {
-        if (countdownRunning && !exact) {
-            Column(Modifier.padding(horizontal=16.dp,vertical=8.dp),verticalArrangement=Arrangement.spacedBy(4.dp)) {
-                Text(stringResource(R.string.rest_workout_exact_hint),style=MaterialTheme.typography.bodySmall)
-                TextButton(onClick={br.com.treino.ui.settings.requestRestExactAccess(context)}) { Text(stringResource(R.string.rest_alert_exact_action)) }
-            }
-        }
-        if (countdownRunning && (state.settings.timerSoundEnabled || state.settings.vibrationEnabled) && !notifications.allowed) {
-            Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(stringResource(R.string.rest_notifications_hint), style = MaterialTheme.typography.bodySmall)
-                TreinoOutlinedButton(onClick = notifications.request, modifier = Modifier.fillMaxWidth()) { Text(stringResource(R.string.rest_notifications_action)) }
-            }
-        }
-        Box(Modifier.weight(1f)) { WorkoutContent(vm, onBack, onFinished, onExerciseHistory, choices, onDiscarded) }
+    var showAlerts by rememberSaveable { mutableStateOf(false) }
+    val needsAlerts = !exact || !notifications.allowed
+    LaunchedEffect(needsAlerts) { if (!needsAlerts) showAlerts = false }
+    WorkoutContent(vm, onBack, onFinished, onExerciseHistory, choices, onDiscarded,
+        onConfigureAlerts = if (countdownRunning && needsAlerts) { { showAlerts = true } } else null)
+    if (showAlerts && needsAlerts) {
+        WorkoutAlertPermissionsDialog(
+            needsExact = !exact,
+            needsNotifications = !notifications.allowed,
+            onExact = { br.com.treino.ui.settings.requestRestExactAccess(context) },
+            onNotifications = notifications.request,
+            onDismiss = { showAlerts = false },
+        )
     }
 }
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
-internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished: () -> Unit, onExerciseHistory: (UUID) -> Unit = {}, exerciseChoices: List<Exercise> = emptyList(), onDiscarded: () -> Unit = onFinished) {
+internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished: () -> Unit,
+    onExerciseHistory: (UUID) -> Unit = {}, exerciseChoices: List<Exercise> = emptyList(), onDiscarded: () -> Unit = onFinished,
+    onConfigureAlerts: (() -> Unit)? = null,
+) {
     val state by vm.state.collectAsStateWithLifecycle()
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     DisposableEffect(lifecycle, vm) {
@@ -105,8 +107,15 @@ internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished
     }
     var advanceFromSet by rememberSaveable { mutableStateOf<String?>(null) }
     var timerSet by rememberSaveable { mutableStateOf<String?>(null) }
+    var showTimerSettings by rememberSaveable { mutableStateOf(false) }
     var startTimerSet by rememberSaveable { mutableStateOf<String?>(null) }
     var automaticRest by rememberSaveable { mutableStateOf(false) }
+    fun openTimerSettings(startAfterSave: UUID? = null) {
+        closeEditor()
+        startTimerSet = startAfterSave?.toString()
+        automaticRest = state.exerciseTimerAutomaticRest ?: false
+        showTimerSettings = true
+    }
     LaunchedEffect(exerciseClock, session?.exercises) {
         if (exerciseClock != null) timerSet = exerciseClock.setId.toString()
         else if (session?.exercises?.any { exercise -> exercise.sets.any {
@@ -260,6 +269,14 @@ internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished
                     gapSize = 0.dp,
                     drawStopIndicator = {},
                 )
+                if (onConfigureAlerts != null) {
+                    TextButton(onClick = { closeEditor(); onConfigureAlerts() },
+                        modifier = Modifier.align(Alignment.End).padding(end = 8.dp).testTag("configure_workout_alerts")) {
+                        FichaIcon(R.drawable.ficha_warning, null, Modifier.size(16.dp))
+                        Spacer(Modifier.width(8.dp))
+                        Text(stringResource(R.string.workout_alerts_configure))
+                    }
+                }
                 Spacer(Modifier.height(8.dp))
             }
         }
@@ -287,13 +304,17 @@ internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished
                     canUp = exercise.orderIndex > 0, canDown = exercise.orderIndex < session.exercises.lastIndex, canRemove = session.exercises.size > 1,
                     onAction = { closeEditor(); menuExercise = exercise.id }) }
                 item(key = "columns-${exercise.id}") { FichaSetColumns(exercise, state.settings.weightUnit) }
-                items(exercise.sets, key = { it.id }) { set -> WorkoutSetRow(set, exercise.exerciseNameSnapshot, state, focusWorkoutField, vm::edit,
-                    onComplete = { completeSet(set.id) }, onRemove = { closeEditor(); vm.removeSet(set.id) }, onDoneEditing = closeEditor,
-                    onRequestFocus = vm::requestFocus, active = set.id == nextSet?.id,
-                    onStartTimer = if (state.exerciseTimerAvailable && set.isPendingInWorkout() &&
-                        set.prescriptionSnapshot.minDurationSeconds != null) {
-                        { closeEditor(); startTimerSet = set.id.toString() }
-                    } else null) }
+                items(exercise.sets, key = { it.id }) { set ->
+                    val canUseTimer = state.exerciseTimerAvailable && set.isPendingInWorkout() && set.prescriptionSnapshot.minDurationSeconds != null
+                    WorkoutSetRow(set, exercise.exerciseNameSnapshot, state, focusWorkoutField, vm::edit,
+                        onComplete = { completeSet(set.id) }, onRemove = { closeEditor(); vm.removeSet(set.id) }, onDoneEditing = closeEditor,
+                        onRequestFocus = vm::requestFocus, active = set.id == nextSet?.id,
+                        onStartTimer = if (canUseTimer) { {
+                            if (state.exerciseTimerAutomaticRest == null) openTimerSettings(set.id)
+                            else { closeEditor(); vm.startExerciseTimer(set.id) }
+                        } } else null,
+                        onConfigureTimer = if (canUseTimer) { { openTimerSettings() } } else null)
+                }
                 item(key = "add-${exercise.id}") {
                     Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface)) {
                         if (!exercise.recordedBeforeReplacement) TextButton(onClick = { vm.addSet(exercise.id) }, enabled = !state.finishing && exercise.sets.size < 100,
@@ -313,14 +334,15 @@ internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished
             if (state.loading) item { LinearProgressIndicator(Modifier.fillMaxWidth()) }
         }
     }
-    startTimerSet?.let { target ->
-        val set = session?.exercises?.firstNotNullOfOrNull { it.sets.firstOrNull { row -> row.id.toString() == target } }
+    if (showTimerSettings) {
+        val set = startTimerSet?.let { target ->
+            session?.exercises?.firstNotNullOfOrNull { it.sets.firstOrNull { row -> row.id.toString() == target && row.isPendingInWorkout() } }
+        }
         val goal = set?.prescriptionSnapshot?.minDurationSeconds
-        if (set != null && goal != null && set.isPendingInWorkout()) {
-            ExerciseTimerStartDialog(goal, automaticRest, { automaticRest = it }, { startTimerSet = null }) {
-                startTimerSet = null
-                vm.startExerciseTimer(set.id, automaticRest)
-            }
+        ExerciseTimerSettingsDialog(goal, automaticRest, { automaticRest = it }, { showTimerSettings = false }) {
+            showTimerSettings = false
+            if (set == null) vm.configureExerciseTimer(automaticRest)
+            else vm.startExerciseTimer(set.id, automaticRest)
         }
     }
     menuExercise?.let { id -> session?.exercises?.firstOrNull { it.id == id }?.let { e ->
@@ -379,6 +401,28 @@ internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished
             onDiscard = vm::discard,
         )
     }
+}
+
+@Composable
+private fun WorkoutAlertPermissionsDialog(needsExact: Boolean, needsNotifications: Boolean,
+    onExact: () -> Unit, onNotifications: () -> Unit, onDismiss: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.workout_alerts_configure)) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                if (needsExact) {
+                    Text(stringResource(R.string.rest_workout_exact_hint))
+                    TreinoOutlinedButton(onExact, Modifier.fillMaxWidth()) { Text(stringResource(R.string.rest_alert_exact_action)) }
+                }
+                if (needsNotifications) {
+                    Text(stringResource(R.string.rest_notifications_hint))
+                    TreinoOutlinedButton(onNotifications, Modifier.fillMaxWidth()) { Text(stringResource(R.string.rest_notifications_action)) }
+                }
+            }
+        },
+        confirmButton = { TextButton(onDismiss) { Text(stringResource(R.string.rest_return_to_workout)) } },
+    )
 }
 
 private fun SetLog.isPendingInWorkout() = status == SetStatus.PENDING || status == SetStatus.ACTIVE

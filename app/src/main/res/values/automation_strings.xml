@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="exercise_timer_open">Temporizador</string>
+    <string name="exercise_timer_open">Iniciar timer</string>
     <string name="exercise_timer_title">Tempo da série</string>
     <string name="exercise_timer_goal">Meta mínima: %1$s</string>
     <string name="exercise_timer_start">Iniciar</string>
@@ -18,4 +18,7 @@
     <string name="automatic_backup_daily">Diariamente</string>
     <string name="automatic_backup_last">Última cópia automática: %1$s</string>
     <string name="automatic_backup_failed">Não foi possível salvar a cópia automática. Confira o espaço disponível e o acesso à pasta.</string>
+    <string name="exercise_timer_configure">Configurar</string>
+    <string name="exercise_timer_settings">Configurar temporizador</string>
+    <string name="workout_alerts_configure">Configurar alertas</string>
 </resources>
