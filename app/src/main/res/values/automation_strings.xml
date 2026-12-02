@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="exercise_timer_open">Temporizador</string>
+    <string name="exercise_timer_title">Tempo da série</string>
+    <string name="exercise_timer_goal">Meta mínima: %1$s</string>
+    <string name="exercise_timer_start">Iniciar</string>
+    <string name="exercise_timer_finish">Concluir série</string>
+    <string name="exercise_timer_goal_reached">Meta de tempo atingida</string>
+    <string name="exercise_timer_automatic_rest">Concluir ao atingir a meta</string>
+    <string name="exercise_timer_automatic_hint">Conclui a série e inicia o descanso se ele estiver ativado. Com a opção desligada, o relógio segue contando.</string>
+    <string name="exercise_timer_error">Não foi possível atualizar o temporizador da série.</string>
+    <string name="automatic_backup_title">Backup automático</string>
+    <string name="automatic_backup_explainer">As cópias JSON vão para a pasta escolhida. O app mantém uma cópia recente por opção ativada. O Android determina o horário da cópia diária.</string>
+    <string name="automatic_backup_choose_folder">Escolher pasta</string>
+    <string name="automatic_backup_change_folder">Trocar pasta</string>
+    <string name="automatic_backup_folder">Pasta: %1$s</string>
+    <string name="automatic_backup_after_workout">Após finalizar um treino</string>
+    <string name="automatic_backup_daily">Diariamente</string>
+    <string name="automatic_backup_last">Última cópia automática: %1$s</string>
+    <string name="automatic_backup_failed">Não foi possível salvar a cópia automática. Confira o espaço disponível e o acesso à pasta.</string>
+</resources>

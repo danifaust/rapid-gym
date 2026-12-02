@@ -40,7 +40,12 @@ class RestPlaybackService : Service() {
             val pending = tasks.values.filter { !it.playing && !it.delivering && it.deadline != null }.minByOrNull { it.deadline!! }
             val open = WorkoutNotificationIntent.pending(this,pending?.source?.getStringExtra(AndroidRestTimer.EXTRA_SESSION)?.let { runCatching { UUID.fromString(it) }.getOrNull() })
             val notification = Notification.Builder(this, CHANNEL).setSmallIcon(R.drawable.rapid_gym_notification)
-                .setContentTitle(br.com.treino.ui.localization.AppLocales.wrap(this).getString(if (pending == null) R.string.rest_notification_title else R.string.rest_countdown_title))
+                .setContentTitle(getString(when {
+                    pending?.source?.isExerciseTimer() == true -> R.string.exercise_timer_title
+                    pending != null -> R.string.rest_countdown_title
+                    tasks.values.any { it.source.isExerciseTimer() } -> R.string.exercise_timer_goal_reached
+                    else -> R.string.rest_notification_title
+                }))
                 .setContentText(pending?.deadline?.let { restNotificationTime(it) })
                 .setContentIntent(open).setCategory(Notification.CATEGORY_PROGRESS).setOngoing(true).setOnlyAlertOnce(true)
                 .apply { pending?.deadline?.let { setWhen(it.toEpochMilli()); setUsesChronometer(true); setChronometerCountDown(true) } }.build()
@@ -64,16 +69,29 @@ class RestPlaybackService : Service() {
             finishIfEmpty()
             return START_NOT_STICKY
         }
-        val countdown = intent.action == ACTION_COUNTDOWN || intent.action == ACTION_TEST_COUNTDOWN
+        if (intent.action == ACTION_CANCEL_EXERCISE) {
+            tasks[EXERCISE]?.takeIf { !it.delivering }?.let { tasks.remove(EXERCISE); it.job.cancel() }
+            finishIfEmpty()
+            return START_NOT_STICKY
+        }
+        if (intent.action == ACTION_STOP_REST) {
+            tasks.filterValues { !it.source.isExerciseTimer() }.keys.forEach { tasks.remove(it)?.job?.cancel() }
+            finishIfEmpty()
+            return START_NOT_STICKY
+        }
+        val countdown = intent.action == ACTION_COUNTDOWN || intent.action == ACTION_TEST_COUNTDOWN || intent.action == ACTION_EXERCISE_COUNTDOWN
         val deadline = if (countdown && intent.hasExtra(AndroidRestTimer.EXTRA_DEADLINE)) Instant.ofEpochMilli(intent.getLongExtra(AndroidRestTimer.EXTRA_DEADLINE, 0)) else null
         if (countdown && (deadline == null || !foregroundReady)) { finishIfEmpty(); return START_NOT_STICKY }
         val key = when (intent.action) {
             ACTION_COUNTDOWN -> REST
             ACTION_TEST_COUNTDOWN -> TEST
+            ACTION_EXERCISE_COUNTDOWN -> EXERCISE
             else -> "delivery_$startId"
         }
         val existing = tasks[key]
-        if (existing != null && countdown && existing.deadline == deadline && existing.source.getStringExtra(AndroidRestTimer.EXTRA_SESSION) == intent.getStringExtra(AndroidRestTimer.EXTRA_SESSION) && existing.source.getStringExtra(AndroidRestTimer.EXTRA_TEST_TOKEN) == intent.getStringExtra(AndroidRestTimer.EXTRA_TEST_TOKEN)) return START_REDELIVER_INTENT
+        if (existing != null && countdown && existing.deadline == deadline &&
+            listOf(AndroidRestTimer.EXTRA_SESSION, AndroidRestTimer.EXTRA_TEST_TOKEN, TimedExerciseTimer.EXTRA_TOKEN)
+                .all { existing.source.getStringExtra(it) == intent.getStringExtra(it) }) return START_REDELIVER_INTENT
         tasks.remove(key)?.job?.cancel()
         lateinit var task: Task
         val job = scope.launch(start = CoroutineStart.LAZY) {
@@ -92,10 +110,11 @@ class RestPlaybackService : Service() {
                     val command = Intent(intent).apply {
                         if (action == ACTION_COUNTDOWN) action = ACTION_EXPIRE
                         if (action == ACTION_TEST_COUNTDOWN) action = ACTION_TEST
+                        if (action == ACTION_EXERCISE_COUNTDOWN) action = ACTION_EXERCISE_EXPIRE
                     }
                     if (command.action == ACTION_TEST && !RestAlertTests.consume(this@RestPlaybackService, command.getStringExtra(AndroidRestTimer.EXTRA_TEST_TOKEN))) return@withTimeout
                     val sessionId = command.getStringExtra(AndroidRestTimer.EXTRA_SESSION)?.let { runCatching { UUID.fromString(it) }.getOrNull() }
-                    val notifications = RestNotifications(this@RestPlaybackService, sessionId)
+                    val notifications = RestNotifications(this@RestPlaybackService, sessionId, exercise = command.isExerciseTimer())
                     val output = object : RestAlertOutput {
                         override suspend fun play(settings: AppSettings): AlertPlayback {
                             if (!foregroundReady) return notifications.play(settings)
@@ -109,7 +128,8 @@ class RestPlaybackService : Service() {
                     if (handler != null) handler(command, output)
                     else {
                         val container = (application as TreinoApplication).container
-                        deliverRestPlayback(command, container.sessions, container.settings, container.restTimer, output)
+                        if (command.isExerciseTimer()) container.exerciseTimer.expire(command.getStringExtra(TimedExerciseTimer.EXTRA_TOKEN), output)
+                        else deliverRestPlayback(command, container.sessions, container.settings, container.restTimer, output)
                     }
                 }
             } catch (error: Exception) {
@@ -142,6 +162,7 @@ class RestPlaybackService : Service() {
     companion object {
         private const val REST = "rest"
         private const val TEST = "test"
+        private const val EXERCISE = "exercise"
         @Volatile private var alive = false
         const val ACTION_COUNTDOWN = "br.com.treino.RUN_REST_COUNTDOWN"
         const val ACTION_TEST_COUNTDOWN = "br.com.treino.RUN_TEST_COUNTDOWN"
@@ -149,6 +170,10 @@ class RestPlaybackService : Service() {
         const val ACTION_EXPIRE = "br.com.treino.PLAY_EXPIRED_REST"
         const val ACTION_PLAY = "br.com.treino.PLAY_ACKNOWLEDGED_REST"
         const val ACTION_TEST = "br.com.treino.TEST_REST_PLAYBACK"
+        const val ACTION_EXERCISE_COUNTDOWN = "br.com.treino.RUN_EXERCISE_COUNTDOWN"
+        const val ACTION_EXERCISE_EXPIRE = "br.com.treino.PLAY_EXERCISE_GOAL"
+        private const val ACTION_CANCEL_EXERCISE = "br.com.treino.CANCEL_EXERCISE_COUNTDOWN"
+        private const val ACTION_STOP_REST = "br.com.treino.STOP_REST_PLAYBACK"
         const val CHANNEL = "rest_playback_service_v1"
         const val NOTIFICATION_ID = 7003
 
@@ -163,9 +188,17 @@ class RestPlaybackService : Service() {
             if (alive) runCatching { context.startService(Intent(context, RestPlaybackService::class.java).setAction(ACTION_CANCEL_REST)) }
         }
 
-        fun stopAll(context: Context) { context.stopService(Intent(context, RestPlaybackService::class.java)) }
+        fun cancelExercise(context: Context) = cancel(context, ACTION_CANCEL_EXERCISE)
+        fun stopRest(context: Context) = cancel(context, ACTION_STOP_REST)
+
+        private fun cancel(context: Context, action: String) {
+            if (alive) runCatching { context.startService(Intent(context, RestPlaybackService::class.java).setAction(action)) }
+        }
     }
 }
+
+private fun Intent.isExerciseTimer() = action == RestPlaybackService.ACTION_EXERCISE_COUNTDOWN ||
+    action == RestPlaybackService.ACTION_EXERCISE_EXPIRE
 
 /** Does not depend on a screen ticker or AlarmManager delivery while another app is foreground. */
 internal suspend fun awaitRestDeadline(deadline: Instant, clock: java.time.Clock = java.time.Clock.systemUTC()) {

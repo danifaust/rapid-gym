@@ -8,6 +8,7 @@
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <application android:localeConfig="@xml/locales_config"
         android:name=".TreinoApplication"
         android:allowBackup="false"
@@ -21,8 +22,9 @@
         <!-- Exposes only the public bundled chime, never an arbitrary file path. -->
         <provider android:name=".data.timer.RestSoundProvider" android:authorities="${applicationId}.rest-sound" android:exported="true" />
         <service android:name=".data.timer.RestPlaybackService" android:exported="false" android:foregroundServiceType="specialUse|mediaPlayback">
-            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started workout rest countdown with visible remaining time; promotes media playback only for its completion chime." />
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started exercise and rest countdowns with visible remaining time; promotes media playback only for their completion chimes." />
         </service>
+        <service android:name=".importexport.backup.AutomaticBackupJob" android:exported="true" android:permission="android.permission.BIND_JOB_SERVICE" />
         <receiver android:name=".data.timer.RestAlarmReceiver" android:exported="false">
             <intent-filter><action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" /></intent-filter>
         </receiver>

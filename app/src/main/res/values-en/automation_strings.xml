@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="exercise_timer_open">Timer</string>
+    <string name="exercise_timer_title">Set timer</string>
+    <string name="exercise_timer_goal">Minimum target: %1$s</string>
+    <string name="exercise_timer_start">Start</string>
+    <string name="exercise_timer_finish">Finish set</string>
+    <string name="exercise_timer_goal_reached">Time target reached</string>
+    <string name="exercise_timer_automatic_rest">Finish when the target is reached</string>
+    <string name="exercise_timer_automatic_hint">Finishes the set and starts rest when enabled. With this off, the timer keeps counting.</string>
+    <string name="exercise_timer_error">Could not update the set timer.</string>
+    <string name="automatic_backup_title">Automatic backup</string>
+    <string name="automatic_backup_explainer">JSON backups go to the selected folder. The app keeps a recent copy for each enabled option. Android determines when the daily copy runs.</string>
+    <string name="automatic_backup_choose_folder">Choose folder</string>
+    <string name="automatic_backup_change_folder">Change folder</string>
+    <string name="automatic_backup_folder">Folder: %1$s</string>
+    <string name="automatic_backup_after_workout">After finishing a workout</string>
+    <string name="automatic_backup_daily">Daily</string>
+    <string name="automatic_backup_last">Last automatic backup: %1$s</string>
+    <string name="automatic_backup_failed">Could not save the automatic backup. Check available storage and access to the folder.</string>
+</resources>

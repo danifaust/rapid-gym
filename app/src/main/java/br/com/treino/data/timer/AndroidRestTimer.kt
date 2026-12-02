@@ -32,7 +32,7 @@ class AndroidRestTimer(
         if (!value) {
             sync(null)
             RestNotifications(context).cancel()
-            RestPlaybackService.stopAll(context)
+            RestPlaybackService.stopRest(context)
             RestAlertTests.clear(context)
             context.getSystemService(AlarmManager::class.java).cancel(testIntent())
         }

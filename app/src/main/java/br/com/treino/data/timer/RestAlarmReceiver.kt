@@ -17,7 +17,8 @@ class RestAlarmReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         val permissionChanged = Build.VERSION.SDK_INT >= 31 && intent.action == AlarmManager.ACTION_SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED
         val test = intent.action == AndroidRestTimer.ACTION_TEST
-        if (intent.action != AndroidRestTimer.ACTION_REST && !permissionChanged && !test) return
+        val exercise = intent.action == TimedExerciseTimer.ACTION
+        if (intent.action != AndroidRestTimer.ACTION_REST && !permissionChanged && !test && !exercise) return
         val id = runCatching { UUID.fromString(intent.getStringExtra(AndroidRestTimer.EXTRA_SESSION)) }.getOrNull()
         if (!permissionChanged && !test && (id == null || !intent.hasExtra(AndroidRestTimer.EXTRA_DEADLINE))) return
         val deadline = Instant.ofEpochMilli(intent.getLongExtra(AndroidRestTimer.EXTRA_DEADLINE, 0))
@@ -36,16 +37,23 @@ class RestAlarmReceiver : BroadcastReceiver() {
                     application.container.restTimer.setEnabled(application.container.settings.settings.first().restTimerEnabled)
                     application.container.restTimer.reschedule()
                     application.container.restTimer.sync(application.container.sessions.observeActiveSession().first())
+                    application.container.exerciseTimer.countdown.value?.let { application.container.exerciseTimer.resume(it.sessionId) }
                 } else {
                     val delay = java.time.Duration.between(deadline, Instant.now()).seconds
-                    val action = if (test) RestPlaybackService.ACTION_TEST else RestPlaybackService.ACTION_EXPIRE
+                    val action = when {
+                        test -> RestPlaybackService.ACTION_TEST
+                        exercise -> RestPlaybackService.ACTION_EXERCISE_EXPIRE
+                        else -> RestPlaybackService.ACTION_EXPIRE
+                    }
                     // Give the player first claim, but still hand the alert to Android if the service is deferred.
                     if (!RestAlertVisibility.resumed && delay in 0..120 && RestPlaybackService.start(context, intent, action)) {
                         kotlinx.coroutines.delay(750)
                     }
-                    val notifications = RestNotifications(context, id)
+                    val notifications = RestNotifications(context, id, exercise = exercise)
                     if (test) {
                         if (RestAlertTests.consume(context, intent.getStringExtra(AndroidRestTimer.EXTRA_TEST_TOKEN))) notifications.play(application.container.settings.settings.first())
+                    } else if (exercise) {
+                        application.container.exerciseTimer.expire(intent.getStringExtra(TimedExerciseTimer.EXTRA_TOKEN), notifications)
                     } else application.container.restTimer.expireWith(id!!, deadline, BannerRestAlert(context, background = notifications), maxDelaySeconds=120)
                 }
               }

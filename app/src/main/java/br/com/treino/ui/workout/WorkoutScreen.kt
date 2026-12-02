@@ -50,7 +50,8 @@ import kotlinx.coroutines.launch
 fun WorkoutScreen(container: AppContainer, id: UUID, onBack: () -> Unit, onFinished: () -> Unit,
     onExerciseHistory: (UUID) -> Unit, onDiscarded: () -> Unit = onFinished) {
     val vm: WorkoutViewModel = viewModel(factory = simpleViewModelFactory {
-        WorkoutViewModel(id, container.sessions, container.settings, container.restTimer, container.workoutWrites)
+        WorkoutViewModel(id, container.sessions, container.settings, container.restTimer, container.workoutWrites,
+            exerciseTimer = container.exerciseTimer, onWorkoutSaved = container.automaticBackups::afterWorkout)
     })
     val choices by remember(container.exercises) { container.exercises.observeExercises() }.collectAsStateWithLifecycle(initialValue = emptyList())
     val state by vm.state.collectAsStateWithLifecycle()
@@ -62,14 +63,16 @@ fun WorkoutScreen(container: AppContainer, id: UUID, onBack: () -> Unit, onFinis
         val observer=LifecycleEventObserver { _,event -> if(event==Lifecycle.Event.ON_RESUME) exact=container.restTimer.exactAlarmsAllowed() }
         lifecycle.addObserver(observer);onDispose { lifecycle.removeObserver(observer) }
     }
+    val countdownRunning = state.exerciseCountdown?.reached == false ||
+        (state.settings.restTimerEnabled && state.session?.restEndsAt != null)
     Column {
-        if(state.settings.restTimerEnabled && !exact && state.session?.restEndsAt!=null) {
+        if (countdownRunning && !exact) {
             Column(Modifier.padding(horizontal=16.dp,vertical=8.dp),verticalArrangement=Arrangement.spacedBy(4.dp)) {
                 Text(stringResource(R.string.rest_workout_exact_hint),style=MaterialTheme.typography.bodySmall)
                 TextButton(onClick={br.com.treino.ui.settings.requestRestExactAccess(context)}) { Text(stringResource(R.string.rest_alert_exact_action)) }
             }
         }
-        if (state.settings.restTimerEnabled && (state.settings.timerSoundEnabled || state.settings.vibrationEnabled) && !notifications.allowed && state.session?.restEndsAt != null) {
+        if (countdownRunning && (state.settings.timerSoundEnabled || state.settings.vibrationEnabled) && !notifications.allowed) {
             Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(stringResource(R.string.rest_notifications_hint), style = MaterialTheme.typography.bodySmall)
                 TreinoOutlinedButton(onClick = notifications.request, modifier = Modifier.fillMaxWidth()) { Text(stringResource(R.string.rest_notifications_action)) }
@@ -90,6 +93,7 @@ internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished
         onDispose { lifecycle.removeObserver(observer); vm.setVisible(false) }
     }
     val session = state.session
+    val exerciseClock = state.exerciseCountdown
     val focusManager = LocalFocusManager.current
     val keyboard = LocalSoftwareKeyboardController.current
     val view = androidx.compose.ui.platform.LocalView.current
@@ -100,6 +104,18 @@ internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished
         vm.focus(key)
     }
     var advanceFromSet by rememberSaveable { mutableStateOf<String?>(null) }
+    var timerSet by rememberSaveable { mutableStateOf<String?>(null) }
+    var startTimerSet by rememberSaveable { mutableStateOf<String?>(null) }
+    var automaticRest by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(exerciseClock, session?.exercises) {
+        if (exerciseClock != null) timerSet = exerciseClock.setId.toString()
+        else if (session?.exercises?.any { exercise -> exercise.sets.any {
+            it.id.toString() == timerSet && it.status == SetStatus.COMPLETED
+        } } == true) {
+            advanceFromSet = timerSet
+            timerSet = null
+        }
+    }
     val completeSet: (UUID) -> Unit = { setId ->
         val set = state.session?.exercises?.flatMap { it.sets }?.firstOrNull { it.id == setId }
         if (set?.status == SetStatus.COMPLETED) { closeEditor(); vm.uncomplete(setId) }
@@ -255,6 +271,8 @@ internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished
                     val (key, set, name) = selected
                     WorkoutAdjustmentBar(key, set, name, state, onAdjust = { vm.adjustAmount(key, it) }, onEditDuration = { vm.edit(key, it) }, onComplete = { completeSet(set.id) },
                         onClose = closeEditor, stepKey = vm.adjustmentKey(key), onStep = { vm.selectStep(key, it) })
+                } else if (exerciseClock != null) {
+                    ExerciseTimerPanel(exerciseClock, state.now, vm::stopExerciseTimer, { completeSet(exerciseClock.setId) }, state.finishing)
                 } else FichaRestBar(session, state, summary?.completedSets ?: 0, workingTotal, vm::adjustRest, vm::skipRest,
                     onNext = nextSet?.let { set -> { goToSet(set) } }, onFinish = showFinish)
             }
@@ -271,7 +289,11 @@ internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished
                 item(key = "columns-${exercise.id}") { FichaSetColumns(exercise, state.settings.weightUnit) }
                 items(exercise.sets, key = { it.id }) { set -> WorkoutSetRow(set, exercise.exerciseNameSnapshot, state, focusWorkoutField, vm::edit,
                     onComplete = { completeSet(set.id) }, onRemove = { closeEditor(); vm.removeSet(set.id) }, onDoneEditing = closeEditor,
-                    onRequestFocus = vm::requestFocus, active = set.id == nextSet?.id) }
+                    onRequestFocus = vm::requestFocus, active = set.id == nextSet?.id,
+                    onStartTimer = if (state.exerciseTimerAvailable && set.isPendingInWorkout() &&
+                        set.prescriptionSnapshot.minDurationSeconds != null) {
+                        { closeEditor(); startTimerSet = set.id.toString() }
+                    } else null) }
                 item(key = "add-${exercise.id}") {
                     Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface)) {
                         if (!exercise.recordedBeforeReplacement) TextButton(onClick = { vm.addSet(exercise.id) }, enabled = !state.finishing && exercise.sets.size < 100,
@@ -289,6 +311,16 @@ internal fun WorkoutContent(vm: WorkoutViewModel, onBack: () -> Unit, onFinished
                 }
             }
             if (state.loading) item { LinearProgressIndicator(Modifier.fillMaxWidth()) }
+        }
+    }
+    startTimerSet?.let { target ->
+        val set = session?.exercises?.firstNotNullOfOrNull { it.sets.firstOrNull { row -> row.id.toString() == target } }
+        val goal = set?.prescriptionSnapshot?.minDurationSeconds
+        if (set != null && goal != null && set.isPendingInWorkout()) {
+            ExerciseTimerStartDialog(goal, automaticRest, { automaticRest = it }, { startTimerSet = null }) {
+                startTimerSet = null
+                vm.startExerciseTimer(set.id, automaticRest)
+            }
         }
     }
     menuExercise?.let { id -> session?.exercises?.firstOrNull { it.id == id }?.let { e ->

@@ -50,7 +50,7 @@ class ServiceRestAlert(private val context: Context) : RestAlertOutput {
 }
 
 /** The OS owns alarm output and heads-up delivery while another app is foreground. */
-class RestNotifications(context: Context, private val sessionId: UUID? = null) : RestAlertOutput {
+class RestNotifications(context: Context, private val sessionId: UUID? = null, private val exercise: Boolean = false) : RestAlertOutput {
     private val context=br.com.treino.ui.localization.AppLocales.wrap(context)
     private val manager get() = context.getSystemService(NotificationManager::class.java)
     fun channelId(settings: AppSettings) = "rest_alarm_v2_${if (settings.timerSoundEnabled) 1 else 0}_${if (settings.vibrationEnabled) 1 else 0}"
@@ -140,7 +140,7 @@ class RestNotifications(context: Context, private val sessionId: UUID? = null) :
     override suspend fun play(settings: AppSettings): AlertPlayback = post(settings)
 
     internal fun post(settings: AppSettings, soundAlreadyPlayed: Boolean = false): AlertPlayback {
-        if (!settings.restTimerEnabled) return AlertPlayback(false, false, false, false)
+        if (!exercise && !settings.restTimerEnabled) return AlertPlayback(false, false, false, false)
         if (!allowed(settings)) {
             RestAlertStatus.record(context,R.string.rest_status_notification_blocked)
             return AlertPlayback(false, false, false, true)
@@ -149,7 +149,7 @@ class RestNotifications(context: Context, private val sessionId: UUID? = null) :
         val channel = if (soundAlreadyPlayed) visualChannel(original) else original
         val open = WorkoutNotificationIntent.pending(context, sessionId)
         val notification = Notification.Builder(context, channel.id).setSmallIcon(R.drawable.rapid_gym_notification)
-            .setContentTitle(context.getString(R.string.rest_notification_title))
+            .setContentTitle(context.getString(if (exercise) R.string.exercise_timer_goal_reached else R.string.rest_notification_title))
             .setContentText("00:00")
             .setCategory(Notification.CATEGORY_ALARM).setVisibility(Notification.VISIBILITY_PUBLIC)
             .setOnlyAlertOnce(false)
@@ -157,8 +157,9 @@ class RestNotifications(context: Context, private val sessionId: UUID? = null) :
             .addAction(Notification.Action.Builder(null, context.getString(R.string.rest_return_to_workout), open).build())
             .build()
         return try {
-            manager.cancel(NOTIFICATION_ID)
-            manager.notify(NOTIFICATION_ID, notification)
+            val notificationId = if (exercise) EXERCISE_NOTIFICATION_ID else NOTIFICATION_ID
+            manager.cancel(notificationId)
+            manager.notify(notificationId, notification)
             val muted = settings.timerSoundEnabled && context.getSystemService(AudioManager::class.java).getStreamVolume(AudioManager.STREAM_ALARM) == 0
             val audible = channel.importance >= NotificationManager.IMPORTANCE_DEFAULT
             val issue=soundIssue(settings)
@@ -169,7 +170,10 @@ class RestNotifications(context: Context, private val sessionId: UUID? = null) :
     }
 
     fun cancel() { manager.cancel(NOTIFICATION_ID) }
-    companion object { const val NOTIFICATION_ID = 7002 }
+    companion object {
+        const val NOTIFICATION_ID = 7002
+        private const val EXERCISE_NOTIFICATION_ID = 7004
+    }
 }
 
 /** Media playback in the live foreground service does not rely on an OEM playing a channel sound. */

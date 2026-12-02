@@ -3,6 +3,8 @@ package br.com.treino.ui.workout
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import br.com.treino.R
+import br.com.treino.data.timer.ExerciseCountdown
+import br.com.treino.data.timer.TimedExerciseTimer
 import br.com.treino.domain.model.*
 import br.com.treino.domain.repository.*
 import br.com.treino.domain.usecase.*
@@ -35,6 +37,8 @@ data class WorkoutUiState(
     val addedExerciseId: UUID? = null,
     val orderSavedToken: UUID? = null,
     val achievements: Map<UUID, SetAchievement> = emptyMap(),
+    val exerciseCountdown: ExerciseCountdown? = null,
+    val exerciseTimerAvailable: Boolean = false,
 )
 
 class WorkoutViewModel(
@@ -44,18 +48,28 @@ class WorkoutViewModel(
     private val timer: RestTimer,
     private val writes: WorkoutCommandQueue,
     private val clock: Clock = Clock.systemUTC(),
+    private val exerciseTimer: TimedExerciseTimer? = null,
+    private val onWorkoutSaved: () -> Unit = {},
 ) : ViewModel() {
-    private val _state = MutableStateFlow(WorkoutUiState(now = clock.instant()))
+    private val _state = MutableStateFlow(WorkoutUiState(now = clock.instant(), exerciseTimerAvailable = exerciseTimer != null))
     val state = _state.asStateFlow()
     private val requestedPrevious = mutableMapOf<UUID, UUID>()
     private val visible = MutableStateFlow(false)
     private var visibleSince = clock.instant()
     fun setVisible(value: Boolean) {
         if (value && !visible.value) visibleSince = clock.instant()
+        if (value && !visible.value) viewModelScope.launch {
+            try { exerciseTimer?.resume(id) } catch (error: Exception) { failure(error, R.string.exercise_timer_error) }
+        }
         visible.value = value
     }
 
     init {
+        viewModelScope.launch {
+            exerciseTimer?.countdown?.collect { value ->
+                _state.update { it.copy(exerciseCountdown = value?.takeIf { countdown -> countdown.sessionId == id }) }
+            }
+        }
         viewModelScope.launch {
             try { sessions.observeSession(id).collect { session ->
                 val ids = session?.exercises?.flatMap { it.sets }?.map { it.id }?.toSet().orEmpty()
@@ -66,6 +80,7 @@ class WorkoutViewModel(
                     focused = it.focused?.takeIf { key -> key.setId in ids }, focusRequest = it.focusRequest?.takeIf { key -> key.setId in ids },
                     previous = it.previous.filterKeys { key -> key in exerciseIds }) }
                 timer.sync(session)
+                exerciseTimer?.reconcile(session)
                 session?.exercises?.forEach { exercise ->
                     val sourceId = exercise.exerciseId
                     if (sourceId != null && requestedPrevious[exercise.id] != sourceId) {
@@ -102,6 +117,10 @@ class WorkoutViewModel(
                 visible.first { it }
                 val now = clock.instant()
                 _state.update { it.copy(now = now) }
+                val exercise = _state.value.exerciseCountdown
+                if (exercise != null && !exercise.reached && exercise.deadline <= now) {
+                    try { exerciseTimer?.resume(id) } catch (error: Exception) { failure(error, R.string.exercise_timer_error) }
+                }
                 val deadline = _state.value.session?.takeIf { it.finishedAt == null }?.restEndsAt
                 if (deadline != null && deadline <= now) {
                     try {
@@ -156,6 +175,10 @@ class WorkoutViewModel(
     fun complete(setId: UUID): Boolean {
         val current = _state.value
         if (current.finishing) return false
+        if (current.exerciseCountdown?.setId == setId && exerciseTimer != null) {
+            command { exerciseTimer.finish(id, setId) }
+            return true
+        }
         val invalid = current.invalid.filter { it.setId == setId }.minByOrNull { it.field.ordinal }
         if (invalid != null) {
             _state.update { it.copy(error = R.string.invalid_set_values, focused = invalid, focusRequest = invalid) }; return false
@@ -174,6 +197,17 @@ class WorkoutViewModel(
         }
         command { sessions.completeSet(setId) }
         return true
+    }
+
+    fun startExerciseTimer(setId: UUID, automaticRest: Boolean) {
+        if (_state.value.finishing || exerciseTimer == null) return
+        val duration = WorkoutFieldKey(setId, WorkoutField.DURATION)
+        _state.update { it.copy(drafts = it.drafts - duration, invalid = it.invalid - duration) }
+        command { exerciseTimer.start(id, setId, automaticRest) }
+    }
+
+    fun stopExerciseTimer() {
+        if (exerciseTimer != null) command { exerciseTimer.stop(id) }
     }
     fun addExercise(exerciseId: UUID, addition: SessionExerciseAddition, saveToTemplate: Boolean) {
         if(!_state.value.finishing) command {
@@ -216,7 +250,7 @@ class WorkoutViewModel(
     fun discard() {
         if (_state.value.finishing || _state.value.pendingWrites > 0) return
         _state.update { it.copy(finishing = true, undo = null) }
-        command { sessions.discardSession(id); timer.sync(null); _state.update { it.copy(discarded = true) } }
+        command { sessions.discardSession(id); exerciseTimer?.stop(id); timer.sync(null); _state.update { it.copy(discarded = true) } }
     }
     fun adjustmentKey(key: WorkoutFieldKey): String {
         val exercise = _state.value.session?.exercises?.firstOrNull { e -> e.sets.any { it.id == key.setId } }
@@ -245,7 +279,11 @@ class WorkoutViewModel(
         if (_state.value.finishing) return
         if (_state.value.invalid.isNotEmpty()) { _state.update { it.copy(error = R.string.invalid_set_values, finishSheet = false) }; return }
         _state.update { it.copy(finishing = true) }
-        command { sessions.finishSession(id) }
+        command {
+            sessions.finishSession(id)
+            onWorkoutSaved()
+            exerciseTimer?.stop(id)
+        }
     }
 
     private fun command(action: suspend () -> Unit) {

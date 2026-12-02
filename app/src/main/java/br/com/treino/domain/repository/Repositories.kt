@@ -33,6 +33,7 @@ interface SessionRepository {
     suspend fun updateSet(id: UUID, weightKg: Double?, reps: Int?, durationSeconds: Int?)
     suspend fun editSet(id: UUID, edit: SetValueEdit)
     suspend fun completeSet(id: UUID)
+    suspend fun completeTimedSet(id: UUID, durationSeconds: Int, startRest: Boolean): Boolean
     suspend fun addSet(exerciseSessionId: UUID): UUID
     suspend fun addExercise(sessionId: UUID, exerciseId: UUID, addition: SessionExerciseAddition, saveToTemplate: Boolean): UUID { error("Unsupported operation") }
     suspend fun removeAddedSet(id: UUID)

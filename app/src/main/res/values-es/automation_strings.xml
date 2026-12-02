@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="exercise_timer_open">Temporizador</string>
+    <string name="exercise_timer_title">Tiempo de la serie</string>
+    <string name="exercise_timer_goal">Objetivo mínimo: %1$s</string>
+    <string name="exercise_timer_start">Iniciar</string>
+    <string name="exercise_timer_finish">Terminar serie</string>
+    <string name="exercise_timer_goal_reached">Objetivo de tiempo alcanzado</string>
+    <string name="exercise_timer_automatic_rest">Terminar al alcanzar el objetivo</string>
+    <string name="exercise_timer_automatic_hint">Termina la serie e inicia el descanso si está activado. Con la opción desactivada, el reloj sigue contando.</string>
+    <string name="exercise_timer_error">No se pudo actualizar el temporizador de la serie.</string>
+    <string name="automatic_backup_title">Copia automática</string>
+    <string name="automatic_backup_explainer">Las copias JSON se guardan en la carpeta elegida. La app conserva una copia reciente por cada opción activada. Android determina cuándo se realiza la copia diaria.</string>
+    <string name="automatic_backup_choose_folder">Elegir carpeta</string>
+    <string name="automatic_backup_change_folder">Cambiar carpeta</string>
+    <string name="automatic_backup_folder">Carpeta: %1$s</string>
+    <string name="automatic_backup_after_workout">Al terminar un entrenamiento</string>
+    <string name="automatic_backup_daily">A diario</string>
+    <string name="automatic_backup_last">Última copia automática: %1$s</string>
+    <string name="automatic_backup_failed">No se pudo guardar la copia automática. Revisa el espacio disponible y el acceso a la carpeta.</string>
+</resources>

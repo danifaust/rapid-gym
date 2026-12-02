@@ -34,6 +34,7 @@ internal fun WorkoutSetRow(set: SetLog, exerciseName: String, state: WorkoutUiSt
     onComplete: () -> Unit, onRemove: () -> Unit, onDoneEditing: () -> Unit,
     onRequestFocus: (WorkoutFieldKey) -> Unit,
     active: Boolean = false,
+    onStartTimer: (() -> Unit)? = null,
 ) {
     val warmupBadge = stringResource(R.string.warmup_badge)
     val number = seriesNumber(set, state.session)
@@ -129,6 +130,11 @@ internal fun WorkoutSetRow(set: SetLog, exerciseName: String, state: WorkoutUiSt
         } else Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             badge(); Row(Modifier.weight(1f), horizontalArrangement = Arrangement.spacedBy(8.dp), content = fields); done()
         }
+        if (onStartTimer != null) TextButton(
+            onClick = onStartTimer,
+            enabled = state.exerciseCountdown == null && !state.finishing,
+            modifier = Modifier.align(Alignment.End).heightIn(min = 48.dp).testTag("start_exercise_timer_${set.id}"),
+        ) { Text(stringResource(R.string.exercise_timer_open)) }
       }
         val achievement = state.achievements[set.id]
         val message = when {

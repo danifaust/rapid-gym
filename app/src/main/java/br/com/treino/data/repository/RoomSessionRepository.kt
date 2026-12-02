@@ -98,16 +98,32 @@ class RoomSessionRepository(
         } else {
             require((set.reps ?: 0) > 0) { "Enter repetitions first" }
         }
+        recordCompletion(set, exercise, duration, startRest = true)
+    }
+
+    override suspend fun completeTimedSet(id: UUID, durationSeconds: Int, startRest: Boolean) = db.withTransaction {
+        require(durationSeconds > 0)
+        val dao = db.sessions()
+        val set = dao.getSet(id)?.takeIf { it.status == SetStatus.PENDING || it.status == SetStatus.ACTIVE }
+            ?: return@withTransaction false
+        val exercise = dao.getExerciseSession(set.exerciseSessionId) ?: return@withTransaction false
+        val workout = dao.getSession(exercise.workoutSessionId) ?: return@withTransaction false
+        if (workout.session.finishedAt != null || set.prescription.minDurationSeconds == null) return@withTransaction false
+        recordCompletion(set.copy(durationEdited = true), exercise, durationSeconds, startRest)
+        true
+    }
+
+    private suspend fun recordCompletion(set: SetLogEntity, exercise: ExerciseSessionEntity, duration: Int?, startRest: Boolean) {
         val now = clock.instant()
         val completed = set.copy(durationSeconds = duration, status = SetStatus.COMPLETED, completedAt = now)
         db.sessions().updateSet(completed)
-        if (timed) repeatIntoFollowingSets(completed, CopyField.DURATION)
+        if (set.prescription.minDurationSeconds != null) repeatIntoFollowingSets(completed, CopyField.DURATION)
         else {
             repeatIntoFollowingSets(completed, CopyField.WEIGHT)
             repeatIntoFollowingSets(completed, CopyField.REPS)
         }
         db.sessions().setRestDeadline(exercise.workoutSessionId,
-            if (exercise.restSecondsSnapshot > 0 && settings?.settings?.first()?.restTimerEnabled != false) now.plusSeconds(exercise.restSecondsSnapshot.toLong()) else null)
+            if (startRest && exercise.restSecondsSnapshot > 0 && settings?.settings?.first()?.restTimerEnabled != false) now.plusSeconds(exercise.restSecondsSnapshot.toLong()) else null)
     }
 
     override suspend fun editSet(id: UUID, edit: SetValueEdit) = db.withTransaction {
