@@ -13,8 +13,8 @@ android {
         applicationId = "br.com.treino"
         minSdk = 26
         targetSdk = 36
-        versionCode = 30
-        versionName = "0.13.0"
+        versionCode = 31
+        versionName = "0.13.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildTypes {
