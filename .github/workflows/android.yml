@@ -43,6 +43,12 @@ jobs:
             echo "::error::Android SDK Platform 36 and Build Tools 35.0.0 are required."
             exit 1
           fi
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: app/build/robolectric-maven/org/robolectric/android-all-instrumented
+          key: robolectric-${{ runner.os }}-${{ hashFiles('scripts/ci/prefetch-robolectric.sh') }}
+      - name: Prepare Robolectric test runtimes
+        run: bash scripts/ci/prefetch-robolectric.sh
       - name: Run tests and build the unsigned release bundle
         run: ./gradlew --no-daemon :app:testDebugUnitTest :app:bundleRelease
       - name: Store the unsigned bundle
