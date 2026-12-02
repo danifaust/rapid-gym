@@ -31,3 +31,11 @@ The [Android workflow](.github/workflows/android.yml) runs tests and builds
 the release bundle. The Google Play app uses `com.danifoust.rapidgym`.
 See the [internal testing setup](docs/google-play-ci.md) for signing and
 publishing from GitHub Actions.
+
+## License
+
+Rapid Gym is source-available under the [Rapid Gym Noncommercial and Free Distribution License](LICENSE).
+You may use, modify, and share it for noncommercial purposes. The app and
+modified versions must be free to access and distribute. Commercial use,
+paid distribution, and monetization are prohibited by the license.
+Third-party components are subject to their own license notices.
