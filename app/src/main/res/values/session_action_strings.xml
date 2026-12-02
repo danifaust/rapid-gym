@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_notes">Notas deste treino</string>
+    <string name="exercise_actions">Ações de %1$s</string>
+    <string name="replace_exercise">Trocar exercício</string>
+    <string name="replace_today">Trocar só neste treino</string>
+    <string name="replace_future">Neste treino e no programa</string>
+    <string name="replace_today_hint">As séries concluídas ficam registradas no exercício original. As pendentes serão transferidas para o substituto com valores em branco. O programa não muda. Você poderá desfazer.</string>
+    <string name="replace_future_hint">Troca as séries pendentes deste treino e altera o programa para os próximos. As séries já concluídas ficam no exercício original. O histórico anterior é preservado.</string>
+    <string name="replace_prescription_hint">As séries, metas e descanso atuais serão mantidos. Confira se são adequados ao exercício escolhido.</string>
+    <string name="session_move_up">Mover para cima só hoje</string>
+    <string name="session_move_down">Mover para baixo só hoje</string>
+    <string name="remove_session_exercise">Remover deste treino</string>
+    <string name="remove_session_exercise_hint">Excluir este exercício e os valores registrados nele do treino em andamento? Se houver uma série concluída nele, o descanso atual será encerrado. O programa e os treinos salvos são preservados.</string>
+</resources>

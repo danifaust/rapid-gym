@@ -1,0 +1,340 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Treino program exchange v1",
+  "description": "Program templates only. Repetition/duration bounds must be ordered. Runtime validation also limits the document to 2 MiB, 1000 exercise occurrences, and 10000 sets in total.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "type": {
+      "const": "program"
+    },
+    "program": {
+      "$ref": "#/$defs/program"
+    }
+  },
+  "required": [
+    "schema_version",
+    "type",
+    "program"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "repetition_bounds": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "target": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      },
+      "required": [
+        "min",
+        "max"
+      ],
+      "additionalProperties": false
+    },
+    "duration_bounds": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "min",
+        "max"
+      ],
+      "additionalProperties": false
+    },
+    "explicit_set": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional source metadata. Device UUIDs do not establish portable exercise identity."
+        },
+        "type": {
+          "enum": [
+            "working",
+            "warmup"
+          ],
+          "default": "working"
+        },
+        "reps": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "$ref": "#/$defs/repetition_bounds"
+            }
+          ]
+        },
+        "duration_seconds": {
+          "$ref": "#/$defs/duration_bounds"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "required": [
+            "reps"
+          ],
+          "not": {
+            "required": [
+              "duration_seconds"
+            ]
+          }
+        },
+        {
+          "required": [
+            "duration_seconds"
+          ],
+          "not": {
+            "required": [
+              "reps"
+            ]
+          }
+        }
+      ]
+    },
+    "prescription": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "sets": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            },
+            "reps": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                {
+                  "$ref": "#/$defs/repetition_bounds"
+                }
+              ]
+            },
+            "rest_seconds": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 86400,
+              "default": 0
+            }
+          },
+          "required": [
+            "sets",
+            "reps"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "sets": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            },
+            "duration_seconds": {
+              "$ref": "#/$defs/duration_bounds"
+            },
+            "rest_seconds": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 86400,
+              "default": 0
+            }
+          },
+          "required": [
+            "duration_seconds"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "sets": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 100,
+              "items": {
+                "$ref": "#/$defs/explicit_set"
+              }
+            },
+            "rest_seconds": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 86400,
+              "default": 0
+            }
+          },
+          "required": [
+            "sets"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "exercise": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional source metadata. Device UUIDs do not establish portable exercise identity."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300,
+          "pattern": "\\S"
+        },
+        "equipment": {
+          "type": "string",
+          "maxLength": 300,
+          "default": ""
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 10000
+        },
+        "aliases": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300,
+            "pattern": "\\S"
+          },
+          "default": []
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "additionalProperties": false
+    },
+    "workout_exercise": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional source metadata. Device UUIDs do not establish portable exercise identity."
+        },
+        "exercise": {
+          "$ref": "#/$defs/exercise"
+        },
+        "prescription": {
+          "$ref": "#/$defs/prescription"
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 10000
+        }
+      },
+      "required": [
+        "exercise",
+        "prescription"
+      ],
+      "additionalProperties": false
+    },
+    "workout": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional source metadata. Device UUIDs do not establish portable exercise identity."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300,
+          "pattern": "\\S"
+        },
+        "exercises": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/workout_exercise"
+          }
+        }
+      },
+      "required": [
+        "name",
+        "exercises"
+      ],
+      "additionalProperties": false
+    },
+    "program": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional source metadata. Device UUIDs do not establish portable exercise identity."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300,
+          "pattern": "\\S"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 10000
+        },
+        "workouts": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "$ref": "#/$defs/workout"
+          }
+        }
+      },
+      "required": [
+        "name",
+        "workouts"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,5414 @@
+{
+  "version": 2,
+  "sourceRevision": "treino-anatomy-2026-11-25-flexor-abcd",
+  "entries": [
+    {
+      "id": "dff06068-6cf5-324a-9123-927f2d3bd75e",
+      "name": "Pulley Frente Neutra Aberta",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Costas",
+      "equipmentTags": [
+        "machine",
+        "cable"
+      ],
+      "aliases": [
+        "puxada neutra aberta",
+        "pulley neutro"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Pulley Frente Neutra Aberta",
+          "steps": [
+            "Ajuste o banco e firme as coxas no apoio. Comece com os braços elevados.",
+            "Segure os apoios paralelos com as palmas voltadas uma para a outra e as mãos afastadas.",
+            "Mantenha o tronco estável e conduza os cotovelos para baixo, trazendo os puxadores à frente do corpo.",
+            "Volte com controle até a posição inicial, sem deixar a carga despencar."
+          ],
+          "cues": [
+            "A puxada é à frente do corpo. Não use balanço do tronco para completar a repetição."
+          ],
+          "note": "Demonstração de puxada com pegada neutra aberta; apoios e regulagens variam entre aparelhos.",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-00.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais"
+          ],
+          "secondaryMuscles": [
+            "Bíceps"
+          ],
+          "regions": [
+            {
+              "left": 0.11848958333333333,
+              "top": 0.0,
+              "right": 0.4342447916666667,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.6184895833333334,
+              "top": 0.0,
+              "right": 0.9342447916666666,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4b9ff9db-fef6-3672-9382-b0a61ed75fbb",
+      "name": "Pulldown Máquina",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Costas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "puxada articulada",
+        "lat pulldown"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Pulldown Máquina",
+          "steps": [
+            "Ajuste o banco e firme as coxas no apoio. Comece com os braços elevados.",
+            "Mantenha o tronco estável e conduza os cotovelos para baixo, trazendo os puxadores à frente do corpo.",
+            "Volte com controle até a posição inicial, sem deixar a carga despencar."
+          ],
+          "cues": [
+            "A puxada é à frente do corpo. Não use balanço do tronco para completar a repetição."
+          ],
+          "note": "Demonstração de puxada em máquina com braços articulados. Confira banco, apoios e pegada do seu aparelho.",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/approved-pulldown.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais"
+          ],
+          "secondaryMuscles": [
+            "Bíceps"
+          ],
+          "regions": [
+            {
+              "left": 0.026,
+              "top": 0.146,
+              "right": 0.487,
+              "bottom": 0.875
+            },
+            {
+              "left": 0.505,
+              "top": 0.146,
+              "right": 0.973,
+              "bottom": 0.875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0a8c0b7-5af2-3708-967f-d9cdac2b9e3a",
+      "name": "Remada Baixa Neutra",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Costas",
+      "equipmentTags": [
+        "machine",
+        "cable"
+      ],
+      "aliases": [
+        "remada sentada",
+        "cable row"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Remada Baixa Neutra",
+          "steps": [
+            "Apoie os pés e sente-se com o tronco estável. Segure o puxador com as palmas voltadas uma para a outra.",
+            "Puxe em direção ao abdômen, levando os cotovelos para trás junto ao corpo.",
+            "Estenda novamente os braços com controle, mantendo a posição do tronco."
+          ],
+          "cues": [
+            "Não transforme a remada em balanço de lombar. Mantenha ombros afastados das orelhas."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-00.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais, romboides e trapézio médio"
+          ],
+          "secondaryMuscles": [
+            "Bíceps"
+          ],
+          "regions": [
+            {
+              "left": 0.052083333333333336,
+              "top": 0.5,
+              "right": 0.4680989583333333,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5520833333333334,
+              "top": 0.5,
+              "right": 0.9680989583333334,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "114029e5-1d6f-3289-8ec0-4ddf6695a0c2",
+      "name": "Crucifixo Inverso",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Ombros",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "voador inverso",
+        "reverse pec deck",
+        "crucifixo invertido na máquina"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Crucifixo Inverso",
+          "steps": [
+            "Ajuste o banco e apoie o peito no encosto, de frente para a máquina.",
+            "Com os cotovelos levemente flexionados, abra os braços para os lados.",
+            "Volte à frente com controle, sem bater os pesos."
+          ],
+          "cues": [
+            "Mantenha o peito apoiado e evite elevar os ombros durante a abertura."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-01.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Deltoide posterior"
+          ],
+          "secondaryMuscles": [
+            "Romboides e trapézio médio"
+          ],
+          "regions": [
+            {
+              "left": 0.07682291666666667,
+              "top": 0.0,
+              "right": 0.4225260416666667,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5768229166666666,
+              "top": 0.0,
+              "right": 0.9225260416666666,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "381a777b-04fa-311c-9665-ca58d3f4f4e3",
+      "name": "Rosca Scott",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Braços",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "scott máquina",
+        "preacher curl"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rosca Scott",
+          "steps": [
+            "Ajuste o banco e apoie a parte de trás dos braços no apoio Scott.",
+            "Flexione os cotovelos para aproximar a carga dos ombros, sem tirar os braços do apoio.",
+            "Retorne devagar à extensão confortável dos cotovelos."
+          ],
+          "cues": [
+            "O movimento ocorre no cotovelo. Não use o tronco para arrancar a carga."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-01.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Bíceps"
+          ],
+          "secondaryMuscles": [
+            "Braquial e braquiorradial"
+          ],
+          "regions": [
+            {
+              "left": 0.08919270833333333,
+              "top": 0.5,
+              "right": 0.4127604166666667,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5891927083333334,
+              "top": 0.5,
+              "right": 0.9127604166666666,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "89e2a147-cfed-3e85-9a7b-2c451e917975",
+      "name": "Rosca Martelo",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Braços",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "hammer curl"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rosca Martelo",
+          "steps": [
+            "Fique em pé com os halteres ao lado do corpo e as palmas voltadas uma para a outra.",
+            "Flexione os cotovelos mantendo a pegada neutra e os braços próximos do tronco.",
+            "Baixe os halteres com controle até a posição inicial."
+          ],
+          "cues": [
+            "Não gire os punhos nem balance o corpo para levantar a carga."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-02.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Braquial e bíceps"
+          ],
+          "secondaryMuscles": [
+            "Braquiorradial"
+          ],
+          "regions": [
+            {
+              "left": 0.16927083333333334,
+              "top": 0.0,
+              "right": 0.3385416666666667,
+              "bottom": 0.48046875
+            },
+            {
+              "left": 0.6692708333333334,
+              "top": 0.0,
+              "right": 0.8385416666666666,
+              "bottom": 0.48046875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33cb603d-934a-32b9-9bf4-d6063bf42485",
+      "name": "Esteira",
+      "equipment": "treadmill",
+      "equipmentLabel": "Esteira",
+      "group": "Cardio",
+      "equipmentTags": [
+        "treadmill"
+      ],
+      "aliases": [
+        "caminhada",
+        "corrida",
+        "treadmill",
+        "corrida na esteira"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Esteira",
+          "steps": [
+            "Suba na esteira com ela parada ou em velocidade baixa e prenda a chave de segurança, quando houver.",
+            "Ajuste velocidade e inclinação conforme seu treino. Caminhe com passos controlados.",
+            "Reduza a velocidade antes de terminar e só desça quando a lona parar."
+          ],
+          "cues": [
+            "A demonstração mostra o movimento da caminhada. Ajuste velocidade e inclinação conforme a sua ficha."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-02.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps, glúteos e panturrilhas"
+          ],
+          "secondaryMuscles": [
+            "Posteriores da coxa"
+          ],
+          "regions": [
+            {
+              "left": 0.047526041666666664,
+              "top": 0.48046875,
+              "right": 0.4459635416666667,
+              "bottom": 0.974609375
+            },
+            {
+              "left": 0.5475260416666666,
+              "top": 0.48046875,
+              "right": 0.9459635416666666,
+              "bottom": 0.974609375
+            }
+          ]
+        },
+        {
+          "key": "run",
+          "title": "Corrida na esteira",
+          "steps": [
+            "Ajuste a esteira e a chave de segurança. Aumente a velocidade gradualmente, conforme seu treino.",
+            "Corra em posição ereta e com passadas regulares, mantendo espaço em relação ao painel.",
+            "Reduza a velocidade de forma gradual para encerrar."
+          ],
+          "cues": [
+            "Escolha caminhada ou corrida conforme sua ficha. A demonstração não define velocidade ou intensidade."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-03.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps, glúteos e panturrilhas"
+          ],
+          "secondaryMuscles": [
+            "Posteriores da coxa"
+          ],
+          "regions": [
+            {
+              "left": 0.051432291666666664,
+              "top": 0.0,
+              "right": 0.4388020833333333,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5514322916666666,
+              "top": 0.0,
+              "right": 0.9388020833333334,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8019083-3aee-3f22-9fce-f21b07ad33d1",
+      "name": "Supino 30° Bilateral",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Peito",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "supino inclinado halteres",
+        "incline dumbbell press",
+        "supino inclinado com halteres"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Supino 30° Bilateral",
+          "steps": [
+            "Ajuste o banco inclinado, apoie os pés e mantenha costas e ombros apoiados.",
+            "Comece com a carga ao lado da parte alta do peito e empurre para cima.",
+            "Flexione os cotovelos e retorne com controle à posição inicial."
+          ],
+          "cues": [
+            "No Supino 30° Bilateral, siga a inclinação de 30° da sua ficha. O desenho ilustra o movimento, não a regulagem exata do banco."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-03.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Peitoral maior, porção clavicular"
+          ],
+          "secondaryMuscles": [
+            "Deltoide anterior e tríceps"
+          ],
+          "regions": [
+            {
+              "left": 0.08919270833333333,
+              "top": 0.5,
+              "right": 0.443359375,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5891927083333334,
+              "top": 0.5,
+              "right": 0.943359375,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92a5585e-14c7-32cc-9177-f1ffbd0d6ed1",
+      "name": "Supino Reto Vertical",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Peito",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "chest press",
+        "supino máquina"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Supino Reto Vertical",
+          "steps": [
+            "Ajuste a altura do banco para que as mãos comecem próximas da linha do peito.",
+            "Com costas apoiadas, empurre os puxadores à frente estendendo os cotovelos.",
+            "Retorne com controle, sem perder o contato com o encosto."
+          ],
+          "cues": [
+            "Aparelhos variam. Use o apoio e a trajetória da sua máquina sem elevar os ombros."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-04.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Peitoral maior"
+          ],
+          "secondaryMuscles": [
+            "Deltoide anterior e tríceps"
+          ],
+          "regions": [
+            {
+              "left": 0.09244791666666667,
+              "top": 0.0,
+              "right": 0.4368489583333333,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5924479166666666,
+              "top": 0.0,
+              "right": 0.9368489583333334,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79f6ce10-1ab4-3deb-8279-7849a71de6b9",
+      "name": "Crucifixo no Voador",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Peito",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "peck deck",
+        "voador"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Crucifixo no Voador",
+          "steps": [
+            "Ajuste o banco para alinhar os apoios ou puxadores à linha do peito.",
+            "Mantenha as costas apoiadas e aproxime os braços à frente do corpo.",
+            "Reabra os braços com controle até uma amplitude confortável."
+          ],
+          "cues": [
+            "Não force os braços muito para trás nem balance o tronco para fechar o movimento."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-04.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Peitoral maior"
+          ],
+          "secondaryMuscles": [
+            "Deltoide anterior"
+          ],
+          "regions": [
+            {
+              "left": 0.09375,
+              "top": 0.5,
+              "right": 0.439453125,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.59375,
+              "top": 0.5,
+              "right": 0.939453125,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f35ee81c-c9b2-3f3b-8771-b92e244021c1",
+      "name": "Elevação Lateral",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Ombros",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "lateral raise"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Elevação Lateral",
+          "steps": [
+            "Fique em pé com halteres ao lado do corpo e cotovelos levemente flexionados.",
+            "Eleve os braços para os lados até aproximadamente a linha dos ombros.",
+            "Desça os braços lentamente até o início."
+          ],
+          "cues": [
+            "Conduza os braços, sem encolher os ombros ou usar impulso das pernas."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-05.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Deltoide lateral"
+          ],
+          "secondaryMuscles": [
+            "Supraespinal e trapézio superior"
+          ],
+          "regions": [
+            {
+              "left": 0.09765625,
+              "top": 0.0,
+              "right": 0.4153645833333333,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.59765625,
+              "top": 0.0,
+              "right": 0.9153645833333334,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f92b9b5-4704-365c-aaa2-9ff7f2f4b501",
+      "name": "Desenvolvimento Neutro",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Ombros",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "shoulder press neutro"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Desenvolvimento Neutro",
+          "steps": [
+            "Ajuste o banco para começar com as mãos perto da altura dos ombros e as costas apoiadas.",
+            "Segure os apoios paralelos com palmas voltadas uma para a outra e empurre para cima.",
+            "Retorne com controle, mantendo o tronco apoiado."
+          ],
+          "cues": [
+            "A demonstração usa pegada neutra. A regulagem e o formato dos braços da sua máquina podem variar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-05.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Deltoides anterior e lateral"
+          ],
+          "secondaryMuscles": [
+            "Tríceps"
+          ],
+          "regions": [
+            {
+              "left": 0.11067708333333333,
+              "top": 0.5,
+              "right": 0.4088541666666667,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.6106770833333334,
+              "top": 0.5,
+              "right": 0.9088541666666666,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "236d3ba4-8b03-3d23-bc61-e666c64d34b1",
+      "name": "Tríceps Pulley",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Braços",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "tríceps na polia",
+        "pushdown barra"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Tríceps Pulley",
+          "steps": [
+            "Fique à frente da polia alta, segure o puxador e mantenha os braços próximos ao tronco.",
+            "Estenda os cotovelos empurrando o puxador para baixo.",
+            "Flexione novamente os cotovelos com controle, sem deixar os braços avançarem."
+          ],
+          "cues": [
+            "Mantenha o movimento nos cotovelos, sem empurrar com o corpo todo."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-06.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps"
+          ],
+          "secondaryMuscles": [
+            "Ancôneo"
+          ],
+          "regions": [
+            {
+              "left": 0.14322916666666666,
+              "top": 0.0,
+              "right": 0.4029947916666667,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.6432291666666666,
+              "top": 0.0,
+              "right": 0.9029947916666666,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "285d17da-e50b-3782-a15e-7b4a45190044",
+      "name": "Tríceps Máquina",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Braços",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "extensão de tríceps máquina"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Mergulho sentado",
+          "steps": [
+            "Ajuste o banco e o apoio das coxas. Segure as alavancas ao lado do corpo.",
+            "Mantenha o tronco apoiado e empurre as alavancas para baixo estendendo os cotovelos.",
+            "Retorne com controle sem elevar os ombros."
+          ],
+          "cues": [
+            "Os braços ficam ao lado do tronco; este modelo não usa apoio frontal para os cotovelos."
+          ],
+          "note": "Máquina de mergulho sentado. Se seu aparelho tem apoio frontal para os braços, escolha a outra variante.",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-42.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps"
+          ],
+          "secondaryMuscles": [
+            "Peitoral maior e deltoide anterior"
+          ],
+          "regions": [
+            {
+              "left": 0.06640625,
+              "top": 0.4501953125,
+              "right": 0.4635416666666667,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.56640625,
+              "top": 0.4501953125,
+              "right": 0.9635416666666666,
+              "bottom": 1.0
+            }
+          ]
+        },
+        {
+          "key": "supported",
+          "title": "Extensão com braços apoiados",
+          "steps": [
+            "Ajuste o banco e apoie os braços na máquina de extensão de tríceps.",
+            "Estenda os cotovelos empurrando os apoios, mantendo o tronco estável.",
+            "Retorne à flexão dos cotovelos com controle."
+          ],
+          "cues": [
+            "Posicione os cotovelos de acordo com o eixo e os apoios da sua máquina."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-06.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps"
+          ],
+          "secondaryMuscles": [
+            "Ancôneo"
+          ],
+          "regions": [
+            {
+              "left": 0.1015625,
+              "top": 0.5,
+              "right": 0.423828125,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.6015625,
+              "top": 0.5,
+              "right": 0.923828125,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfbe07f4-3b62-3c64-bb4c-bfe1a24e6482",
+      "name": "Leg Press Horizontal",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "prensa horizontal"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Horizontal com banco móvel",
+          "steps": [
+            "Ajuste o banco e apoie os pés por inteiro na plataforma fixa.",
+            "Empurre a plataforma afastando o banco até quase estender os joelhos, sem travá-los.",
+            "Volte com controle mantendo quadril e costas apoiados."
+          ],
+          "cues": [
+            "Mantenha os joelhos acompanhando a direção dos pés e não tire o quadril do banco."
+          ],
+          "note": "Neste modelo o banco se desloca horizontalmente. Não representa leg press inclinado nem plataforma que sobe em arco.",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-42.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps e glúteos"
+          ],
+          "secondaryMuscles": [
+            "Posteriores da coxa"
+          ],
+          "regions": [
+            {
+              "left": 0.0,
+              "top": 0.0,
+              "right": 0.5,
+              "bottom": 0.4501953125
+            },
+            {
+              "left": 0.5,
+              "top": 0.0,
+              "right": 1.0,
+              "bottom": 0.4501953125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7048b50d-a1bc-391b-a1aa-09fc1437cf9d",
+      "name": "Banco Extensor",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "cadeira extensora",
+        "extensão de joelhos"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Banco Extensor",
+          "steps": [
+            "Ajuste o banco e alinhe os joelhos ao eixo da máquina. Posicione o rolo na parte baixa das pernas.",
+            "Estenda os joelhos levantando o rolo, sem sair do banco.",
+            "Retorne à flexão com controle."
+          ],
+          "cues": [
+            "Mantenha as costas apoiadas e não use impulso para começar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-07.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps"
+          ],
+          "secondaryMuscles": [
+            "Estabilizadores do tronco"
+          ],
+          "regions": [
+            {
+              "left": 0.059895833333333336,
+              "top": 0.5,
+              "right": 0.4205729166666667,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5598958333333334,
+              "top": 0.5,
+              "right": 0.9205729166666666,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f27fbb5-5c40-34f1-8ee4-aef8e24d284c",
+      "name": "Banco Adutor",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "cadeira adutora",
+        "adução de quadril"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Banco Adutor",
+          "steps": [
+            "Sente-se com as costas apoiadas e regule os apoios na parte interna das coxas.",
+            "Aproxime as pernas contra a resistência da máquina.",
+            "Reabra com controle até a amplitude regulada."
+          ],
+          "cues": [
+            "Mantenha o quadril no banco. Não aumente a abertura além do confortável."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-08.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Adutores"
+          ],
+          "secondaryMuscles": [
+            "Estabilizadores do quadril"
+          ],
+          "regions": [
+            {
+              "left": 0.08072916666666667,
+              "top": 0.0,
+              "right": 0.4251302083333333,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5807291666666666,
+              "top": 0.0,
+              "right": 0.9251302083333334,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed53e98c-2adf-31cf-ac65-b795303cb361",
+      "name": "Banco Flexor",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "cadeira flexora",
+        "flexão de joelhos"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Banco Flexor",
+          "steps": [
+            "Sente com as costas apoiadas e alinhe os joelhos ao eixo da máquina.",
+            "Ajuste a trava sobre as coxas e o rolo atrás da parte inferior das pernas, próximo aos tornozelos.",
+            "Flexione os joelhos levando o rolo para baixo e para trás, sem tirar as coxas do banco.",
+            "Retorne com controle até a posição inicial."
+          ],
+          "cues": [
+            "O rolo de trabalho fica atrás dos tornozelos; a trava de coxas fica por cima das pernas."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-52.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Posteriores da coxa"
+          ],
+          "secondaryMuscles": [
+            "Gastrocnêmio"
+          ],
+          "regions": [
+            {
+              "left": 0.004557291666666667,
+              "top": 0.0693359375,
+              "right": 0.5,
+              "bottom": 0.8916015625
+            },
+            {
+              "left": 0.5045572916666666,
+              "top": 0.0693359375,
+              "right": 1.0,
+              "bottom": 0.8916015625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "738adf11-b80a-315c-a810-eed8f172114b",
+      "name": "Banco Abdutor",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "cadeira abdutora",
+        "abdução de quadril",
+        "abdução máquina",
+        "abdução na máquina"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Banco Abdutor",
+          "steps": [
+            "Sente-se com as costas apoiadas e os apoios na parte externa das coxas.",
+            "Afaste as pernas contra a resistência da máquina.",
+            "Volte aproximando as pernas lentamente."
+          ],
+          "cues": [
+            "Mantenha o tronco estável e não bata os pesos no retorno."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-09.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Glúteos médio e mínimo"
+          ],
+          "secondaryMuscles": [
+            "Tensor da fáscia lata"
+          ],
+          "regions": [
+            {
+              "left": 0.091796875,
+              "top": 0.0,
+              "right": 0.427734375,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.591796875,
+              "top": 0.0,
+              "right": 0.927734375,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20cecb48-8548-3176-9156-942268ba8fa8",
+      "name": "Panturrilha na Máquina ou Leg Press",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "gémeos",
+        "gêmeos",
+        "calf raise"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Panturrilha na Máquina ou Leg Press",
+          "steps": [
+            "Ajuste os apoios da máquina e coloque a parte da frente dos pés na base.",
+            "Eleve os calcanhares contra a resistência, mantendo o corpo estável.",
+            "Desça os calcanhares com controle até a amplitude confortável."
+          ],
+          "cues": [
+            "Evite saltar ou usar os joelhos para impulsionar a carga."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-09.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Gastrocnêmio e sóleo"
+          ],
+          "secondaryMuscles": [
+            "Estabilizadores dos tornozelos"
+          ],
+          "regions": [
+            {
+              "left": 0.12630208333333334,
+              "top": 0.5,
+              "right": 0.376953125,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.6263020833333334,
+              "top": 0.5,
+              "right": 0.876953125,
+              "bottom": 1.0
+            }
+          ]
+        },
+        {
+          "key": "leg_press",
+          "title": "Panturrilha no leg press",
+          "steps": [
+            "Apoie costas e quadril no leg press e mantenha as pernas estáveis, sem travar os joelhos.",
+            "Com a parte da frente dos pés apoiada de forma segura na plataforma, empurre usando os tornozelos.",
+            "Retorne os calcanhares com controle, sem perder o apoio dos pés."
+          ],
+          "cues": [
+            "A repetição vem dos tornozelos, não de flexionar e estender os joelhos."
+          ],
+          "note": "Movimento dos tornozelos; mantenha as pernas estáveis.",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-10.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Gastrocnêmio e sóleo"
+          ],
+          "secondaryMuscles": [
+            "Estabilizadores dos tornozelos"
+          ],
+          "regions": [
+            {
+              "left": 0.0,
+              "top": 0.0,
+              "right": 0.5,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5,
+              "top": 0.0,
+              "right": 1.0,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07e8e8c0-115a-3636-a98d-87fca66e41a0",
+      "name": "Supino reto com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Peito",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "bench press"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Supino reto com barra",
+          "steps": [
+            "Deite no banco reto com pés firmes e ombros apoiados. Posicione a carga acima do peito.",
+            "Flexione os cotovelos e desça a carga de forma controlada em direção ao peito.",
+            "Empurre a carga para cima e retorne à posição inicial, sem perder os apoios."
+          ],
+          "cues": [
+            "Mantenha os punhos alinhados aos antebraços e evite deixar a carga cair sobre o peito."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-10.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Peitoral maior"
+          ],
+          "secondaryMuscles": [
+            "Deltoide anterior e tríceps"
+          ],
+          "regions": [
+            {
+              "left": 0.030598958333333332,
+              "top": 0.5,
+              "right": 0.48046875,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5305989583333334,
+              "top": 0.5,
+              "right": 0.98046875,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c18fee5-e9bc-3ac2-9002-d25833336f15",
+      "name": "Supino reto com halteres",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Peito",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "dumbbell bench press"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Supino reto com halteres",
+          "steps": [
+            "Deite no banco reto com pés firmes e ombros apoiados. Posicione a carga acima do peito.",
+            "Flexione os cotovelos e desça a carga de forma controlada em direção ao peito.",
+            "Empurre a carga para cima e retorne à posição inicial, sem perder os apoios."
+          ],
+          "cues": [
+            "Mantenha os punhos alinhados aos antebraços e evite deixar a carga cair sobre o peito."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-11.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Peitoral maior"
+          ],
+          "secondaryMuscles": [
+            "Deltoide anterior e tríceps"
+          ],
+          "regions": [
+            {
+              "left": 0.07747395833333333,
+              "top": 0.0,
+              "right": 0.4713541666666667,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5774739583333334,
+              "top": 0.0,
+              "right": 0.9713541666666666,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2cbeda12-9c17-39b5-bfc8-443b0f11d938",
+      "name": "Supino inclinado com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Peito",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "incline bench press",
+        "supino inclinado barra"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Supino inclinado com barra",
+          "steps": [
+            "Ajuste o banco inclinado, apoie os pés e mantenha costas e ombros apoiados.",
+            "Comece com a carga ao lado da parte alta do peito e empurre para cima.",
+            "Flexione os cotovelos e retorne com controle à posição inicial."
+          ],
+          "cues": [
+            "No Supino 30° Bilateral, siga a inclinação de 30° da sua ficha. O desenho ilustra o movimento, não a regulagem exata do banco."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-11.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Peitoral maior, porção clavicular"
+          ],
+          "secondaryMuscles": [
+            "Deltoide anterior e tríceps"
+          ],
+          "regions": [
+            {
+              "left": 0.055338541666666664,
+              "top": 0.5,
+              "right": 0.4680989583333333,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5553385416666666,
+              "top": 0.5,
+              "right": 0.9680989583333334,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9da78137-a59c-37f9-8c02-3f9c3ad5c3b8",
+      "name": "Supino declinado com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Peito",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "decline bench press"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Supino declinado com barra",
+          "steps": [
+            "Ajuste o banco declinado e firme os apoios de pernas antes de retirar a barra.",
+            "Desça a barra com controle em direção ao peito, mantendo ombros apoiados.",
+            "Empurre a barra de volta para cima e recoloque-a nos suportes ao terminar."
+          ],
+          "cues": [
+            "Confira o apoio de pernas e a posição dos suportes antes de iniciar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-12.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Peitoral maior, porção esternocostal"
+          ],
+          "secondaryMuscles": [
+            "Deltoide anterior e tríceps"
+          ],
+          "regions": [
+            {
+              "left": 0.004557291666666667,
+              "top": 0.0,
+              "right": 0.4967447916666667,
+              "bottom": 0.494140625
+            },
+            {
+              "left": 0.5045572916666666,
+              "top": 0.0,
+              "right": 0.9967447916666666,
+              "bottom": 0.494140625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f6e7d57-e04d-3dac-916d-6af8e9d7667a",
+      "name": "Crucifixo na polia",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Peito",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "crossover",
+        "cable fly"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Crucifixo na polia",
+          "steps": [
+            "Ajuste os cabos e segure um puxador em cada mão. Dê um passo à frente e estabilize o tronco.",
+            "Com cotovelos levemente flexionados, aproxime as mãos à frente do peito.",
+            "Reabra os braços com controle, sem mudar a flexão dos cotovelos."
+          ],
+          "cues": [
+            "Siga a altura de cabos definida no seu treino. Não force os braços excessivamente para trás."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-12.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Peitoral maior"
+          ],
+          "secondaryMuscles": [
+            "Deltoide anterior"
+          ],
+          "regions": [
+            {
+              "left": 0.048177083333333336,
+              "top": 0.5,
+              "right": 0.453125,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5481770833333334,
+              "top": 0.5,
+              "right": 0.953125,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2886de63-ae22-3443-b778-bec69d8b1b59",
+      "name": "Flexão de braços",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Peito",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "flexão no solo",
+        "push up"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Flexão de braços",
+          "steps": [
+            "Apoie as mãos no chão e estenda o corpo, com abdômen firme.",
+            "Flexione os cotovelos e aproxime o peito do chão sem deixar o quadril cair.",
+            "Empurre o chão para voltar, mantendo o corpo alinhado."
+          ],
+          "cues": [
+            "Mantenha cabeça, tronco e quadril alinhados durante a repetição."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-13.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Peitoral maior e tríceps"
+          ],
+          "secondaryMuscles": [
+            "Deltoide anterior e abdômen"
+          ],
+          "regions": [
+            {
+              "left": 0.020833333333333332,
+              "top": 0.0,
+              "right": 0.4680989583333333,
+              "bottom": 0.41015625
+            },
+            {
+              "left": 0.5208333333333334,
+              "top": 0.0,
+              "right": 0.9680989583333334,
+              "bottom": 0.41015625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe6c77c9-0767-3e15-a013-bd80df3dfceb",
+      "name": "Barra fixa pronada",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Costas",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "pull up",
+        "barra fixa"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Barra fixa pronada",
+          "steps": [
+            "Segure a barra com as palmas voltadas à frente e estabilize o corpo.",
+            "Puxe o corpo conduzindo os cotovelos para baixo, aproximando o peito da barra.",
+            "Desça com controle até a posição inicial."
+          ],
+          "cues": [
+            "Evite chutar ou usar balanço para subir."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-13.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais"
+          ],
+          "secondaryMuscles": [
+            "Bíceps e braquial"
+          ],
+          "regions": [
+            {
+              "left": 0.10221354166666667,
+              "top": 0.41015625,
+              "right": 0.40234375,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.6022135416666666,
+              "top": 0.41015625,
+              "right": 0.90234375,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79830430-5997-30e9-b75c-6521121d30c4",
+      "name": "Barra fixa supinada",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Costas",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "chin up"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Barra fixa supinada",
+          "steps": [
+            "Segure a barra com as palmas voltadas para você e estabilize o corpo.",
+            "Flexione os cotovelos para elevar o corpo em direção à barra.",
+            "Desça lentamente, mantendo o controle dos ombros."
+          ],
+          "cues": [
+            "Evite balanço e não projete o pescoço para alcançar a barra."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-14.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais e bíceps"
+          ],
+          "secondaryMuscles": [
+            "Braquial"
+          ],
+          "regions": [
+            {
+              "left": 0.10416666666666667,
+              "top": 0.0,
+              "right": 0.4095052083333333,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.6041666666666666,
+              "top": 0.0,
+              "right": 0.9095052083333334,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ace84983-c9f0-3aac-a99e-24d20569cb02",
+      "name": "Remada curvada com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Costas",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "barbell row"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Remada curvada com barra",
+          "steps": [
+            "Segure a carga e incline o tronco a partir dos quadris, com joelhos levemente flexionados.",
+            "Puxe a carga em direção ao abdômen, levando os cotovelos para trás.",
+            "Baixe com controle sem alterar a posição do tronco."
+          ],
+          "cues": [
+            "Mantenha a coluna em posição estável. Na remada cavalinho, confira os apoios específicos do aparelho."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-14.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais, romboides e trapézio médio"
+          ],
+          "secondaryMuscles": [
+            "Bíceps e eretores da coluna"
+          ],
+          "regions": [
+            {
+              "left": 0.08723958333333333,
+              "top": 0.5,
+              "right": 0.4264322916666667,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5872395833333334,
+              "top": 0.5,
+              "right": 0.9264322916666666,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0816814b-fed2-3e55-85ce-d1952a9f1d8b",
+      "name": "Remada unilateral com halter",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Costas",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "remada serrote",
+        "one arm row"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Remada unilateral com halter",
+          "steps": [
+            "Apoie uma mão e o joelho no banco e estabilize o tronco. Segure o halter com a outra mão.",
+            "Puxe o halter em direção ao quadril, sem girar o tronco.",
+            "Estenda o braço lentamente e repita antes de trocar o lado."
+          ],
+          "cues": [
+            "Mantenha os ombros nivelados e evite rodar o corpo para levantar o halter."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-15.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais"
+          ],
+          "secondaryMuscles": [
+            "Bíceps, romboides e trapézio médio"
+          ],
+          "regions": [
+            {
+              "left": 0.048177083333333336,
+              "top": 0.0,
+              "right": 0.4563802083333333,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5481770833333334,
+              "top": 0.0,
+              "right": 0.9563802083333334,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de9d9c52-29cb-3e2b-8aa0-f9241abb2f33",
+      "name": "Remada cavalinho",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Costas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "t bar row"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Remada cavalinho",
+          "steps": [
+            "Segure a carga e incline o tronco a partir dos quadris, com joelhos levemente flexionados.",
+            "Puxe a carga em direção ao abdômen, levando os cotovelos para trás.",
+            "Baixe com controle sem alterar a posição do tronco."
+          ],
+          "cues": [
+            "Mantenha a coluna em posição estável. Na remada cavalinho, confira os apoios específicos do aparelho."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-15.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais, romboides e trapézio médio"
+          ],
+          "secondaryMuscles": [
+            "Bíceps e eretores da coluna"
+          ],
+          "regions": [
+            {
+              "left": 0.048828125,
+              "top": 0.5,
+              "right": 0.4420572916666667,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.548828125,
+              "top": 0.5,
+              "right": 0.9420572916666666,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2145d05-5874-363e-b410-8000c2833a7f",
+      "name": "Pullover na polia",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Costas",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "pulldown braços estendidos",
+        "pulldown na polia"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Pullover na polia",
+          "steps": [
+            "Fique à frente da polia alta com os braços elevados e cotovelos levemente flexionados.",
+            "Leve o puxador para baixo em direção às coxas, movendo os braços a partir dos ombros.",
+            "Retorne com controle à posição inicial."
+          ],
+          "cues": [
+            "Mantenha a flexão dos cotovelos praticamente constante e evite arquear a lombar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-16.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais"
+          ],
+          "secondaryMuscles": [
+            "Redondo maior e tríceps, cabeça longa"
+          ],
+          "regions": [
+            {
+              "left": 0.12760416666666666,
+              "top": 0.0,
+              "right": 0.4453125,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.6276041666666666,
+              "top": 0.0,
+              "right": 0.9453125,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f352a4a-f7ba-34f6-b66f-ed1292055a51",
+      "name": "Desenvolvimento com halteres em pé",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Ombros",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "dumbbell shoulder press"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Desenvolvimento com halteres em pé",
+          "steps": [
+            "Fique em pé com os pés firmes e os halteres na altura dos ombros.",
+            "Empurre os halteres para cima mantendo punhos e antebraços alinhados.",
+            "Desça devagar até a posição inicial."
+          ],
+          "cues": [
+            "Mantenha abdômen firme e evite arquear a lombar ou usar impulso das pernas."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-16.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Deltoides anterior e lateral"
+          ],
+          "secondaryMuscles": [
+            "Tríceps"
+          ],
+          "regions": [
+            {
+              "left": 0.15690104166666666,
+              "top": 0.5,
+              "right": 0.349609375,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.6569010416666666,
+              "top": 0.5,
+              "right": 0.849609375,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17cfe150-6fae-3210-a02c-ec70dae1c797",
+      "name": "Desenvolvimento com barra sentado",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Ombros",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "overhead press"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Desenvolvimento com barra sentado",
+          "steps": [
+            "Sente-se com costas apoiadas e segure a barra à frente dos ombros.",
+            "Empurre a barra acima da cabeça sem arquear o tronco.",
+            "Baixe a barra com controle à frente do corpo."
+          ],
+          "cues": [
+            "A barra fica à frente da cabeça. Ajuste o banco e os suportes antes de começar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-17.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Deltoides anterior e lateral"
+          ],
+          "secondaryMuscles": [
+            "Tríceps"
+          ],
+          "regions": [
+            {
+              "left": 0.09309895833333333,
+              "top": 0.0,
+              "right": 0.4283854166666667,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5930989583333334,
+              "top": 0.0,
+              "right": 0.9283854166666666,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3c9b763-3909-3c94-9325-879e3d7fa1dd",
+      "name": "Elevação frontal com halteres",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Ombros",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "front raise"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Elevação frontal com halteres",
+          "steps": [
+            "Fique em pé com os halteres à frente das coxas e o tronco estável.",
+            "Eleve os braços à frente até aproximadamente a altura dos ombros.",
+            "Desça a carga com controle."
+          ],
+          "cues": [
+            "Mantenha uma pequena flexão dos cotovelos e não use balanço do tronco."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-17.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Deltoide anterior"
+          ],
+          "secondaryMuscles": [
+            "Peitoral maior, porção clavicular"
+          ],
+          "regions": [
+            {
+              "left": 0.18098958333333334,
+              "top": 0.5,
+              "right": 0.3854166666666667,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.6809895833333334,
+              "top": 0.5,
+              "right": 0.8854166666666666,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68631af3-2fe2-3015-b13f-22facdc71653",
+      "name": "Crucifixo inverso com halteres",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Ombros",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "rear delt fly",
+        "crucifixo invertido com halteres"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Crucifixo inverso com halteres",
+          "steps": [
+            "Incline o tronco a partir dos quadris e segure os halteres abaixo dos ombros.",
+            "Com cotovelos levemente flexionados, abra os braços para os lados.",
+            "Retorne com controle, mantendo o tronco estável."
+          ],
+          "cues": [
+            "Evite elevar os ombros ou mudar a inclinação do tronco a cada repetição."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-18.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Deltoide posterior"
+          ],
+          "secondaryMuscles": [
+            "Romboides e trapézio médio"
+          ],
+          "regions": [
+            {
+              "left": 0.11393229166666667,
+              "top": 0.0,
+              "right": 0.3971354166666667,
+              "bottom": 0.4697265625
+            },
+            {
+              "left": 0.6139322916666666,
+              "top": 0.0,
+              "right": 0.8971354166666666,
+              "bottom": 0.4697265625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef14258d-80a9-304d-80f4-6e9ca23e4b19",
+      "name": "Face pull",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Ombros",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "puxada para o rosto"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Face pull",
+          "steps": [
+            "Coloque a corda na polia alta e estabilize os pés e o tronco.",
+            "Puxe a corda em direção ao rosto, abrindo as mãos e levando os cotovelos para os lados.",
+            "Estenda os braços de volta com controle."
+          ],
+          "cues": [
+            "Não projete a cabeça para frente nem balance o corpo para puxar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-18.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Deltoide posterior e trapézio médio"
+          ],
+          "secondaryMuscles": [
+            "Romboides e rotadores externos"
+          ],
+          "regions": [
+            {
+              "left": 0.07682291666666667,
+              "top": 0.4697265625,
+              "right": 0.4296875,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5768229166666666,
+              "top": 0.4697265625,
+              "right": 0.9296875,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96305225-1881-384c-bcd8-65ac62e5c36a",
+      "name": "Rosca direta com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Braços",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "barbell curl"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rosca direta com barra",
+          "steps": [
+            "Fique em pé com a carga nas mãos e os braços próximos do tronco.",
+            "Flexione os cotovelos para aproximar a carga dos ombros.",
+            "Estenda os cotovelos lentamente até o início."
+          ],
+          "cues": [
+            "Mantenha os punhos estáveis e evite levar os cotovelos para frente usando impulso."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-19.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Bíceps"
+          ],
+          "secondaryMuscles": [
+            "Braquial e braquiorradial"
+          ],
+          "regions": [
+            {
+              "left": 0.11979166666666667,
+              "top": 0.0,
+              "right": 0.3932291666666667,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.6197916666666666,
+              "top": 0.0,
+              "right": 0.8932291666666666,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4cb7e075-af74-37d3-9a2a-30fa69385a3b",
+      "name": "Rosca direta com halteres",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Braços",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "dumbbell curl",
+        "rosca bíceps"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rosca direta com halteres",
+          "steps": [
+            "Fique em pé com a carga nas mãos e os braços próximos do tronco.",
+            "Flexione os cotovelos para aproximar a carga dos ombros.",
+            "Estenda os cotovelos lentamente até o início."
+          ],
+          "cues": [
+            "Mantenha os punhos estáveis e evite levar os cotovelos para frente usando impulso."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-19.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Bíceps"
+          ],
+          "secondaryMuscles": [
+            "Braquial e braquiorradial"
+          ],
+          "regions": [
+            {
+              "left": 0.16796875,
+              "top": 0.5,
+              "right": 0.3515625,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.66796875,
+              "top": 0.5,
+              "right": 0.8515625,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9633545b-3828-37c9-9a0c-5029e60ebd85",
+      "name": "Rosca concentrada",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Braços",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "concentration curl"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rosca concentrada",
+          "steps": [
+            "Sente-se, incline levemente o tronco e apoie a parte de trás do braço na coxa.",
+            "Flexione o cotovelo para levantar o halter sem perder o apoio.",
+            "Baixe a carga lentamente e troque o lado após completar a série."
+          ],
+          "cues": [
+            "Use o apoio da coxa para estabilizar o braço, sem girar o tronco."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-20.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Bíceps"
+          ],
+          "secondaryMuscles": [
+            "Braquial"
+          ],
+          "regions": [
+            {
+              "left": 0.076171875,
+              "top": 0.0,
+              "right": 0.4427083333333333,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.576171875,
+              "top": 0.0,
+              "right": 0.9427083333333334,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "257c69fe-82be-3a2b-9343-43f93fdaa541",
+      "name": "Rosca Scott com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Braços",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "preacher curl barra"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rosca Scott com barra",
+          "steps": [
+            "Ajuste o banco e apoie a parte de trás dos braços no apoio Scott.",
+            "Flexione os cotovelos para aproximar a carga dos ombros, sem tirar os braços do apoio.",
+            "Retorne devagar à extensão confortável dos cotovelos."
+          ],
+          "cues": [
+            "O movimento ocorre no cotovelo. Não use o tronco para arrancar a carga."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-20.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Bíceps"
+          ],
+          "secondaryMuscles": [
+            "Braquial"
+          ],
+          "regions": [
+            {
+              "left": 0.09505208333333333,
+              "top": 0.5,
+              "right": 0.4264322916666667,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5950520833333334,
+              "top": 0.5,
+              "right": 0.9264322916666666,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d4ab702-063f-332f-9119-924ef11535c8",
+      "name": "Tríceps testa com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Braços",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "skull crusher"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Tríceps testa com barra",
+          "steps": [
+            "Deite no banco e mantenha a barra acima do corpo, com os braços estáveis.",
+            "Flexione os cotovelos para aproximar a barra da região acima da testa, com controle.",
+            "Estenda novamente os cotovelos até o início."
+          ],
+          "cues": [
+            "Não deixe a barra cair em direção ao rosto e mantenha os punhos alinhados."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-21.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps"
+          ],
+          "secondaryMuscles": [
+            "Ancôneo"
+          ],
+          "regions": [
+            {
+              "left": 0.03515625,
+              "top": 0.0,
+              "right": 0.4791666666666667,
+              "bottom": 0.4921875
+            },
+            {
+              "left": 0.53515625,
+              "top": 0.0,
+              "right": 0.9791666666666666,
+              "bottom": 0.4921875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92530195-6697-3b25-b1ad-6c2c6ca5825c",
+      "name": "Tríceps francês com halter",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Braços",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "extensão acima da cabeça"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Tríceps francês com halter",
+          "steps": [
+            "Sente-se com tronco estável e segure o halter acima da cabeça.",
+            "Flexione os cotovelos levando o halter para trás da cabeça.",
+            "Estenda os cotovelos para retornar, sem arquear a lombar."
+          ],
+          "cues": [
+            "Mantenha os braços estáveis e evite abrir excessivamente os cotovelos."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-21.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps, com ênfase na cabeça longa"
+          ],
+          "secondaryMuscles": [
+            "Ancôneo"
+          ],
+          "regions": [
+            {
+              "left": 0.099609375,
+              "top": 0.5,
+              "right": 0.3899739583333333,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.599609375,
+              "top": 0.5,
+              "right": 0.8899739583333334,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7bae35a-e3e7-3603-a3f0-02b6e08c4c9e",
+      "name": "Tríceps com corda",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Braços",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "rope pushdown",
+        "tríceps corda"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Tríceps com corda",
+          "steps": [
+            "Fique à frente da polia alta, segure o puxador e mantenha os braços próximos ao tronco.",
+            "Estenda os cotovelos empurrando o puxador para baixo.",
+            "Flexione novamente os cotovelos com controle, sem deixar os braços avançarem."
+          ],
+          "cues": [
+            "Mantenha o movimento nos cotovelos, sem empurrar com o corpo todo."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-22.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps"
+          ],
+          "secondaryMuscles": [
+            "Ancôneo"
+          ],
+          "regions": [
+            {
+              "left": 0.158203125,
+              "top": 0.0,
+              "right": 0.4075520833333333,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.658203125,
+              "top": 0.0,
+              "right": 0.9075520833333334,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9241a4b7-7a57-3cd9-9cc0-e85b2f61c7a5",
+      "name": "Mergulho nas paralelas",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Braços",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "dips",
+        "tríceps paralelas"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Mergulho nas paralelas",
+          "steps": [
+            "Apoie as mãos nas barras paralelas e estabilize o corpo.",
+            "Flexione os cotovelos para descer em uma amplitude confortável para os ombros.",
+            "Empurre as barras para voltar ao apoio."
+          ],
+          "cues": [
+            "Evite descer além do controle dos ombros e não use balanço das pernas."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-22.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps e peitoral maior"
+          ],
+          "secondaryMuscles": [
+            "Deltoide anterior"
+          ],
+          "regions": [
+            {
+              "left": 0.10286458333333333,
+              "top": 0.5,
+              "right": 0.3880208333333333,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.6028645833333334,
+              "top": 0.5,
+              "right": 0.8880208333333334,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71710f19-8fd2-3241-8e41-e6e1136d7552",
+      "name": "Agachamento livre com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Pernas",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "back squat"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Agachamento livre com barra",
+          "steps": [
+            "Apoie a barra nas costas e estabilize os pés e o tronco antes de sair dos suportes.",
+            "Flexione quadris e joelhos para agachar mantendo os pés apoiados.",
+            "Empurre o chão para voltar de forma controlada."
+          ],
+          "cues": [
+            "Mantenha joelhos acompanhando os pés e use amplitude que preserve o controle do tronco."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-23.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps e glúteos"
+          ],
+          "secondaryMuscles": [
+            "Adutores e eretores da coluna"
+          ],
+          "regions": [
+            {
+              "left": 0.07096354166666667,
+              "top": 0.0,
+              "right": 0.439453125,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5709635416666666,
+              "top": 0.0,
+              "right": 0.939453125,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c99fa95-0f0e-31b0-915e-dbf8f0807cb6",
+      "name": "Agachamento goblet com halter",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Pernas",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "goblet squat"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Agachamento goblet com halter",
+          "steps": [
+            "Segure o halter junto ao peito e estabilize os pés.",
+            "Flexione quadris e joelhos para agachar mantendo a carga próxima ao corpo.",
+            "Empurre o chão para voltar, sem perder a posição do tronco."
+          ],
+          "cues": [
+            "Mantenha os pés apoiados e evite deixar a carga afastar do peito."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-23.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps e glúteos"
+          ],
+          "secondaryMuscles": [
+            "Adutores e abdômen"
+          ],
+          "regions": [
+            {
+              "left": 0.162109375,
+              "top": 0.5,
+              "right": 0.33984375,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.662109375,
+              "top": 0.5,
+              "right": 0.83984375,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fd4bf75-cc12-382b-95d6-a004881f45f4",
+      "name": "Agachamento no Smith",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "smith squat"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Agachamento no Smith",
+          "steps": [
+            "Posicione a barra e os pés no Smith e confira as travas de segurança.",
+            "Destrave a barra e flexione quadris e joelhos em uma amplitude controlada.",
+            "Volte à posição inicial e trave a barra ao encerrar."
+          ],
+          "cues": [
+            "A posição dos pés e a trajetória dependem do seu Smith. Ajuste os apoios antes da série."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-24.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps e glúteos"
+          ],
+          "secondaryMuscles": [
+            "Adutores"
+          ],
+          "regions": [
+            {
+              "left": 0.10091145833333333,
+              "top": 0.0,
+              "right": 0.4095052083333333,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.6009114583333334,
+              "top": 0.0,
+              "right": 0.9095052083333334,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aece2077-116d-3c5a-aa50-84f67205dab3",
+      "name": "Agachamento búlgaro com halteres",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Pernas",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "bulgarian split squat"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Agachamento búlgaro com halteres",
+          "steps": [
+            "Coloque um pé no banco atrás e o outro firme no chão à frente. Segure os halteres ao lado do corpo.",
+            "Flexione a perna da frente para descer, mantendo o equilíbrio.",
+            "Empurre o chão com o pé da frente para subir e depois troque o lado."
+          ],
+          "cues": [
+            "A perna de trás serve de apoio. Mantenha o joelho da frente acompanhando a direção do pé."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-24.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps e glúteos da perna da frente"
+          ],
+          "secondaryMuscles": [
+            "Adutores e estabilizadores do quadril"
+          ],
+          "regions": [
+            {
+              "left": 0.07486979166666667,
+              "top": 0.5,
+              "right": 0.3860677083333333,
+              "bottom": 0.990234375
+            },
+            {
+              "left": 0.5748697916666666,
+              "top": 0.5,
+              "right": 0.8860677083333334,
+              "bottom": 0.990234375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f67f52d3-ab4d-3b85-bf77-b1c7e00efaba",
+      "name": "Afundo com halteres",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Pernas",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "avanço",
+        "dumbbell lunge"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Afundo com halteres",
+          "steps": [
+            "Fique em pé com os halteres ao lado do corpo e dê um passo à frente.",
+            "Flexione os joelhos para descer mantendo o equilíbrio.",
+            "Empurre o chão para retornar e repita do outro lado conforme sua ficha."
+          ],
+          "cues": [
+            "Mantenha os pés afastados lateralmente o suficiente para equilíbrio, sem cruzar as pernas."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-25.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps e glúteos"
+          ],
+          "secondaryMuscles": [
+            "Adutores e estabilizadores do quadril"
+          ],
+          "regions": [
+            {
+              "left": 0.1328125,
+              "top": 0.0,
+              "right": 0.3854166666666667,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.6328125,
+              "top": 0.0,
+              "right": 0.8854166666666666,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "81b3b511-bf19-34f2-9671-5bba7f6ccbed",
+      "name": "Terra romeno com halteres",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Pernas",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "RDL halteres"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Terra romeno com halteres",
+          "steps": [
+            "Segure a carga à frente do corpo e mantenha uma leve flexão dos joelhos.",
+            "Leve o quadril para trás, inclinando o tronco e mantendo a carga próxima às pernas.",
+            "Estenda os quadris para voltar à posição ereta."
+          ],
+          "cues": [
+            "A descida vem do quadril. Não arredonde a coluna nem busque o chão a qualquer custo."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-25.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Posteriores da coxa e glúteos"
+          ],
+          "secondaryMuscles": [
+            "Eretores da coluna"
+          ],
+          "regions": [
+            {
+              "left": 0.15234375,
+              "top": 0.5,
+              "right": 0.3372395833333333,
+              "bottom": 0.9814453125
+            },
+            {
+              "left": 0.65234375,
+              "top": 0.5,
+              "right": 0.8372395833333334,
+              "bottom": 0.9814453125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0f31f81-5f9d-31c2-9765-c112d5153fc0",
+      "name": "Terra romeno com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Pernas",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "RDL barra",
+        "romanian deadlift"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Terra romeno com barra",
+          "steps": [
+            "Segure a carga à frente do corpo e mantenha uma leve flexão dos joelhos.",
+            "Leve o quadril para trás, inclinando o tronco e mantendo a carga próxima às pernas.",
+            "Estenda os quadris para voltar à posição ereta."
+          ],
+          "cues": [
+            "A descida vem do quadril. Não arredonde a coluna nem busque o chão a qualquer custo."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-26.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Posteriores da coxa e glúteos"
+          ],
+          "secondaryMuscles": [
+            "Eretores da coluna"
+          ],
+          "regions": [
+            {
+              "left": 0.10481770833333333,
+              "top": 0.0,
+              "right": 0.4225260416666667,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.6048177083333334,
+              "top": 0.0,
+              "right": 0.9225260416666666,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6a93930-66f7-348e-8cf5-b5bacbe9fedf",
+      "name": "Elevação pélvica com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Pernas",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "hip thrust",
+        "elevação pélvica com peso"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Elevação pélvica com barra",
+          "steps": [
+            "Apoie a parte alta das costas no banco e posicione a barra protegida sobre o quadril.",
+            "Com pés firmes, eleve o quadril mantendo o tronco estável.",
+            "Baixe o quadril com controle sem perder os apoios."
+          ],
+          "cues": [
+            "Evite terminar o movimento arqueando a lombar; a extensão vem dos quadris."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-26.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Glúteo máximo"
+          ],
+          "secondaryMuscles": [
+            "Posteriores da coxa e abdômen"
+          ],
+          "regions": [
+            {
+              "left": 0.017578125,
+              "top": 0.5244140625,
+              "right": 0.4739583333333333,
+              "bottom": 0.98828125
+            },
+            {
+              "left": 0.517578125,
+              "top": 0.5244140625,
+              "right": 0.9739583333333334,
+              "bottom": 0.98828125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d985e058-cbf4-3790-9957-f0edd177d345",
+      "name": "Leg press 45°",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "prensa inclinada"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Leg press 45°",
+          "steps": [
+            "Sente-se com costas e quadril apoiados e pés firmes na plataforma.",
+            "Flexione os joelhos para aproximar a plataforma em uma amplitude que mantenha o quadril apoiado.",
+            "Empurre a plataforma, estendendo as pernas sem travar os joelhos de forma brusca."
+          ],
+          "cues": [
+            "Mantenha os joelhos acompanhando a direção dos pés e não tire o quadril do banco."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-27.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps e glúteos"
+          ],
+          "secondaryMuscles": [
+            "Adutores e posteriores da coxa"
+          ],
+          "regions": [
+            {
+              "left": 0.007161458333333333,
+              "top": 0.0,
+              "right": 0.5,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5071614583333334,
+              "top": 0.0,
+              "right": 1.0,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8d27ba5-5d3b-3483-815a-36a2334d4045",
+      "name": "Panturrilha em pé na máquina",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "standing calf raise"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Panturrilha em pé na máquina",
+          "steps": [
+            "Ajuste os apoios da máquina e coloque a parte da frente dos pés na base.",
+            "Eleve os calcanhares contra a resistência, mantendo o corpo estável.",
+            "Desça os calcanhares com controle até a amplitude confortável."
+          ],
+          "cues": [
+            "Evite saltar ou usar os joelhos para impulsionar a carga."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-09.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Gastrocnêmio e sóleo"
+          ],
+          "secondaryMuscles": [
+            "Estabilizadores dos tornozelos"
+          ],
+          "regions": [
+            {
+              "left": 0.12630208333333334,
+              "top": 0.5,
+              "right": 0.376953125,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.6263020833333334,
+              "top": 0.5,
+              "right": 0.876953125,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c75f27b9-1a77-3bee-b39f-26261ff94ccc",
+      "name": "Abdominal no solo",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "crunch",
+        "abdominal curto"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Abdominal no solo",
+          "steps": [
+            "Deite de costas com joelhos flexionados e pés apoiados.",
+            "Contraia o abdômen e eleve a parte alta das costas em um movimento curto.",
+            "Retorne lentamente ao chão."
+          ],
+          "cues": [
+            "Não puxe a cabeça com as mãos e mantenha o movimento controlado."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-27.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Reto abdominal"
+          ],
+          "secondaryMuscles": [
+            "Oblíquos"
+          ],
+          "regions": [
+            {
+              "left": 0.0,
+              "top": 0.5859375,
+              "right": 0.5,
+              "bottom": 0.96875
+            },
+            {
+              "left": 0.5,
+              "top": 0.5859375,
+              "right": 1.0,
+              "bottom": 0.96875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16bdae00-54e1-3c3b-a663-f8a8d8954258",
+      "name": "Prancha",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "plank",
+        "prancha isométrica"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Prancha",
+          "steps": [
+            "Apoie antebraços e pontas dos pés e alinhe o corpo.",
+            "Mantenha abdômen e glúteos ativos, sem deixar o quadril cair.",
+            "Sustente a posição pelo tempo definido na sua ficha, respirando normalmente."
+          ],
+          "cues": [
+            "É um exercício estático: mantenha a postura em vez de alternar posições."
+          ],
+          "note": "",
+          "static": true,
+          "atlas": "exercise_guides/anatomy/atlas-28.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Abdômen e oblíquos"
+          ],
+          "secondaryMuscles": [
+            "Glúteos e cintura escapular"
+          ],
+          "regions": [
+            {
+              "left": 0.0,
+              "top": 0.0859375,
+              "right": 0.5,
+              "bottom": 0.431640625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2268d3c-ad94-3da9-805d-2fe6a826cc29",
+      "name": "Elevação de pernas deitado",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "lying leg raise",
+        "abdominal infra",
+        "abdominal inferior"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Elevação de pernas deitado",
+          "steps": [
+            "Deite de costas e estabilize o tronco no chão.",
+            "Eleve as pernas de forma controlada sem perder o apoio do tronco.",
+            "Baixe as pernas até uma amplitude que permita manter a lombar estável."
+          ],
+          "cues": [
+            "Evite usar impulso ou aumentar a descida a ponto de arquear a lombar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-28.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Flexores do quadril"
+          ],
+          "secondaryMuscles": [
+            "Abdômen como estabilizador"
+          ],
+          "regions": [
+            {
+              "left": 0.008463541666666666,
+              "top": 0.5,
+              "right": 0.4993489583333333,
+              "bottom": 0.990234375
+            },
+            {
+              "left": 0.5084635416666666,
+              "top": 0.5,
+              "right": 0.9993489583333334,
+              "bottom": 0.990234375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "27608360-63e1-325f-a0f9-0257e669ca9a",
+      "name": "Bicicleta ergométrica",
+      "equipment": "bike",
+      "equipmentLabel": "Bicicleta",
+      "group": "Cardio",
+      "equipmentTags": [
+        "bike"
+      ],
+      "aliases": [
+        "bike",
+        "cycling",
+        "bicicleta"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Bicicleta ergométrica",
+          "steps": [
+            "Ajuste banco e guidão, sente-se e posicione os pés nos pedais.",
+            "Pedale de forma contínua com joelhos acompanhando os pés.",
+            "Ajuste resistência e duração conforme seu treino e reduza o ritmo ao finalizar."
+          ],
+          "cues": [
+            "O desenho não determina carga ou velocidade. Evite balançar o tronco para pedalar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-29.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps e glúteos"
+          ],
+          "secondaryMuscles": [
+            "Posteriores da coxa e panturrilhas"
+          ],
+          "regions": [
+            {
+              "left": 0.12239583333333333,
+              "top": 0.0,
+              "right": 0.380859375,
+              "bottom": 0.4921875
+            },
+            {
+              "left": 0.6223958333333334,
+              "top": 0.0,
+              "right": 0.880859375,
+              "bottom": 0.4921875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f285e814-43a5-3f5d-9c59-7b47e08f4b9e",
+      "name": "Elíptico",
+      "equipment": "elliptical",
+      "equipmentLabel": "Elíptico",
+      "group": "Cardio",
+      "equipmentTags": [
+        "elliptical"
+      ],
+      "aliases": [
+        "elliptical"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Elíptico",
+          "steps": [
+            "Suba com cuidado, apoie os pés nas plataformas e segure os puxadores.",
+            "Mova braços e pernas em ritmo contínuo mantendo o tronco estável.",
+            "Reduza o ritmo antes de parar e desça com as plataformas paradas."
+          ],
+          "cues": [
+            "Ajuste resistência e duração conforme sua ficha, sem transferir todo o peso para os braços."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-29.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps e glúteos"
+          ],
+          "secondaryMuscles": [
+            "Posteriores da coxa, panturrilhas e cintura escapular"
+          ],
+          "regions": [
+            {
+              "left": 0.044921875,
+              "top": 0.5,
+              "right": 0.4153645833333333,
+              "bottom": 0.9951171875
+            },
+            {
+              "left": 0.544921875,
+              "top": 0.5,
+              "right": 0.9153645833333334,
+              "bottom": 0.9951171875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94bce473-3c9b-3972-8c53-4ded3bf21294",
+      "name": "Abdominal inverso",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "abdominal inverso"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Abdominal inverso",
+          "steps": [
+            "Deite com os joelhos flexionados e as mãos ao lado do corpo.",
+            "Aproxime a pelve das costelas, retirando um pouco o quadril do chão.",
+            "Desça devagar e mantenha os joelhos flexionados."
+          ],
+          "cues": [
+            "Não use impulso nem apoie o peso no pescoço."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-30.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Reto abdominal"
+          ],
+          "secondaryMuscles": [
+            "Oblíquos"
+          ],
+          "regions": [
+            {
+              "left": 0.015625,
+              "top": 0.048828125,
+              "right": 0.478515625,
+              "bottom": 0.4326171875
+            },
+            {
+              "left": 0.515625,
+              "top": 0.048828125,
+              "right": 0.978515625,
+              "bottom": 0.4326171875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f9b4ba7-c26f-36fd-a04d-4ef9a8d4f396",
+      "name": "Abdominal bicicleta",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "abdominal bicicleta"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Abdominal bicicleta",
+          "steps": [
+            "Deite e apoie levemente as mãos junto à cabeça.",
+            "Gire o tronco levando o ombro em direção ao joelho oposto, enquanto estende a outra perna.",
+            "Alterne os lados com controle."
+          ],
+          "cues": [
+            "Não puxe a cabeça com as mãos."
+          ],
+          "note": "A demonstração mostra a posição central e uma rotação. Alterne os lados durante a execução.",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-30.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Oblíquos e reto abdominal"
+          ],
+          "secondaryMuscles": [
+            "Flexores do quadril"
+          ],
+          "regions": [
+            {
+              "left": 0.010416666666666666,
+              "top": 0.552734375,
+              "right": 0.4993489583333333,
+              "bottom": 0.916015625
+            },
+            {
+              "left": 0.5104166666666666,
+              "top": 0.552734375,
+              "right": 0.9993489583333334,
+              "bottom": 0.916015625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3f04b1a-47b6-3332-a243-93144f465755",
+      "name": "Abdominal na polia alta",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "abdominal na polia alta"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Abdominal na polia alta",
+          "steps": [
+            "Ajoelhe de frente para a polia alta com a corda junto à cabeça.",
+            "Flexione o tronco aproximando as costelas da pelve.",
+            "Retorne devagar sem puxar a corda com os braços."
+          ],
+          "cues": [
+            "Evite apenas dobrar o quadril; o movimento acontece no tronco."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-31.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Reto abdominal"
+          ],
+          "secondaryMuscles": [
+            "Oblíquos"
+          ],
+          "regions": [
+            {
+              "left": 0.059895833333333336,
+              "top": 0.0,
+              "right": 0.4459635416666667,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5598958333333334,
+              "top": 0.0,
+              "right": 0.9459635416666666,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "792ced11-b359-3f9a-85bb-c917848c6869",
+      "name": "Prancha lateral",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "prancha lateral"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Prancha lateral",
+          "steps": [
+            "Deite de lado com o cotovelo abaixo do ombro.",
+            "Eleve o quadril e mantenha cabeça, tronco e pernas alinhados.",
+            "Sustente respirando e depois faça o outro lado."
+          ],
+          "cues": [
+            "Se precisar, apoie os joelhos no chão para reduzir a dificuldade."
+          ],
+          "note": "",
+          "static": true,
+          "atlas": "exercise_guides/anatomy/atlas-31.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Oblíquos"
+          ],
+          "secondaryMuscles": [
+            "Glúteo médio e estabilizadores do ombro"
+          ],
+          "regions": [
+            {
+              "left": 0.01953125,
+              "top": 0.5849609375,
+              "right": 0.4876302083333333,
+              "bottom": 0.931640625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ada40a4-0353-3385-90ab-c61e9893a13a",
+      "name": "Dead bug",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "dead bug"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Dead bug",
+          "steps": [
+            "Deite com os braços elevados e quadris e joelhos a 90°.",
+            "Estenda um braço e a perna oposta sem arquear a lombar.",
+            "Volte e alterne os lados."
+          ],
+          "cues": [
+            "Reduza a amplitude se a lombar começar a sair do chão."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-32.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Reto abdominal e transverso abdominal"
+          ],
+          "secondaryMuscles": [
+            "Oblíquos"
+          ],
+          "regions": [
+            {
+              "left": 0.0,
+              "top": 0.00390625,
+              "right": 0.5,
+              "bottom": 0.3857421875
+            },
+            {
+              "left": 0.5,
+              "top": 0.00390625,
+              "right": 1.0,
+              "bottom": 0.3857421875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "988da858-9c80-31bd-b6a4-d0f2ae620764",
+      "name": "Pallof press",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "pallof press"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Pallof press",
+          "steps": [
+            "Fique de lado para a polia na altura do peito.",
+            "Segure o puxador com as duas mãos e estenda os braços à frente.",
+            "Resista à rotação, volte ao peito e repita do outro lado."
+          ],
+          "cues": [
+            "Mantenha quadril e tronco voltados para a frente."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-32.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Oblíquos e transverso abdominal"
+          ],
+          "secondaryMuscles": [
+            "Estabilizadores do ombro"
+          ],
+          "regions": [
+            {
+              "left": 0.029296875,
+              "top": 0.3857421875,
+              "right": 0.4388020833333333,
+              "bottom": 0.9892578125
+            },
+            {
+              "left": 0.529296875,
+              "top": 0.3857421875,
+              "right": 0.9388020833333334,
+              "bottom": 0.9892578125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2ccd5b3-17c5-321c-98a9-a682dbbb0c7a",
+      "name": "Extensão lombar no banco 45°",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Costas",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "extensão lombar no banco 45°"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Extensão lombar no banco 45°",
+          "steps": [
+            "Ajuste o apoio abaixo da dobra do quadril e firme os pés.",
+            "Incline o tronco a partir do quadril mantendo a coluna neutra.",
+            "Suba até alinhar o tronco às pernas."
+          ],
+          "cues": [
+            "Não ultrapasse a linha do corpo nem jogue a cabeça para trás."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-33.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Eretores da coluna"
+          ],
+          "secondaryMuscles": [
+            "Glúteos e posteriores da coxa"
+          ],
+          "regions": [
+            {
+              "left": 0.07552083333333333,
+              "top": 0.0,
+              "right": 0.4576822916666667,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.5755208333333334,
+              "top": 0.0,
+              "right": 0.9576822916666666,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1c86d92-38df-38a4-9dfc-e8fbbf9e44cd",
+      "name": "Extensão lombar na máquina",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Costas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "extensão lombar na máquina"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Extensão lombar na máquina",
+          "steps": [
+            "Ajuste o banco e os apoios para estabilizar a pelve.",
+            "Empurre o apoio com as costas, estendendo o tronco até a posição neutra.",
+            "Volte com controle."
+          ],
+          "cues": [
+            "Use amplitude confortável e evite hiperestender a lombar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-33.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Eretores da coluna"
+          ],
+          "secondaryMuscles": [
+            "Glúteos"
+          ],
+          "regions": [
+            {
+              "left": 0.09635416666666667,
+              "top": 0.5,
+              "right": 0.4420572916666667,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5963541666666666,
+              "top": 0.5,
+              "right": 0.9420572916666666,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ebac876-682c-3ead-95c9-8d46b9d10ed0",
+      "name": "Bird dog",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Costas",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "bird dog"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Bird dog",
+          "steps": [
+            "Apoie mãos abaixo dos ombros e joelhos abaixo do quadril.",
+            "Estenda um braço e a perna oposta sem girar a pelve.",
+            "Volte e alterne os lados."
+          ],
+          "cues": [
+            "Não eleve a perna a ponto de arquear a lombar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-34.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Eretores da coluna e estabilizadores do tronco"
+          ],
+          "secondaryMuscles": [
+            "Glúteos e deltoides"
+          ],
+          "regions": [
+            {
+              "left": 0.0,
+              "top": 0.0087890625,
+              "right": 0.5,
+              "bottom": 0.4775390625
+            },
+            {
+              "left": 0.5,
+              "top": 0.0087890625,
+              "right": 1.0,
+              "bottom": 0.4775390625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4cb6763a-f969-3d34-9040-c2279570c4f8",
+      "name": "Ponte de glúteos no solo",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Pernas",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "ponte de glúteos no solo",
+        "elevação pélvica no solo",
+        "ponte bilateral"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Ponte de glúteos no solo",
+          "steps": [
+            "Deite com os joelhos flexionados e os pés apoiados.",
+            "Eleve o quadril contraindo os glúteos até alinhar tronco e coxas.",
+            "Desça devagar."
+          ],
+          "cues": [
+            "Evite compensar arqueando a lombar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-34.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Glúteo máximo"
+          ],
+          "secondaryMuscles": [
+            "Posteriores da coxa e abdômen"
+          ],
+          "regions": [
+            {
+              "left": 0.0,
+              "top": 0.552734375,
+              "right": 0.4876302083333333,
+              "bottom": 0.8828125
+            },
+            {
+              "left": 0.5,
+              "top": 0.552734375,
+              "right": 0.9876302083333334,
+              "bottom": 0.8828125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6031be0d-6258-31c0-8d12-685ed77b9332",
+      "name": "Rosca alternada com halteres",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Braços",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "rosca alternada com halteres"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rosca alternada com halteres",
+          "steps": [
+            "Fique em pé com um halter em cada mão.",
+            "Flexione um cotovelo mantendo o braço junto ao corpo.",
+            "Desça com controle e alterne os lados."
+          ],
+          "cues": [
+            "Evite balanço do tronco."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-35.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Bíceps"
+          ],
+          "secondaryMuscles": [
+            "Braquial e braquiorradial"
+          ],
+          "regions": [
+            {
+              "left": 0.154296875,
+              "top": 0.0,
+              "right": 0.349609375,
+              "bottom": 0.5
+            },
+            {
+              "left": 0.654296875,
+              "top": 0.0,
+              "right": 0.849609375,
+              "bottom": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6449120-fae3-3d8b-8c69-995f6755dc0f",
+      "name": "Rosca inclinada com halteres",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Braços",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "rosca inclinada com halteres"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rosca inclinada com halteres",
+          "steps": [
+            "Sente em um banco inclinado com costas apoiadas e braços pendentes.",
+            "Flexione os cotovelos sem levar os braços à frente.",
+            "Desça controlando até uma extensão confortável."
+          ],
+          "cues": [
+            "Mantenha os ombros estáveis."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-35.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Bíceps"
+          ],
+          "secondaryMuscles": [
+            "Braquial"
+          ],
+          "regions": [
+            {
+              "left": 0.09375,
+              "top": 0.5,
+              "right": 0.43359375,
+              "bottom": 0.9990234375
+            },
+            {
+              "left": 0.59375,
+              "top": 0.5,
+              "right": 0.93359375,
+              "bottom": 0.9990234375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f3505cf-51fc-31ac-88cb-4febb1c7a5a1",
+      "name": "Rosca inversa com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Braços",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "rosca inversa com barra"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rosca inversa com barra",
+          "steps": [
+            "Segure a barra com as palmas voltadas para baixo.",
+            "Flexione os cotovelos mantendo os punhos alinhados.",
+            "Desça com controle."
+          ],
+          "cues": [
+            "Use carga que permita manter os cotovelos junto ao corpo."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-36.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Braquiorradial e braquial"
+          ],
+          "secondaryMuscles": [
+            "Bíceps"
+          ],
+          "regions": [
+            {
+              "left": 0.10611979166666667,
+              "top": 0.0,
+              "right": 0.3860677083333333,
+              "bottom": 0.4775390625
+            },
+            {
+              "left": 0.6061197916666666,
+              "top": 0.0,
+              "right": 0.8860677083333334,
+              "bottom": 0.4775390625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4aee461f-646e-3a52-8905-662d466c26bf",
+      "name": "Rosca na polia baixa",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Braços",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "rosca na polia baixa"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rosca na polia baixa",
+          "steps": [
+            "Fique de frente para a polia baixa e segure a barra com as palmas para cima.",
+            "Flexione os cotovelos sem movimentar os ombros.",
+            "Retorne com controle."
+          ],
+          "cues": [
+            "Mantenha o tronco estável."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-36.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Bíceps"
+          ],
+          "secondaryMuscles": [
+            "Braquial e braquiorradial"
+          ],
+          "regions": [
+            {
+              "left": 0.11848958333333333,
+              "top": 0.4775390625,
+              "right": 0.435546875,
+              "bottom": 0.998046875
+            },
+            {
+              "left": 0.6184895833333334,
+              "top": 0.4775390625,
+              "right": 0.935546875,
+              "bottom": 0.998046875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94bb2576-cae1-37fa-b5b7-fcc49fca6e9e",
+      "name": "Tríceps unilateral na polia",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Braços",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "tríceps unilateral na polia"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Tríceps unilateral na polia",
+          "steps": [
+            "Segure o puxador da polia alta com uma mão.",
+            "Mantenha o braço junto ao corpo e estenda o cotovelo.",
+            "Volte devagar e repita do outro lado."
+          ],
+          "cues": [
+            "Movimente o antebraço sem levar o ombro para a frente."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-37.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps"
+          ],
+          "secondaryMuscles": [
+            "Ancôneo"
+          ],
+          "regions": [
+            {
+              "left": 0.11588541666666667,
+              "top": 0.0,
+              "right": 0.4186197916666667,
+              "bottom": 0.490234375
+            },
+            {
+              "left": 0.6158854166666666,
+              "top": 0.0,
+              "right": 0.9186197916666666,
+              "bottom": 0.490234375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "326febb5-0f42-38ec-9667-6f39e033c96d",
+      "name": "Tríceps acima da cabeça na polia com corda",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Braços",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "tríceps acima da cabeça na polia com corda"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Tríceps acima da cabeça na polia com corda",
+          "steps": [
+            "De costas para a polia baixa, leve a corda acima da cabeça.",
+            "Mantenha os braços próximos às orelhas e estenda os cotovelos.",
+            "Flexione novamente com controle."
+          ],
+          "cues": [
+            "Evite arquear a lombar; ajuste a carga e a postura."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-37.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps, cabeça longa"
+          ],
+          "secondaryMuscles": [
+            "Ancôneo"
+          ],
+          "regions": [
+            {
+              "left": 0.07161458333333333,
+              "top": 0.490234375,
+              "right": 0.4459635416666667,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5716145833333334,
+              "top": 0.490234375,
+              "right": 0.9459635416666666,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c35ee0d-8946-373f-b257-ac3f7e41e481",
+      "name": "Tríceps coice com halter",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Braços",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "tríceps coice com halter"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Tríceps coice com halter",
+          "steps": [
+            "Apoie uma mão e um joelho no banco, mantendo o tronco estável.",
+            "Com o braço junto ao tronco, estenda o cotovelo levando o halter para trás.",
+            "Retorne com controle e alterne os lados."
+          ],
+          "cues": [
+            "Mantenha o braço parado; apenas o antebraço se move."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-38.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps"
+          ],
+          "secondaryMuscles": [
+            "Deltoide posterior"
+          ],
+          "regions": [
+            {
+              "left": 0.03125,
+              "top": 0.0,
+              "right": 0.4680989583333333,
+              "bottom": 0.4931640625
+            },
+            {
+              "left": 0.53125,
+              "top": 0.0,
+              "right": 0.9680989583333334,
+              "bottom": 0.4931640625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e0aedc17-bdee-3b89-90fd-c37246b5cef1",
+      "name": "Supino fechado com barra",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Braços",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "supino fechado com barra"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Supino fechado com barra",
+          "steps": [
+            "Deite no banco e segure a barra aproximadamente na largura dos ombros.",
+            "Desça em direção à parte baixa do peito com os cotovelos próximos ao corpo.",
+            "Empurre até uma extensão confortável dos cotovelos."
+          ],
+          "cues": [
+            "Mantenha os punhos alinhados e use as travas de segurança ou auxílio ao treinar pesado."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-38.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps"
+          ],
+          "secondaryMuscles": [
+            "Peitoral maior e deltoide anterior"
+          ],
+          "regions": [
+            {
+              "left": 0.041015625,
+              "top": 0.5,
+              "right": 0.46875,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.541015625,
+              "top": 0.5,
+              "right": 0.96875,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0c6e431-758e-3603-95c4-55a347c16cde",
+      "name": "Alongamento de quadríceps em pé",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Alongamentos",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "alongamento de quadríceps em pé"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Alongamento de quadríceps em pé",
+          "steps": [
+            "Em pé, apoie uma mão para manter o equilíbrio.",
+            "Segure o tornozelo oposto atrás do corpo e aproxime o calcanhar do glúteo.",
+            "Mantenha os joelhos próximos, respire e depois troque o lado."
+          ],
+          "cues": [
+            "Sustente sem balanço e sem forçar dor."
+          ],
+          "note": "Áreas em destaque são os principais tecidos alongados; não representam contração ou intensidade de ativação.",
+          "static": true,
+          "atlas": "exercise_guides/anatomy/atlas-39.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps"
+          ],
+          "secondaryMuscles": [
+            "Flexores do quadril"
+          ],
+          "regions": [
+            {
+              "left": 0.15559895833333334,
+              "top": 0.0,
+              "right": 0.3743489583333333,
+              "bottom": 0.4990234375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "87d0c91e-3054-318b-b2e1-937bb1077a9f",
+      "name": "Alongamento de panturrilha na parede",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Alongamentos",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "alongamento de panturrilha na parede"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Alongamento de panturrilha na parede",
+          "steps": [
+            "Apoie as mãos na parede e leve uma perna para trás.",
+            "Mantenha o calcanhar de trás no chão e incline o corpo à frente.",
+            "Sustente e depois troque o lado."
+          ],
+          "cues": [
+            "Não faça balanços nem deixe o pé traseiro girar para fora."
+          ],
+          "note": "Áreas em destaque são os principais tecidos alongados; não representam contração ou intensidade de ativação.",
+          "static": true,
+          "atlas": "exercise_guides/anatomy/atlas-39.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Gastrocnêmio e sóleo"
+          ],
+          "secondaryMuscles": [
+            "Tendão de Aquiles"
+          ],
+          "regions": [
+            {
+              "left": 0.13151041666666666,
+              "top": 0.5,
+              "right": 0.3932291666666667,
+              "bottom": 0.99609375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78b01689-54be-3183-987d-bf4d9e72f6d4",
+      "name": "Alongamento de posteriores da coxa sentado",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Alongamentos",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "alongamento de posteriores da coxa sentado"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Alongamento de posteriores da coxa sentado",
+          "steps": [
+            "Sente no chão com uma perna estendida e a outra flexionada.",
+            "Incline o tronco a partir do quadril mantendo a coluna longa.",
+            "Sustente numa amplitude confortável e troque o lado."
+          ],
+          "cues": [
+            "Não force alcançar o pé arredondando as costas."
+          ],
+          "note": "Áreas em destaque são os principais tecidos alongados; não representam contração ou intensidade de ativação.",
+          "static": true,
+          "atlas": "exercise_guides/anatomy/atlas-40.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Posteriores da coxa"
+          ],
+          "secondaryMuscles": [
+            "Panturrilha"
+          ],
+          "regions": [
+            {
+              "left": 0.001953125,
+              "top": 0.005859375,
+              "right": 0.4889322916666667,
+              "bottom": 0.4462890625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9d1311b0-9e58-3b35-8206-ab10ff79fa1b",
+      "name": "Alongamento de flexores do quadril ajoelhado",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Alongamentos",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "alongamento de flexores do quadril ajoelhado"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Alongamento de flexores do quadril ajoelhado",
+          "steps": [
+            "Ajoelhe com uma perna à frente e o outro joelho apoiado.",
+            "Ajuste a pelve levemente para trás e avance o quadril com suavidade.",
+            "Sustente sem arquear a lombar e troque o lado."
+          ],
+          "cues": [
+            "Use um apoio confortável sob o joelho."
+          ],
+          "note": "Áreas em destaque são os principais tecidos alongados; não representam contração ou intensidade de ativação.",
+          "static": true,
+          "atlas": "exercise_guides/anatomy/atlas-40.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Iliopsoas e reto femoral"
+          ],
+          "secondaryMuscles": [
+            "Glúteos"
+          ],
+          "regions": [
+            {
+              "left": 0.0078125,
+              "top": 0.5,
+              "right": 0.4915364583333333,
+              "bottom": 0.9970703125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e521f42-084b-36f3-8378-15ccc8c4081e",
+      "name": "Alongamento de peitoral na porta",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Alongamentos",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "alongamento de peitoral na porta"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Alongamento de peitoral na porta",
+          "steps": [
+            "Apoie o antebraço no batente com o cotovelo próximo da altura do ombro.",
+            "Avance um passo e gire suavemente o tronco para o lado oposto.",
+            "Sustente com conforto e depois troque o lado."
+          ],
+          "cues": [
+            "Reduza a altura do braço ou a amplitude se sentir desconforto no ombro."
+          ],
+          "note": "Áreas em destaque são os principais tecidos alongados; não representam contração ou intensidade de ativação.",
+          "static": true,
+          "atlas": "exercise_guides/anatomy/atlas-41.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Peitoral maior"
+          ],
+          "secondaryMuscles": [
+            "Deltoide anterior"
+          ],
+          "regions": [
+            {
+              "left": 0.14713541666666666,
+              "top": 0.0,
+              "right": 0.3723958333333333,
+              "bottom": 0.455078125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb9ca601-0532-35e8-ab2f-dd99d6a2a063",
+      "name": "Alongamento de tríceps acima da cabeça",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Alongamentos",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "alongamento de tríceps acima da cabeça"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Alongamento de tríceps acima da cabeça",
+          "steps": [
+            "Eleve um braço e flexione o cotovelo levando a mão às costas.",
+            "Apoie a outra mão no cotovelo e sustente sem forçar.",
+            "Respire e depois troque o lado."
+          ],
+          "cues": [
+            "Evite arquear as costas ou pressionar o pescoço."
+          ],
+          "note": "Áreas em destaque são os principais tecidos alongados; não representam contração ou intensidade de ativação.",
+          "static": true,
+          "atlas": "exercise_guides/anatomy/atlas-41.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps, cabeça longa"
+          ],
+          "secondaryMuscles": [
+            "Latíssimo do dorso"
+          ],
+          "regions": [
+            {
+              "left": 0.19010416666666666,
+              "top": 0.455078125,
+              "right": 0.3229166666666667,
+              "bottom": 0.953125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e346bc5-3da2-36b0-a951-4b9995d4d21f",
+      "name": "Levantamento terra com barra hexagonal",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Pernas",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "terra barra hexagonal",
+        "trap bar deadlift",
+        "terra hex bar"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Levantamento terra com barra hexagonal",
+          "steps": [
+            "Fique dentro da barra hexagonal com os pés firmes e segure as alças laterais.",
+            "Flexione quadris e joelhos para alcançar a barra mantendo a coluna neutra.",
+            "Empurre o chão e estenda quadris e joelhos até ficar em pé.",
+            "Desça com controle até apoiar a carga novamente."
+          ],
+          "cues": [
+            "Mantenha os braços estendidos e não termine inclinando o tronco para trás."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-43.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Glúteos e quadríceps"
+          ],
+          "secondaryMuscles": [
+            "Posteriores da coxa e eretores da coluna"
+          ],
+          "regions": [
+            {
+              "left": 0.08723958333333333,
+              "top": 0.0,
+              "right": 0.4251302083333333,
+              "bottom": 0.4921875
+            },
+            {
+              "left": 0.5872395833333334,
+              "top": 0.0,
+              "right": 0.9251302083333334,
+              "bottom": 0.4921875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25084993-ea04-319e-a83a-0daad88e4d92",
+      "name": "Stiff unilateral com halteres",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Pernas",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "stiff unilateral",
+        "terra romeno unilateral",
+        "single leg romanian deadlift"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Stiff unilateral com halteres",
+          "steps": [
+            "Em pé, segure os halteres e transfira o apoio para uma perna, com o joelho levemente flexionado.",
+            "Leve o quadril para trás enquanto inclina o tronco e estende a outra perna para trás.",
+            "Mantenha a pelve alinhada e volte estendendo o quadril da perna apoiada.",
+            "Faça também o outro lado."
+          ],
+          "cues": [
+            "Reduza a amplitude ou use apoio para o equilíbrio se a pelve começar a girar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-43.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Posteriores da coxa e glúteo máximo"
+          ],
+          "secondaryMuscles": [
+            "Glúteo médio e estabilizadores do tronco"
+          ],
+          "regions": [
+            {
+              "left": 0.02734375,
+              "top": 0.4921875,
+              "right": 0.3717447916666667,
+              "bottom": 0.982421875
+            },
+            {
+              "left": 0.52734375,
+              "top": 0.4921875,
+              "right": 0.8717447916666666,
+              "bottom": 0.982421875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "591dd8e5-0039-36f2-b5bf-93d352e042ae",
+      "name": "Mesa flexora deitada",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "mesa flexora",
+        "flexora deitada",
+        "lying leg curl"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Mesa flexora deitada",
+          "steps": [
+            "Deite de barriga para baixo na mesa flexora e alinhe os joelhos ao eixo do aparelho.",
+            "Ajuste o rolo sobre a parte de trás das pernas, próximo aos tornozelos.",
+            "Flexione os joelhos levando os calcanhares em direção aos glúteos.",
+            "Estenda os joelhos com controle sem tirar o quadril do apoio."
+          ],
+          "cues": [
+            "A mesa flexora é deitada; a flexora sentada já está no catálogo como Banco Flexor."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-44.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Posteriores da coxa"
+          ],
+          "secondaryMuscles": [
+            "Gastrocnêmio"
+          ],
+          "regions": [
+            {
+              "left": 0.007161458333333333,
+              "top": 0.0,
+              "right": 0.458984375,
+              "bottom": 0.458984375
+            },
+            {
+              "left": 0.5071614583333334,
+              "top": 0.0,
+              "right": 0.958984375,
+              "bottom": 0.458984375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc51b909-d6dc-3caf-81e1-5a32d90c8684",
+      "name": "Panturrilha sentada na máquina",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "panturrilha sentada",
+        "seated calf raise",
+        "gêmeos sentado"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Panturrilha sentada na máquina",
+          "steps": [
+            "Sente com os joelhos flexionados e ajuste os apoios sobre as coxas, acima dos joelhos.",
+            "Apoie a parte da frente dos pés na base e deixe os calcanhares livres.",
+            "Eleve os calcanhares movendo os tornozelos.",
+            "Desça lentamente em uma amplitude confortável."
+          ],
+          "cues": [
+            "Mantenha os joelhos flexionados e evite impulsionar a carga com o tronco."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-44.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Sóleo"
+          ],
+          "secondaryMuscles": [
+            "Gastrocnêmio e estabilizadores dos tornozelos"
+          ],
+          "regions": [
+            {
+              "left": 0.068359375,
+              "top": 0.458984375,
+              "right": 0.4505208333333333,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.568359375,
+              "top": 0.458984375,
+              "right": 0.9505208333333334,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a794ce2-0878-3774-8563-22420987f836",
+      "name": "Ponte de glúteos unilateral no solo",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Pernas",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "ponte unilateral",
+        "elevação pélvica unilateral no solo",
+        "single leg glute bridge"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Ponte de glúteos unilateral no solo",
+          "steps": [
+            "Deite com um pé apoiado no chão e mantenha a outra perna elevada.",
+            "Empurre o chão com o pé apoiado e eleve o quadril sem girar a pelve.",
+            "Desça com controle e repita do outro lado."
+          ],
+          "cues": [
+            "O trabalho é da perna apoiada. Evite compensar com extensão excessiva da lombar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-45.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Glúteo máximo"
+          ],
+          "secondaryMuscles": [
+            "Posteriores da coxa e estabilizadores do tronco"
+          ],
+          "regions": [
+            {
+              "left": 0.0032552083333333335,
+              "top": 0.060546875,
+              "right": 0.47265625,
+              "bottom": 0.47265625
+            },
+            {
+              "left": 0.5032552083333334,
+              "top": 0.060546875,
+              "right": 0.97265625,
+              "bottom": 0.47265625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff5e0506-2bfd-349d-8506-64165838ae08",
+      "name": "Abdominal remador",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "remador abdominal",
+        "rowing sit up",
+        "abdominal canivete com joelhos flexionados"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Abdominal remador",
+          "steps": [
+            "Deite com pernas estendidas e braços acima da cabeça.",
+            "Eleve o tronco e flexione os joelhos, aproximando coxas e peito enquanto leva os braços à frente.",
+            "Retorne com controle à posição inicial."
+          ],
+          "cues": [
+            "Evite lançar os braços com impulso; reduza a amplitude se perder o controle do tronco."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-45.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Reto abdominal"
+          ],
+          "secondaryMuscles": [
+            "Oblíquos e flexores do quadril"
+          ],
+          "regions": [
+            {
+              "left": 0.0,
+              "top": 0.568359375,
+              "right": 0.5,
+              "bottom": 0.890625
+            },
+            {
+              "left": 0.5,
+              "top": 0.568359375,
+              "right": 1.0,
+              "bottom": 0.890625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4b871674-51de-3d4c-a67d-640bd9ce6380",
+      "name": "Abdominal twist sentado",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "abdominal twist",
+        "russian twist",
+        "torção russa"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Abdominal twist sentado",
+          "steps": [
+            "Sente com os joelhos flexionados, pés apoiados e tronco levemente inclinado para trás.",
+            "Gire o tronco com controle levando as mãos para um lado.",
+            "Volte pelo centro e gire para o outro lado, mantendo quadril e pernas estáveis."
+          ],
+          "cues": [
+            "A variação ilustrada mantém os pés apoiados. Não force a amplitude de rotação."
+          ],
+          "note": "A animação mostra a saída do centro para um lado. Alterne os lados durante a execução.",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-46.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Oblíquos"
+          ],
+          "secondaryMuscles": [
+            "Reto abdominal e estabilizadores do quadril"
+          ],
+          "regions": [
+            {
+              "left": 0.01953125,
+              "top": 0.0,
+              "right": 0.486328125,
+              "bottom": 0.416015625
+            },
+            {
+              "left": 0.51953125,
+              "top": 0.0,
+              "right": 0.986328125,
+              "bottom": 0.416015625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abba1001-5e8e-35c4-b9ec-1390565e4249",
+      "name": "Puxada frente supinada na polia",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Costas",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "puxada frente supinada",
+        "pulley supinado",
+        "underhand lat pulldown"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Puxada frente supinada na polia",
+          "steps": [
+            "Ajuste o banco e o apoio das coxas na polia alta.",
+            "Segure a barra com as palmas voltadas para você, aproximadamente na largura dos ombros.",
+            "Conduza os cotovelos para baixo trazendo a barra à frente do peito.",
+            "Volte com controle sem balançar o tronco."
+          ],
+          "cues": [
+            "A puxada é à frente do corpo. A pegada supinada é diferente da neutra e da pronada."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-46.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais"
+          ],
+          "secondaryMuscles": [
+            "Bíceps e redondo maior"
+          ],
+          "regions": [
+            {
+              "left": 0.11197916666666667,
+              "top": 0.416015625,
+              "right": 0.4205729166666667,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.6119791666666666,
+              "top": 0.416015625,
+              "right": 0.9205729166666666,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c38e0fc-4dca-3af2-b931-d17628f39f6e",
+      "name": "Remada unilateral na polia",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Costas",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "remada unilateral polia",
+        "remada unilateral na polia",
+        "single arm seated cable row"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Remada unilateral na polia",
+          "steps": [
+            "Sente de frente para a polia, apoie os pés e segure o puxador com uma mão.",
+            "Puxe o cotovelo para trás aproximando a mão da lateral do tronco.",
+            "Volte com controle mantendo o tronco estável e depois alterne o lado."
+          ],
+          "cues": [
+            "Evite girar o tronco para completar a puxada."
+          ],
+          "note": "Variação sentada, com puxador individual. A altura da saída do cabo varia entre aparelhos.",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-47.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais, romboides e trapézio médio"
+          ],
+          "secondaryMuscles": [
+            "Bíceps e deltoide posterior"
+          ],
+          "regions": [
+            {
+              "left": 0.05859375,
+              "top": 0.0,
+              "right": 0.4817708333333333,
+              "bottom": 0.4443359375
+            },
+            {
+              "left": 0.55859375,
+              "top": 0.0,
+              "right": 0.9817708333333334,
+              "bottom": 0.4443359375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ed6222c-d471-3c74-8b49-4be90cdbc638",
+      "name": "Rosca direta com barra W",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Braços",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "rosca bíceps barra W",
+        "rosca barra w",
+        "rosca direta barra ez",
+        "ez bar curl"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rosca direta com barra W",
+          "steps": [
+            "Em pé, segure os trechos inclinados da barra W com os punhos alinhados.",
+            "Flexione os cotovelos mantendo os braços próximos ao tronco.",
+            "Desça com controle até uma extensão confortável."
+          ],
+          "cues": [
+            "A barra W permite uma pegada inclinada; não use impulso do quadril."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-47.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Bíceps"
+          ],
+          "secondaryMuscles": [
+            "Braquial e braquiorradial"
+          ],
+          "regions": [
+            {
+              "left": 0.1328125,
+              "top": 0.4443359375,
+              "right": 0.3763020833333333,
+              "bottom": 0.9970703125
+            },
+            {
+              "left": 0.6328125,
+              "top": 0.4443359375,
+              "right": 0.8763020833333334,
+              "bottom": 0.9970703125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd07e29f-de12-3886-b433-614c2969e4d6",
+      "name": "Abdominal supra com pernas elevadas",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "abdominal supra pés para cima",
+        "abdominal supra pernas elevadas",
+        "crunch pernas elevadas"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Abdominal supra com pernas elevadas",
+          "steps": [
+            "Deite e eleve as pernas, mantendo os joelhos em uma posição confortável.",
+            "Apoie levemente as mãos junto à cabeça ou cruze os braços no peito.",
+            "Eleve a parte alta das costas aproximando as costelas da pelve.",
+            "Desça devagar mantendo as pernas estáveis."
+          ],
+          "cues": [
+            "Não puxe a cabeça e não transforme a repetição em um impulso das pernas."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-48.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Reto abdominal"
+          ],
+          "secondaryMuscles": [
+            "Oblíquos"
+          ],
+          "regions": [
+            {
+              "left": 0.026041666666666668,
+              "top": 0.0,
+              "right": 0.4739583333333333,
+              "bottom": 0.421875
+            },
+            {
+              "left": 0.5260416666666666,
+              "top": 0.0,
+              "right": 0.9739583333333334,
+              "bottom": 0.421875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24fb02eb-c427-381c-8e78-857036231190",
+      "name": "Agachamento hack na máquina",
+      "equipment": "machine",
+      "equipmentLabel": "Máquina",
+      "group": "Pernas",
+      "equipmentTags": [
+        "machine"
+      ],
+      "aliases": [
+        "agachamento hack",
+        "hack squat",
+        "agachamento back"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Agachamento hack na máquina",
+          "steps": [
+            "Apoie as costas e os ombros no carrinho da máquina e firme os pés na plataforma.",
+            "Destrave o aparelho conforme as instruções do modelo.",
+            "Flexione os joelhos e desça o carrinho mantendo os apoios.",
+            "Empurre a plataforma para subir sem travar os joelhos bruscamente."
+          ],
+          "cues": [
+            "O nome da ficha parece indicar hack. A máquina ilustrada tem carrinho apoiado nos ombros, diferente do leg press."
+          ],
+          "note": "A ficha escreve “agachamento back”; cadastrado como hack pela ilustração da máquina. Confirme o modelo com quem prescreveu o treino.",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-48.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps e glúteos"
+          ],
+          "secondaryMuscles": [
+            "Adutores e estabilizadores do tronco"
+          ],
+          "regions": [
+            {
+              "left": 0.041666666666666664,
+              "top": 0.421875,
+              "right": 0.4466145833333333,
+              "bottom": 1.0
+            },
+            {
+              "left": 0.5416666666666666,
+              "top": 0.421875,
+              "right": 0.9466145833333334,
+              "bottom": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45a85ff9-3efe-3201-9783-2e6da913aef9",
+      "name": "Tríceps testa com barra W",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Braços",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "tríceps testa barra w",
+        "triceps testa barra ez",
+        "ez bar skull crusher"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Tríceps testa com barra W",
+          "steps": [
+            "Deite no banco e segure a barra W nos trechos inclinados, com os punhos alinhados.",
+            "Mantenha os braços estáveis e flexione os cotovelos para aproximar a barra da região acima da testa.",
+            "Estenda os cotovelos com controle sem mover o tronco."
+          ],
+          "cues": [
+            "Controle a barra durante toda a repetição e evite deixá-la cair em direção ao rosto."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-49.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Tríceps"
+          ],
+          "secondaryMuscles": [
+            "Ancôneo"
+          ],
+          "regions": [
+            {
+              "left": 0.053385416666666664,
+              "top": 0.0,
+              "right": 0.4680989583333333,
+              "bottom": 0.5087890625
+            },
+            {
+              "left": 0.5533854166666666,
+              "top": 0.0,
+              "right": 0.9680989583333334,
+              "bottom": 0.5087890625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f590672b-c4c1-3bcb-90fb-21c1c913f73b",
+      "name": "Abdominal sit-up",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Abdômen",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "sit up",
+        "sit-up",
+        "abdominal completo"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Abdominal sit-up",
+          "steps": [
+            "Deite com os joelhos flexionados, pés apoiados e braços cruzados no peito.",
+            "Eleve o tronco em direção às coxas com controle.",
+            "Volte lentamente até apoiar as costas novamente."
+          ],
+          "cues": [
+            "Evite arrancar o movimento com o pescoço ou usar os braços como impulso."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-49.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Reto abdominal"
+          ],
+          "secondaryMuscles": [
+            "Flexores do quadril e oblíquos"
+          ],
+          "regions": [
+            {
+              "left": 0.0013020833333333333,
+              "top": 0.515625,
+              "right": 0.5,
+              "bottom": 0.912109375
+            },
+            {
+              "left": 0.5013020833333334,
+              "top": 0.515625,
+              "right": 1.0,
+              "bottom": 0.912109375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c1a0366-6e11-34e2-80d4-48ea1ecfd161",
+      "name": "Rotação externa de ombro deitado com halter",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Ombros",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "manguito",
+        "manguito rotador",
+        "rotação externa deitado de lado",
+        "side lying external rotation"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Rotação externa de ombro deitado com halter",
+          "steps": [
+            "Deite de lado e mantenha o braço de cima junto às costelas, com o cotovelo flexionado a 90°.",
+            "Segure um halter leve e gire o ombro para elevar o antebraço em uma amplitude confortável.",
+            "Retorne com controle, mantendo o cotovelo junto ao corpo e sempre flexionado.",
+            "Repita do outro lado."
+          ],
+          "cues": [
+            "O movimento é uma rotação do ombro: não estenda o cotovelo nem afaste o braço do tronco."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-50.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Infraespinal e redondo menor"
+          ],
+          "secondaryMuscles": [
+            "Deltoide posterior"
+          ],
+          "regions": [
+            {
+              "left": 0.00390625,
+              "top": 0.1123046875,
+              "right": 0.49609375,
+              "bottom": 0.4052734375
+            },
+            {
+              "left": 0.50390625,
+              "top": 0.1123046875,
+              "right": 0.99609375,
+              "bottom": 0.4052734375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51b7a003-1219-38de-8a23-b83662c48a49",
+      "name": "Supino com barra e quadril elevado",
+      "equipment": "barbell",
+      "equipmentLabel": "Barra",
+      "group": "Peito",
+      "equipmentTags": [
+        "barbell"
+      ],
+      "aliases": [
+        "supino com elevação de quadril",
+        "supino em ponte",
+        "glute bridge bench press",
+        "hip bridge barbell press"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Supino com barra e quadril elevado",
+          "steps": [
+            "Apoie a cabeça, os ombros e a parte alta das costas no banco, com os pés firmes no chão.",
+            "Eleve o quadril e mantenha-o afastado do banco, com o tronco e as coxas alinhados e o abdômen firme.",
+            "Mantendo essa ponte estável, flexione os cotovelos para descer a barra em direção ao peito.",
+            "Empurre a barra para cima com controle, conservando o quadril elevado durante a série."
+          ],
+          "cues": [
+            "Apenas o supino alterna entre os quadros; a posição elevada do quadril é mantida. Evite arquear excessivamente a lombar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-50.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Peitoral maior"
+          ],
+          "secondaryMuscles": [
+            "Tríceps, deltoide anterior e glúteos"
+          ],
+          "regions": [
+            {
+              "left": 0.031901041666666664,
+              "top": 0.4814453125,
+              "right": 0.4759114583333333,
+              "bottom": 0.98046875
+            },
+            {
+              "left": 0.5319010416666666,
+              "top": 0.4814453125,
+              "right": 0.9759114583333334,
+              "bottom": 0.98046875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "876a2cb3-e463-39bd-8522-4fef9826466a",
+      "name": "Agachamento isométrico na parede",
+      "equipment": "bodyweight",
+      "equipmentLabel": "Peso corporal",
+      "group": "Pernas",
+      "equipmentTags": [
+        "bodyweight"
+      ],
+      "aliases": [
+        "isometria",
+        "cadeirinha",
+        "cadeirinha na parede",
+        "wall sit",
+        "sentadilla isométrica en pared"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Agachamento isométrico na parede",
+          "steps": [
+            "Apoie as costas na parede e coloque os pés à frente, totalmente apoiados no chão.",
+            "Deslize até uma posição confortável, com coxas próximas da horizontal e joelhos perto de 90°.",
+            "Mantenha as costas e a pelve apoiadas, respirando normalmente, durante o tempo prescrito.",
+            "Para sair, deslize para cima com controle."
+          ],
+          "cues": [
+            "É uma sustentação estática, por isso o guia tem um único quadro. Configure a série por tempo e use o tempo indicado na sua ficha."
+          ],
+          "note": "",
+          "static": true,
+          "atlas": "exercise_guides/anatomy/atlas-51.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Quadríceps"
+          ],
+          "secondaryMuscles": [
+            "Glúteos e estabilizadores do tronco"
+          ],
+          "regions": [
+            {
+              "left": 0,
+              "top": 0,
+              "right": 1,
+              "bottom": 0.98
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e54201cb-9640-363f-8282-3d5df0b3b980",
+      "name": "Puxada frente pronada na polia",
+      "equipment": "cable",
+      "equipmentLabel": "Polia",
+      "group": "Costas",
+      "equipmentTags": [
+        "cable"
+      ],
+      "aliases": [
+        "puxada pronada aberta",
+        "pulldown pronado com barra",
+        "wide grip cable lat pulldown"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Puxada frente pronada na polia",
+          "steps": [
+            "Sente na polia alta e ajuste o apoio das coxas.",
+            "Segure a barra com as palmas voltadas para a frente e uma pegada mais aberta que os ombros.",
+            "Puxe a barra à frente, em direção à parte alta do peito, conduzindo os cotovelos para baixo.",
+            "Retorne com controle sem balançar o tronco."
+          ],
+          "cues": [
+            "Esta variação usa uma barra na polia alta; a pegada é pronada e a puxada não passa atrás da cabeça."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-53.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Dorsais"
+          ],
+          "secondaryMuscles": [
+            "Bíceps e redondo maior"
+          ],
+          "regions": [
+            {
+              "left": 0.09375,
+              "top": 0.013671875,
+              "right": 0.3990885416666667,
+              "bottom": 0.447265625
+            },
+            {
+              "left": 0.59375,
+              "top": 0.013671875,
+              "right": 0.8990885416666666,
+              "bottom": 0.447265625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5eaa1500-2ca3-310d-83b4-338077fa6413",
+      "name": "Desenvolvimento com halteres sentado",
+      "equipment": "dumbbell",
+      "equipmentLabel": "Halteres",
+      "group": "Ombros",
+      "equipmentTags": [
+        "dumbbell"
+      ],
+      "aliases": [
+        "desenvolvimento sentado com halteres",
+        "seated dumbbell shoulder press"
+      ],
+      "variants": [
+        {
+          "key": "main",
+          "title": "Desenvolvimento com halteres sentado",
+          "steps": [
+            "Sente com as costas apoiadas no encosto e os pés firmes no chão.",
+            "Posicione os halteres ao lado dos ombros, com os cotovelos flexionados.",
+            "Empurre os halteres para cima até os braços ficarem próximos da extensão.",
+            "Desça com controle, mantendo costas e quadril apoiados."
+          ],
+          "cues": [
+            "A variação é sentada e com halteres; evite usar impulso das pernas ou arquear excessivamente a lombar."
+          ],
+          "note": "",
+          "static": false,
+          "atlas": "exercise_guides/anatomy/atlas-53.png",
+          "source": "treino-original-ai",
+          "muscles": [
+            "Deltoides anterior e lateral"
+          ],
+          "secondaryMuscles": [
+            "Tríceps"
+          ],
+          "regions": [
+            {
+              "left": 0.10481770833333333,
+              "top": 0.4853515625,
+              "right": 0.3997395833333333,
+              "bottom": 0.951171875
+            },
+            {
+              "left": 0.6048177083333334,
+              "top": 0.4853515625,
+              "right": 0.8997395833333334,
+              "bottom": 0.951171875
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

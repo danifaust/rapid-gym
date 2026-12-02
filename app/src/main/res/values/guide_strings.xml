@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guide_how_to">Como executar</string>
+    <string name="guide_back">Voltar ao guia</string>
+    <string name="guide_unavailable">Demonstração não vinculada</string>
+    <string name="guide_custom_hint">Este exercício não possui um guia do catálogo associado. Consulte suas observações ou edite os dados do exercício.</string>
+    <string name="guide_reference_name">Guia de referência: %1$s</string>
+    <string name="guide_static">Posição estática · mantenha a postura</string>
+    <string name="guide_frame_count">Quadro %1$d de %2$d</string>
+    <string name="guide_pause">Pausar</string>
+    <string name="guide_play">Reproduzir</string>
+    <string name="guide_next_frame">Próximo quadro</string>
+    <string name="guide_slow">Mais lento</string>
+    <string name="guide_reduce_motion">Animações desativadas no Android. Você pode avançar quadro a quadro.</string>
+    <string name="guide_expand">Ampliar</string>
+    <string name="guide_fit">Voltar ao guia</string>
+    <string name="guide_zoom_out">Diminuir ampliação</string>
+    <string name="guide_zoom_in">Aumentar ampliação</string>
+    <string name="guide_zoom_hint">Use os botões ou o gesto de pinça. Arraste a imagem ampliada para ver os detalhes.</string>
+    <string name="guide_primary_muscles">Principais: %1$s</string>
+    <string name="guide_secondary_muscles">Auxiliares: %1$s</string>
+    <string name="guide_colors_explained">As cores indicam participação muscular, não intensidade medida.</string>
+    <string name="guide_steps">Passo a passo</string>
+    <string name="guide_cues">Pontos de atenção</string>
+    <string name="guide_credits">Créditos das demonstrações</string>
+    <string name="guide_credit_text">Arte anatômica original criada com IA para o Rapid Gym, seguindo a direção visual aprovada. Orientações e seleção de músculos em português: Rapid Gym. Vermelho identifica os músculos principais; laranja identifica os auxiliares. A regulagem e os apoios variam entre aparelhos.</string>
+    <string name="guide_edit_named">Editar %1$s</string>
+    <string name="guide_open_named">Como executar %1$s</string>
+    <string name="guide_group_all">Músculos: todos</string>
+    <string name="guide_equipment_all">Equipamento: todos</string>
+</resources>

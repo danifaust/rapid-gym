@@ -1,0 +1,67 @@
+<resources>
+    <string name="ficha_set_removed">Série removida.</string>
+    <string name="ficha_exercise_replaced">Exercício trocado só neste treino.</string>
+    <string name="ficha_set_unmarked">Série desmarcada.</string>
+    <string name="ficha_undo">Desfazer</string>
+    <string name="ficha_undo_changed">Não foi possível desfazer porque esses registros foram alterados. Suas alterações foram mantidas.</string>
+    <string name="ficha_discard">Descartar treino…</string>
+    <string name="ficha_discard_title">Descartar este treino?</string>
+    <string name="ficha_discard_action">Descartar treino</string>
+    <string name="ficha_discard_hint">Apaga os resultados e as notas deste treino sem salvar no histórico. Programa, exercícios e histórico anterior são mantidos. Não dá para desfazer.</string>
+    <string name="ficha_save_correction">Salvar correção</string>
+    <string name="ficha_correct_series">Corrigir série %1$d</string>
+    <plurals name="ficha_working_progress"><item quantity="one">%1$d de %2$d série</item><item quantity="other">%1$d de %2$d séries</item></plurals>
+    <string name="ficha_column_set">SÉRIE</string>
+    <string name="ficha_column_weight">PESO</string>
+    <string name="ficha_column_weight_unit">PESO (%1$s)</string>
+    <string name="ficha_column_reps">REPS</string>
+    <string name="ficha_column_done">FEITO</string>
+    <string name="ficha_column_duration">DURAÇÃO</string>
+    <string name="ficha_copied">Copiado</string>
+    <string name="ficha_manual">Digitado</string>
+    <string name="ficha_pending">Não concluída</string>
+    <string name="ficha_uncomplete">Desmarcar série %1$d de %2$s</string>
+    <string name="ficha_next_set">Próxima série</string>
+    <string name="ficha_rest_over">Terminou</string>
+    <string name="ficha_rest_close">Fechar</string>
+    <string name="ficha_adjust_description">Alterar %1$s em %2$s %3$s</string>
+    <string name="ficha_step">Passo: %1$s %2$s</string>
+    <string name="ficha_step_value">%1$s %2$s</string>
+    <string name="ficha_context">%1$s · %2$s</string>
+    <string name="ficha_temporary">Só neste treino</string>
+    <string name="ficha_recorded_original">Registrado antes da troca</string>
+    <string name="ficha_next_blocked">Disponível depois de finalizar ou descartar o treino em andamento.</string>
+    <string name="ficha_editor_scope">Editando · vale para os próximos treinos</string>
+    <string name="ficha_rest_section">Alerta de descanso</string>
+    <string name="ficha_filter_all">Todos</string>
+    <string name="ficha_filter_standard">Padrão</string>
+    <string name="ficha_filter_custom">Meus</string>
+    <string name="ficha_last_backup">Último backup salvo neste aparelho: %1$s</string>
+    <string name="ficha_no_backup">Nenhum backup salvo por este aparelho.</string>
+    <string name="ficha_backup_before">Criar backup antes</string>
+    <string name="ficha_review_pending">Revisar séries</string>
+    <string name="ficha_exercise_count_sets">%1$s · %2$s</string>
+    <string name="ficha_other_workout">Outro treino</string>
+    <string name="ficha_weight">Peso</string>
+    <string name="extra_set">extra</string>
+    <plurals name="ficha_unfinished_message"><item quantity="one">%1$d série não concluída</item><item quantity="other">%1$d séries não concluídas</item></plurals>
+    <string name="finish_pending_explanation">Ao salvar, as séries pendentes serão registradas como puladas.</string>
+    <string name="finish_show_pending">Ver detalhes</string>
+    <string name="finish_hide_pending">Ocultar detalhes</string>
+    <plurals name="finish_pending_working"><item quantity="one">Série %1$s</item><item quantity="other">Séries %1$s</item></plurals>
+    <plurals name="finish_pending_warmup"><item quantity="one">Aquecimento %1$s</item><item quantity="other">Aquecimentos %1$s</item></plurals>
+    <string name="ficha_discarded">Treino descartado.</string>
+    <string name="ficha_goal_rest">%1$s · descanso %2$s</string>
+    <string name="ficha_previous_result">Anterior %1$s: %2$s</string>
+    <string name="ficha_change">Trocar</string>
+    <string name="ficha_start_named">Iniciar %1$s</string>
+    <plurals name="ficha_recent_summary"><item quantity="one">%1$d min · %2$d série · %3$s %4$s</item><item quantity="other">%1$d min · %2$d séries · %3$s %4$s</item></plurals>
+    <plurals name="ficha_history_summary"><item quantity="one">%1$d min · %2$d/%3$d série · %4$s %5$s</item><item quantity="other">%1$d min · %2$d/%3$d séries · %4$s %5$s</item></plurals>
+    <string name="ficha_clear_search">Limpar busca</string>
+    <string name="ficha_in_use">Em uso</string>
+    <string name="ficha_accessible_columns">Peso (%1$s) · Repetições · Concluir à direita</string>
+    <string name="ficha_enter_result">Preencha repetições ou duração para concluir.</string>
+    <string name="ficha_program">Programa</string>
+    <string name="ficha_remove_alias">Remover apelido %1$s</string>
+    <string name="ficha_view_history">Ver histórico</string>
+</resources>

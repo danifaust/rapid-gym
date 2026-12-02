@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_policy">Política de privacidad</string>
+    <string name="privacy_local_data">Rapid Gym guarda programas, registros de entrenamiento, pesos, repeticiones, duración, fechas, notas y ajustes en el almacenamiento privado de la aplicación en tu dispositivo. Estos datos permiten reanudar entrenamientos, consultar el historial y seguir tu progreso. La aplicación funciona sin cuenta y no envía estos datos al desarrollador ni usa anuncios o análisis de uso.</string>
+    <string name="privacy_file_exports">Al importar, exportar, restaurar o compartir usas los archivos y destinos que seleccionas. Una copia completa puede incluir el historial, las notas y el entrenamiento en curso. Protege las copias donde las guardes.</string>
+    <string name="privacy_retention">Los datos permanecen en el dispositivo mientras están guardados en la aplicación. Puedes borrar los entrenamientos guardados en Ajustes → Copia de seguridad y datos → Borrar historial. Para eliminar todos los datos locales, borra el almacenamiento desde los ajustes de Android o desinstala Rapid Gym. Elimina las copias exportadas en su destino.</string>
+    <string name="privacy_support">Para consultas de privacidad, usa el contacto de asistencia de la ficha de Rapid Gym en Google Play.</string>
+</resources>

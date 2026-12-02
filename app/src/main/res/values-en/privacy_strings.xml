@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="privacy_local_data">Rapid Gym stores programs, workout logs, weights, reps, duration, dates, notes, and settings in its private storage on your device. This data lets you resume workouts, view history, and track progress. The app works without an account and does not send this data to the developer or use ads or analytics.</string>
+    <string name="privacy_file_exports">Import, export, restore, and share use the files and destinations you select. A full backup can contain your history, notes, and active workout. Protect your copies wherever you save them.</string>
+    <string name="privacy_retention">Data stays on the device while it is stored in the app. You can delete saved workouts in Settings → Backup and data → Clear history. To delete all local data, clear the app storage in Android settings or uninstall Rapid Gym. Delete exported copies at their destination.</string>
+    <string name="privacy_support">For privacy questions, use the support contact on the Rapid Gym Google Play listing.</string>
+</resources>

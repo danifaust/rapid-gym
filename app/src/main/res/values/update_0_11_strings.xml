@@ -1,0 +1,17 @@
+<resources>
+    <string name="workout_actions">Opções do treino</string>
+    <string name="workout_reorder">Organizar exercícios</string>
+    <string name="workout_reorder_hint">Arraste pela alça ou use as setas. Salve para aplicar a ordem só neste treino.</string>
+    <string name="workout_reorder_save">Salvar ordem</string>
+    <string name="workout_reorder_position">%1$d de %2$d</string>
+    <string name="workout_reorder_up">Mover %1$s para cima</string>
+    <string name="workout_reorder_down">Mover %1$s para baixo</string>
+    <string name="workout_reorder_drag">Arrastar %1$s</string>
+    <string name="workout_reorder_changed">A lista de exercícios mudou. Feche e abra novamente para reorganizar.</string>
+    <string name="rest_sound_channel_muted">O som está desativado neste canal do Android. Abra a configuração do alerta e escolha um som.</string>
+    <string name="rest_sound_channel_quiet">O canal está configurado como silencioso. Ative o som e os avisos de descanso nas configurações do Android.</string>
+    <string name="rest_sound_dnd">O modo Não perturbe pode silenciar este alerta.</string>
+    <string name="rest_sound_configure">Configurar som do alerta</string>
+    <string name="rest_chime_name">Descanso suave</string>
+    <string name="rest_status_service_fallback">O Android bloqueou o serviço. O aviso foi enviado pelo sistema como alarme.</string>
+</resources>

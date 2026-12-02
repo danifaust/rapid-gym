@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rest_battery_hint">A economia de bateria pode suspender a contagem em segundo plano. Permita que o Rapid Gym funcione durante o descanso.</string>
+    <string name="rest_battery_action">Permitir contagem em segundo plano</string>
+    <string name="rest_hyperos_hint">No HyperOS, confira também Bateria → Sem restrições e Início automático nas configurações do Rapid Gym.</string>
+    <string name="rest_workout_exact_hint">Para avisar no horário ao usar outro app, permita os alarmes pontuais do Android.</string>
+    <string name="progress_title">Evolução</string>
+    <string name="progress_open">Ver evolução e recordes</string>
+    <string name="progress_exercise">Escolher exercício</string>
+    <string name="progress_empty">Conclua um treino com este exercício para começar seu histórico de evolução.</string>
+    <string name="progress_no_period">Não há séries concluídas neste período.</string>
+    <string name="progress_weight">Carga máxima</string>
+    <string name="progress_volume">Volume</string>
+    <string name="progress_reps">Repetições</string>
+    <string name="progress_duration">Tempo</string>
+    <string name="progress_records">Recordes pessoais</string>
+    <string name="progress_load_record">Maior carga</string>
+    <string name="progress_reps_record">Mais repetições em uma série</string>
+    <string name="progress_volume_record">Maior volume em um treino</string>
+    <string name="progress_duration_record">Maior tempo em uma série</string>
+    <string name="progress_results">Resultados por treino</string>
+    <string name="progress_all_time">Todo o período</string>
+    <string name="progress_days">%1$d dias</string>
+    <string name="progress_chart_hint">Cada barra representa um treino. Toque para abrir os detalhes.</string>
+    <string name="progress_chart_delta">%1$s no período</string>
+    <string name="progress_working_only">São consideradas séries de trabalho concluídas. Aquecimentos e séries puladas ficam fora dos gráficos e recordes.</string>
+    <string name="live_load_record">★ Recorde de carga · %1$s %2$s</string>
+    <string name="live_reps_record">★ Recorde de repetições nesta carga</string>
+    <string name="live_duration_record">★ Recorde de tempo · %1$s</string>
+    <string name="live_weight_delta">%1$s %2$s · série anterior</string>
+    <string name="today_add">Adicionar exercício</string>
+    <string name="today_add_title">Adicionar ao treino de hoje</string>
+    <string name="today_save_template">Salvar também neste treino do programa</string>
+    <string name="today_future_hint">O exercício também estará nas próximas vezes que você iniciar este treino.</string>
+    <string name="today_only_hint">Desativado: o exercício fica apenas no treino de hoje.</string>
+    <string name="today_missing_template">O treino original não está mais no programa. A inclusão vale apenas para hoje.</string>
+    <string name="today_sets">Séries</string>
+    <string name="today_min_reps">Repetições mínimas</string>
+    <string name="today_max_reps">Repetições máximas</string>
+    <string name="today_duration">Duração de cada série</string>
+    <string name="today_rest">Descanso (segundos)</string>
+    <string name="today_duration_type">Por tempo</string>
+    <string name="today_reps_type">Por repetições</string>
+    <string name="today_added">Exercício adicionado</string>
+</resources>

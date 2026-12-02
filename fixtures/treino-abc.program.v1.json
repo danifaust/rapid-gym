@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "type": "program",
+  "program": {
+    "name": "Treino ABC",
+    "description": "",
+    "workouts": [
+      {
+        "name": "Treino A",
+        "exercises": [
+          {
+            "exercise": {
+              "name": "Pulley Frente Neutra Aberta",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Pulldown Máquina",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Remada Baixa Neutra",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Crucifixo Inverso",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Rosca Scott",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Rosca Martelo",
+              "equipment": "dumbbell"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Esteira",
+              "equipment": "treadmill"
+            },
+            "prescription": {
+              "duration_seconds": {
+                "min": 480,
+                "max": 720
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "Treino B",
+        "exercises": [
+          {
+            "exercise": {
+              "name": "Supino 30° Bilateral",
+              "equipment": "dumbbell"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Supino Reto Vertical",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Crucifixo no Voador",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Elevação Lateral",
+              "equipment": "dumbbell"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Desenvolvimento Neutro",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Tríceps Pulley",
+              "equipment": "cable"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Tríceps Máquina",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Esteira",
+              "equipment": "treadmill"
+            },
+            "prescription": {
+              "duration_seconds": {
+                "min": 480,
+                "max": 720
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "Treino C",
+        "exercises": [
+          {
+            "exercise": {
+              "name": "Leg Press Horizontal",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Banco Extensor",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Banco Adutor",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Banco Flexor",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Banco Abdutor",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          },
+          {
+            "exercise": {
+              "name": "Panturrilha na Máquina ou Leg Press",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": 3,
+              "reps": {
+                "min": 6,
+                "max": 10
+              },
+              "rest_seconds": 60
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

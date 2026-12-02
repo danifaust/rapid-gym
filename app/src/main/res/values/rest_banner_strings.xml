@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rest_countdown_channel">Descanso em andamento</string>
+    <string name="rest_countdown_title">Descanso em andamento</string>
+    <string name="rest_countdown_body">A contagem continua enquanto você usa outro app.</string>
+    <string name="rest_banner_channel">Descanso concluído: pop-up</string>
+    <string name="rest_banner_hint">O aviso aparece no topo sobre outro app. No HyperOS, permita Notificações flutuantes para este aviso.</string>
+    <string name="rest_banner_action">Configurar pop-up de descanso</string>
+    <string name="rest_banner_disabled">O pop-up está desativado no Android. Ative a exibição na tela ou as Notificações flutuantes nas opções abaixo.</string>
+    <string name="rest_return_to_workout">Voltar ao treino</string>
+    <string name="rest_status_banner_only">Descanso concluído, com som e vibração desligados.</string>
+</resources>

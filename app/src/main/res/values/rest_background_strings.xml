@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rest_timer_enabled">Timer de descanso</string>
+    <string name="rest_timer_enabled_hint">Inicia automaticamente ao concluir uma série. Ao desligar, cancela o descanso atual e os próximos timers.</string>
+    <string name="rest_timer_disabled_hint">Timer desligado. Concluir séries não inicia contagem nem emite alertas.</string>
+    <string name="rest_notifications_hint">Permita notificações para ver a contagem e o aviso no topo. Nas opções de pop-up, permita também as Notificações flutuantes.</string>
+    <string name="rest_notifications_action">Permitir alertas em segundo plano</string>
+    <string name="rest_notifications_allowed">Notificações de descanso permitidas.</string>
+    <string name="rest_notification_title">Descanso concluído</string>
+    <string name="rest_notification_body">Quando estiver pronto, continue a próxima série.</string>
+    <string name="rest_channel_description">Aviso ao terminar o descanso entre séries.</string>
+    <string name="rest_channel_both">Descanso: som e vibração</string>
+    <string name="rest_channel_sound">Descanso: som</string>
+    <string name="rest_channel_vibration">Descanso: vibração</string>
+    <string name="rest_channel_silent">Descanso: silencioso</string>
+</resources>

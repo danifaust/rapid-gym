@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="history_search">Buscar treino ou exercício</string>
+    <string name="history_search_empty">Nenhum treino encontrado para esta busca.</string>
+    <string name="history_open_workout">Abrir treino %1$s de %2$s</string>
+    <string name="history_details">Detalhes do treino</string>
+    <string name="history_not_found">Este treino salvo não foi encontrado.</string>
+    <string name="history_exercise_title">Histórico do exercício</string>
+    <string name="history_exercise_empty">Nenhum treino salvo com este exercício.</string>
+    <string name="history_exercise_action">Ver histórico de %1$s</string>
+    <string name="history_set_number">Série %1$d</string>
+    <string name="history_completed">Concluída</string>
+    <string name="history_skipped">Pulada</string>
+    <string name="history_pending">Não concluída</string>
+    <string name="history_skipped_value">Valor preenchido, não confirmado: %1$s</string>
+    <string name="history_no_result">Sem resultado registrado</string>
+    <!-- The abbreviation "rep." is invariant for singular/plural in pt-BR. -->
+    <string name="history_reps" tools:ignore="PluralsCandidate">%1$d rep.</string>
+    <string name="history_weight_reps" tools:ignore="PluralsCandidate">%1$s %2$s × %3$d rep.</string>
+    <string name="history_weight_only">%1$s %2$s</string>
+    <string name="history_duration">Tempo: %1$s</string>
+    <string name="history_duration_total">Duração: %1$s</string>
+    <string name="history_warmup">Aquecimento</string>
+    <string name="history_added_set">Série extra</string>
+    <string name="history_completed_at">Registrada às %1$s</string>
+    <string name="history_rest">Descanso previsto: %1$d s</string>
+    <string name="history_notes">Notas: %1$s</string>
+    <string name="history_equipment">Equipamento: %1$s</string>
+    <string name="history_summary_counts">%1$s • %2$s</string>
+    <plurals name="history_completed_sets">
+        <item quantity="one">%1$d série concluída</item>
+        <item quantity="other">%1$d séries concluídas</item>
+    </plurals>
+    <string name="history_saved_hint">Valores salvos no dia do treino. Séries puladas não entram no volume.</string>
+    <string name="history_open_full_workout">Abrir treino completo</string>
+</resources>

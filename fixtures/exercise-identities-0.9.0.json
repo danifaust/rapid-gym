@@ -1,0 +1,422 @@
+[
+  {
+    "id": "dff06068-6cf5-324a-9123-927f2d3bd75e",
+    "name": "Pulley Frente Neutra Aberta",
+    "equipment": "machine"
+  },
+  {
+    "id": "4b9ff9db-fef6-3672-9382-b0a61ed75fbb",
+    "name": "Pulldown Máquina",
+    "equipment": "machine"
+  },
+  {
+    "id": "a0a8c0b7-5af2-3708-967f-d9cdac2b9e3a",
+    "name": "Remada Baixa Neutra",
+    "equipment": "machine"
+  },
+  {
+    "id": "114029e5-1d6f-3289-8ec0-4ddf6695a0c2",
+    "name": "Crucifixo Inverso",
+    "equipment": "machine"
+  },
+  {
+    "id": "381a777b-04fa-311c-9665-ca58d3f4f4e3",
+    "name": "Rosca Scott",
+    "equipment": "machine"
+  },
+  {
+    "id": "89e2a147-cfed-3e85-9a7b-2c451e917975",
+    "name": "Rosca Martelo",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "33cb603d-934a-32b9-9bf4-d6063bf42485",
+    "name": "Esteira",
+    "equipment": "treadmill"
+  },
+  {
+    "id": "a8019083-3aee-3f22-9fce-f21b07ad33d1",
+    "name": "Supino 30° Bilateral",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "92a5585e-14c7-32cc-9177-f1ffbd0d6ed1",
+    "name": "Supino Reto Vertical",
+    "equipment": "machine"
+  },
+  {
+    "id": "79f6ce10-1ab4-3deb-8279-7849a71de6b9",
+    "name": "Crucifixo no Voador",
+    "equipment": "machine"
+  },
+  {
+    "id": "f35ee81c-c9b2-3f3b-8771-b92e244021c1",
+    "name": "Elevação Lateral",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "6f92b9b5-4704-365c-aaa2-9ff7f2f4b501",
+    "name": "Desenvolvimento Neutro",
+    "equipment": "machine"
+  },
+  {
+    "id": "236d3ba4-8b03-3d23-bc61-e666c64d34b1",
+    "name": "Tríceps Pulley",
+    "equipment": "cable"
+  },
+  {
+    "id": "285d17da-e50b-3782-a15e-7b4a45190044",
+    "name": "Tríceps Máquina",
+    "equipment": "machine"
+  },
+  {
+    "id": "dfbe07f4-3b62-3c64-bb4c-bfe1a24e6482",
+    "name": "Leg Press Horizontal",
+    "equipment": "machine"
+  },
+  {
+    "id": "7048b50d-a1bc-391b-a1aa-09fc1437cf9d",
+    "name": "Banco Extensor",
+    "equipment": "machine"
+  },
+  {
+    "id": "5f27fbb5-5c40-34f1-8ee4-aef8e24d284c",
+    "name": "Banco Adutor",
+    "equipment": "machine"
+  },
+  {
+    "id": "ed53e98c-2adf-31cf-ac65-b795303cb361",
+    "name": "Banco Flexor",
+    "equipment": "machine"
+  },
+  {
+    "id": "738adf11-b80a-315c-a810-eed8f172114b",
+    "name": "Banco Abdutor",
+    "equipment": "machine"
+  },
+  {
+    "id": "20cecb48-8548-3176-9156-942268ba8fa8",
+    "name": "Panturrilha na Máquina ou Leg Press",
+    "equipment": "machine"
+  },
+  {
+    "id": "07e8e8c0-115a-3636-a98d-87fca66e41a0",
+    "name": "Supino reto com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "9c18fee5-e9bc-3ac2-9002-d25833336f15",
+    "name": "Supino reto com halteres",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "2cbeda12-9c17-39b5-bfc8-443b0f11d938",
+    "name": "Supino inclinado com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "9da78137-a59c-37f9-8c02-3f9c3ad5c3b8",
+    "name": "Supino declinado com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "9f6e7d57-e04d-3dac-916d-6af8e9d7667a",
+    "name": "Crucifixo na polia",
+    "equipment": "cable"
+  },
+  {
+    "id": "2886de63-ae22-3443-b778-bec69d8b1b59",
+    "name": "Flexão de braços",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "fe6c77c9-0767-3e15-a013-bd80df3dfceb",
+    "name": "Barra fixa pronada",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "79830430-5997-30e9-b75c-6521121d30c4",
+    "name": "Barra fixa supinada",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "ace84983-c9f0-3aac-a99e-24d20569cb02",
+    "name": "Remada curvada com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "0816814b-fed2-3e55-85ce-d1952a9f1d8b",
+    "name": "Remada unilateral com halter",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "de9d9c52-29cb-3e2b-8aa0-f9241abb2f33",
+    "name": "Remada cavalinho",
+    "equipment": "machine"
+  },
+  {
+    "id": "f2145d05-5874-363e-b410-8000c2833a7f",
+    "name": "Pullover na polia",
+    "equipment": "cable"
+  },
+  {
+    "id": "9f352a4a-f7ba-34f6-b66f-ed1292055a51",
+    "name": "Desenvolvimento com halteres em pé",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "17cfe150-6fae-3210-a02c-ec70dae1c797",
+    "name": "Desenvolvimento com barra sentado",
+    "equipment": "barbell"
+  },
+  {
+    "id": "d3c9b763-3909-3c94-9325-879e3d7fa1dd",
+    "name": "Elevação frontal com halteres",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "68631af3-2fe2-3015-b13f-22facdc71653",
+    "name": "Crucifixo inverso com halteres",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "ef14258d-80a9-304d-80f4-6e9ca23e4b19",
+    "name": "Face pull",
+    "equipment": "cable"
+  },
+  {
+    "id": "96305225-1881-384c-bcd8-65ac62e5c36a",
+    "name": "Rosca direta com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "4cb7e075-af74-37d3-9a2a-30fa69385a3b",
+    "name": "Rosca direta com halteres",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "9633545b-3828-37c9-9a0c-5029e60ebd85",
+    "name": "Rosca concentrada",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "257c69fe-82be-3a2b-9343-43f93fdaa541",
+    "name": "Rosca Scott com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "5d4ab702-063f-332f-9119-924ef11535c8",
+    "name": "Tríceps testa com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "92530195-6697-3b25-b1ad-6c2c6ca5825c",
+    "name": "Tríceps francês com halter",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "e7bae35a-e3e7-3603-a3f0-02b6e08c4c9e",
+    "name": "Tríceps com corda",
+    "equipment": "cable"
+  },
+  {
+    "id": "9241a4b7-7a57-3cd9-9cc0-e85b2f61c7a5",
+    "name": "Mergulho nas paralelas",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "71710f19-8fd2-3241-8e41-e6e1136d7552",
+    "name": "Agachamento livre com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "3c99fa95-0f0e-31b0-915e-dbf8f0807cb6",
+    "name": "Agachamento goblet com halter",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "8fd4bf75-cc12-382b-95d6-a004881f45f4",
+    "name": "Agachamento no Smith",
+    "equipment": "machine"
+  },
+  {
+    "id": "aece2077-116d-3c5a-aa50-84f67205dab3",
+    "name": "Agachamento búlgaro com halteres",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "f67f52d3-ab4d-3b85-bf77-b1c7e00efaba",
+    "name": "Afundo com halteres",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "81b3b511-bf19-34f2-9671-5bba7f6ccbed",
+    "name": "Terra romeno com halteres",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "d0f31f81-5f9d-31c2-9765-c112d5153fc0",
+    "name": "Terra romeno com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "d6a93930-66f7-348e-8cf5-b5bacbe9fedf",
+    "name": "Elevação pélvica com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "d985e058-cbf4-3790-9957-f0edd177d345",
+    "name": "Leg press 45°",
+    "equipment": "machine"
+  },
+  {
+    "id": "b8d27ba5-5d3b-3483-815a-36a2334d4045",
+    "name": "Panturrilha em pé na máquina",
+    "equipment": "machine"
+  },
+  {
+    "id": "c75f27b9-1a77-3bee-b39f-26261ff94ccc",
+    "name": "Abdominal no solo",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "16bdae00-54e1-3c3b-a663-f8a8d8954258",
+    "name": "Prancha",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "c2268d3c-ad94-3da9-805d-2fe6a826cc29",
+    "name": "Elevação de pernas deitado",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "27608360-63e1-325f-a0f9-0257e669ca9a",
+    "name": "Bicicleta ergométrica",
+    "equipment": "bike"
+  },
+  {
+    "id": "f285e814-43a5-3f5d-9c59-7b47e08f4b9e",
+    "name": "Elíptico",
+    "equipment": "elliptical"
+  },
+  {
+    "id": "94bce473-3c9b-3972-8c53-4ded3bf21294",
+    "name": "Abdominal inverso",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "8f9b4ba7-c26f-36fd-a04d-4ef9a8d4f396",
+    "name": "Abdominal bicicleta",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "f3f04b1a-47b6-3332-a243-93144f465755",
+    "name": "Abdominal na polia alta",
+    "equipment": "cable"
+  },
+  {
+    "id": "792ced11-b359-3f9a-85bb-c917848c6869",
+    "name": "Prancha lateral",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "1ada40a4-0353-3385-90ab-c61e9893a13a",
+    "name": "Dead bug",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "988da858-9c80-31bd-b6a4-d0f2ae620764",
+    "name": "Pallof press",
+    "equipment": "cable"
+  },
+  {
+    "id": "a2ccd5b3-17c5-321c-98a9-a682dbbb0c7a",
+    "name": "Extensão lombar no banco 45°",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "e1c86d92-38df-38a4-9dfc-e8fbbf9e44cd",
+    "name": "Extensão lombar na máquina",
+    "equipment": "machine"
+  },
+  {
+    "id": "8ebac876-682c-3ead-95c9-8d46b9d10ed0",
+    "name": "Bird dog",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "4cb6763a-f969-3d34-9040-c2279570c4f8",
+    "name": "Ponte de glúteos no solo",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "6031be0d-6258-31c0-8d12-685ed77b9332",
+    "name": "Rosca alternada com halteres",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "a6449120-fae3-3d8b-8c69-995f6755dc0f",
+    "name": "Rosca inclinada com halteres",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "3f3505cf-51fc-31ac-88cb-4febb1c7a5a1",
+    "name": "Rosca inversa com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "4aee461f-646e-3a52-8905-662d466c26bf",
+    "name": "Rosca na polia baixa",
+    "equipment": "cable"
+  },
+  {
+    "id": "94bb2576-cae1-37fa-b5b7-fcc49fca6e9e",
+    "name": "Tríceps unilateral na polia",
+    "equipment": "cable"
+  },
+  {
+    "id": "326febb5-0f42-38ec-9667-6f39e033c96d",
+    "name": "Tríceps acima da cabeça na polia com corda",
+    "equipment": "cable"
+  },
+  {
+    "id": "8c35ee0d-8946-373f-b257-ac3f7e41e481",
+    "name": "Tríceps coice com halter",
+    "equipment": "dumbbell"
+  },
+  {
+    "id": "e0aedc17-bdee-3b89-90fd-c37246b5cef1",
+    "name": "Supino fechado com barra",
+    "equipment": "barbell"
+  },
+  {
+    "id": "d0c6e431-758e-3603-95c4-55a347c16cde",
+    "name": "Alongamento de quadríceps em pé",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "87d0c91e-3054-318b-b2e1-937bb1077a9f",
+    "name": "Alongamento de panturrilha na parede",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "78b01689-54be-3183-987d-bf4d9e72f6d4",
+    "name": "Alongamento de posteriores da coxa sentado",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "9d1311b0-9e58-3b35-8206-ab10ff79fa1b",
+    "name": "Alongamento de flexores do quadril ajoelhado",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "9e521f42-084b-36f3-8378-15ccc8c4081e",
+    "name": "Alongamento de peitoral na porta",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "eb9ca601-0532-35e8-ab2f-dd99d6a2a063",
+    "name": "Alongamento de tríceps acima da cabeça",
+    "equipment": "bodyweight"
+  }
+]

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="manage_data">Backup e dados</string>
+    <string name="backup_description">Guarde uma cópia completa dos programas, exercícios, histórico, treino em andamento e ajustes.</string>
+    <string name="backup_export">Criar backup</string>
+    <string name="backup_restore">Selecionar backup para restaurar</string>
+    <string name="backup_storage_hint">O arquivo JSON contém seus registros. Guarde-o em um local de confiança. O backup completo é diferente do JSON usado para compartilhar programas.</string>
+    <string name="backup_exported">Backup salvo no arquivo escolhido.</string>
+    <string name="backup_preview">Conferir backup</string>
+    <string name="backup_created">Criado em %1$s</string>
+    <string name="backup_counts">Programas: %1$d • Exercícios: %2$d • Treinos salvos: %3$d</string>
+    <string name="backup_local_counts">Neste aparelho • Programas: %1$d • Treinos salvos: %2$d</string>
+    <string name="backup_includes_active">Inclui um treino em andamento, que poderá ser continuado.</string>
+    <string name="backup_replaces_all">Restaurar substitui todos os programas, exercícios, histórico e ajustes deste aparelho pelos dados do arquivo. Crie um backup atual antes se quiser preservá-los.</string>
+    <string name="backup_apply">Restaurar estes dados</string>
+    <string name="backup_active_block">Finalize o treino em andamento antes de restaurar. Depois, selecione o arquivo novamente.</string>
+    <string name="backup_changed">Os dados mudaram após a prévia. Selecione o arquivo novamente para conferir antes de restaurar.</string>
+    <string name="backup_settings_pending">Os dados foram restaurados. Falta aplicar os ajustes; tente concluir abaixo. A aplicação será retomada ao abrir o app.</string>
+    <string name="backup_retry_settings">Concluir ajustes restaurados</string>
+    <string name="backup_invalid">O arquivo de backup contém dados inválidos. Nada foi substituído.</string>
+    <string name="backup_unsupported">Este arquivo não é um backup compatível. Use o backup completo deste app.</string>
+    <string name="backup_too_large">O backup ultrapassa o limite de 16 MB.</string>
+    <string name="backup_io_error">Não foi possível concluir. Confira o arquivo e o espaço disponível e tente novamente.</string>
+    <string name="clear_history">Limpar histórico</string>
+    <string name="clear_history_description">Exclui os treinos salvos e os valores anteriores usados como sugestão. Programas, exercícios, ajustes e o treino em andamento são preservados. A sequência do próximo treino recomeça sem o histórico.</string>
+    <plurals name="clear_history_confirmation">
+        <item quantity="one">Excluir este %1$d treino salvo? Essa ação não pode ser desfeita. Você pode criar um backup antes.</item>
+        <item quantity="other">Excluir estes %1$d treinos salvos? Essa ação não pode ser desfeita. Você pode criar um backup antes.</item>
+    </plurals>
+    <plurals name="history_deleted_count">
+        <item quantity="one">%1$d treino excluído.</item>
+        <item quantity="other">%1$d treinos excluídos.</item>
+    </plurals>
+    <string name="test_rest_alert">Testar som e vibração</string>
+    <string name="rest_alert_alarm_hint">O toque usa o volume de alarme do Android. Confira esse volume e teste a saída com seus fones conectados. A vibração e a saída de som seguem os ajustes do aparelho.</string>
+    <string name="rest_alert_test_ok">Teste enviado usando os ajustes acima.</string>
+    <string name="rest_alert_test_disabled">Ative o som ou a vibração para testar.</string>
+    <string name="rest_alert_alarm_muted">O volume de alarme está zerado. Aumente o volume de alarme para ouvir o toque.</string>
+    <string name="rest_alert_test_error">Algum alerta não pôde ser reproduzido. Confira os ajustes de som e vibração do Android.</string>
+    <string name="rest_alert_exact_allowed">Alertas pontuais de descanso permitidos.</string>
+    <string name="rest_alert_exact_hint">Permita alarmes pontuais para reforçar o aviso se a contagem em segundo plano for interrompida. Sem essa permissão, o aviso de reserva pode atrasar.</string>
+    <string name="rest_alert_exact_action">Permitir alertas pontuais</string>
+</resources>

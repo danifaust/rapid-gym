@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rest_playback_channel">Reprodução do aviso de descanso</string>
+    <string name="rest_playback_running">Reproduzindo o toque de descanso…</string>
+    <string name="rest_background_test">Testar com tela bloqueada (10 s)</string>
+    <string name="rest_background_test_hint">Toque no teste e bloqueie a tela ou abra outro app. Ele não altera seu treino. Acompanhe a contagem na notificação.</string>
+    <string name="rest_status_label">Último teste ou alerta</string>
+    <string name="rest_status_test_scheduled">Teste agendado. Bloqueie a tela e aguarde 10 segundos.</string>
+    <string name="rest_status_scheduled">Alarme de descanso agendado.</string>
+    <string name="rest_status_received">O Android entregou o alarme.</string>
+    <string name="rest_status_playing">Reprodução de áudio iniciada.</string>
+    <string name="rest_status_completed">Reprodução concluída.</string>
+    <string name="rest_status_output_failed">Falha ao reproduzir som ou vibração. Confira volume e saída de áudio.</string>
+    <string name="rest_status_service_blocked">O Android bloqueou o serviço de áudio. Tentando notificação.</string>
+</resources>

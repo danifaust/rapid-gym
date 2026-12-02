@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rest_status_notification_sent">Aviso enviado ao Android como alarme. A exibição e o toque são controlados pelo sistema.</string>
+    <string name="rest_status_notification_blocked">O Android bloqueou o aviso. Confira as notificações e o canal de descanso.</string>
+</resources>

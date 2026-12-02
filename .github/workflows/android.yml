@@ -1,0 +1,105 @@
+name: Android
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      publish_internal:
+        description: Publish to Google Play internal testing
+        type: boolean
+        default: false
+      release_notes:
+        description: Release notes in Portuguese (Brazil), up to 500 characters
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
+      - name: Install Android SDK packages
+        run: sdkmanager 'platforms;android-36' 'build-tools;35.0.0'
+      - name: Run tests and build the unsigned release bundle
+        run: ./gradlew --no-daemon :app:testDebugUnitTest :app:bundleRelease
+      - name: Store the unsigned bundle
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: rapid-gym-sem-assinatura
+          path: app/build/outputs/bundle/release/app-release.aab
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
+
+  publish_internal:
+    name: Publish to Play internal testing
+    if: github.event_name == 'workflow_dispatch' && inputs.publish_internal && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      id-token: write
+    concurrency:
+      group: rapid-gym-play-internal
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: rapid-gym-sem-assinatura
+          path: ${{ runner.temp }}/rapid-gym
+      - name: Sign the bundle with the Play upload key
+        env:
+          PLAY_UPLOAD_KEYSTORE_B64: ${{ secrets.PLAY_UPLOAD_KEYSTORE_B64 }}
+          PLAY_UPLOAD_KEYSTORE_PASSWORD: ${{ secrets.PLAY_UPLOAD_KEYSTORE_PASSWORD }}
+          PLAY_UPLOAD_KEY_ALIAS: ${{ vars.PLAY_UPLOAD_KEY_ALIAS || 'cadimia-upload' }}
+        run: |
+          set -euo pipefail
+          : "${PLAY_UPLOAD_KEYSTORE_B64:?Configure the PLAY_UPLOAD_KEYSTORE_B64 secret.}"
+          : "${PLAY_UPLOAD_KEYSTORE_PASSWORD:?Configure the PLAY_UPLOAD_KEYSTORE_PASSWORD secret.}"
+          umask 077
+          store="$(mktemp "$RUNNER_TEMP/rapid-gym-upload-XXXXXX.p12")"
+          trap 'rm -f "$store"' EXIT
+          printf '%s' "$PLAY_UPLOAD_KEYSTORE_B64" | base64 --decode > "$store"
+          bundle_dir="$RUNNER_TEMP/rapid-gym"
+          jarsigner -storetype PKCS12 -keystore "$store" -storepass:env PLAY_UPLOAD_KEYSTORE_PASSWORD \
+            -signedjar "$bundle_dir/rapid-gym-signed.aab" "$bundle_dir/app-release.aab" "$PLAY_UPLOAD_KEY_ALIAS"
+          jarsigner -J-Duser.language=en -J-Duser.country=US -verify "$bundle_dir/rapid-gym-signed.aab" > "$bundle_dir/signature.txt"
+          grep -Fx 'jar verified.' "$bundle_dir/signature.txt"
+      - name: Get a short-lived Google Play access token
+        id: play_auth
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          workload_identity_provider: ${{ vars.PLAY_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ vars.PLAY_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+          export_environment_variables: false
+      - name: Upload the signed bundle to the internal testing track
+        env:
+          PLAY_API_ACCESS_TOKEN: ${{ steps.play_auth.outputs.access_token }}
+          PLAY_RELEASE_NOTES: ${{ inputs.release_notes }}
+        run: python3 scripts/play/publish_internal.py "$RUNNER_TEMP/rapid-gym/rapid-gym-signed.aab"

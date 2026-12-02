@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rapid Gym</string>
+    <string name="brand_tagline">Cada série conta.</string>
+    <string name="home">Início</string>
+    <string name="programs">Programas</string>
+    <string name="exercises">Exercícios</string>
+    <string name="history">Histórico</string>
+    <string name="settings">Ajustes</string>
+    <string name="no_programs">Nenhum programa cadastrado.</string>
+    <string name="no_history">Nenhum treino concluído.</string>
+    <string name="active_workout">Treino em andamento</string>
+    <string name="recent_workouts">Treinos recentes</string>
+    <plurals name="workout_count">
+        <item quantity="one">%1$d treino</item>
+        <item quantity="other">%1$d treinos</item>
+    </plurals>
+    <plurals name="exercise_count">
+        <item quantity="one">%1$d exercício</item>
+        <item quantity="other">%1$d exercícios</item>
+    </plurals>
+    <string name="vibration">Vibrar ao terminar o descanso</string>
+    <string name="timer_sound">Som ao terminar o descanso</string>
+    <string name="weight_unit">Unidade de peso</string>
+    <string name="kilograms">Quilogramas (kg)</string>
+    <string name="pounds">Libras (lb)</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Usar tema do sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Escuro</string>
+    <string name="settings_save_error">Não foi possível salvar o ajuste. Tente novamente.</string>
+</resources>

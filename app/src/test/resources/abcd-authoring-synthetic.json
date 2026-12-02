@@ -1,0 +1,793 @@
+{
+  "schema_version": 1,
+  "type": "program",
+  "program": {
+    "name": "TEST ONLY · synthetic A–D",
+    "description": "Synthetic parser and matching test data only. These values are not the user’s training prescriptions.",
+    "workouts": [
+      {
+        "name": "Treino A",
+        "exercises": [
+          {
+            "exercise": {
+              "name": "Levantamento terra com barra hexagonal",
+              "equipment": "barbell"
+            },
+            "prescription": {
+              "sets": [
+                {
+                  "type": "working",
+                  "reps": 12
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 8
+                }
+              ],
+              "rest_seconds": 77
+            },
+            "notes": "Antes do treino: mobilidades de quadril conforme sua ficha, 12 repetições por movimento."
+          },
+          {
+            "exercise": {
+              "name": "Elevação pélvica com barra",
+              "equipment": "barbell"
+            },
+            "prescription": {
+              "sets": [
+                {
+                  "type": "working",
+                  "reps": 12
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 8
+                }
+              ],
+              "rest_seconds": 77
+            }
+          },
+          {
+            "exercise": {
+              "name": "Stiff unilateral com halteres",
+              "equipment": "dumbbell"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 10,
+                "max": 12
+              }
+            },
+            "notes": "Repetições por perna."
+          },
+          {
+            "exercise": {
+              "name": "Mesa flexora deitada",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": [
+                {
+                  "type": "working",
+                  "reps": 12
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 8
+                }
+              ],
+              "rest_seconds": 77
+            },
+            "notes": "Após a pirâmide, executar o drop indicado na ficha. Carga, redução e repetições do drop não foram especificadas; registrar como série adicional quando realizado."
+          },
+          {
+            "exercise": {
+              "name": "Banco Abdutor",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 10,
+                "max": 12
+              }
+            }
+          },
+          {
+            "exercise": {
+              "name": "Panturrilha sentada na máquina",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 12,
+                "max": 15
+              }
+            }
+          },
+          {
+            "exercise": {
+              "name": "Ponte de glúteos unilateral no solo",
+              "equipment": "bodyweight"
+            },
+            "prescription": {
+              "rest_seconds": 60,
+              "sets": 3,
+              "reps": 15
+            },
+            "notes": "15 repetições por perna."
+          },
+          {
+            "exercise": {
+              "name": "Abdominal remador",
+              "equipment": "bodyweight"
+            },
+            "prescription": {
+              "rest_seconds": 60,
+              "sets": 3,
+              "reps": 15
+            }
+          },
+          {
+            "exercise": {
+              "name": "Abdominal twist sentado",
+              "equipment": "bodyweight"
+            },
+            "prescription": {
+              "rest_seconds": 60,
+              "sets": 3,
+              "reps": 15
+            },
+            "notes": "Alternar os lados com controle."
+          },
+          {
+            "exercise": {
+              "name": "Bicicleta ergométrica",
+              "equipment": "bike"
+            },
+            "prescription": {
+              "rest_seconds": 0,
+              "sets": 1,
+              "duration_seconds": {
+                "min": 1200,
+                "max": 1200
+              }
+            },
+            "notes": "Alternar 30 s leve e 30 s pesado durante os 20 minutos."
+          }
+        ]
+      },
+      {
+        "name": "Treino B",
+        "exercises": [
+          {
+            "exercise": {
+              "name": "Crucifixo inverso com halteres",
+              "equipment": "dumbbell"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 10,
+                "max": 12
+              }
+            }
+          },
+          {
+            "exercise": {
+              "name": "Puxada frente supinada na polia",
+              "equipment": "cable"
+            },
+            "prescription": {
+              "sets": [
+                {
+                  "type": "working",
+                  "reps": 12
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 8
+                }
+              ],
+              "rest_seconds": 77
+            }
+          },
+          {
+            "exercise": {
+              "name": "Puxada frente pronada na polia",
+              "equipment": "cable"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 10,
+                "max": 12
+              }
+            }
+          },
+          {
+            "exercise": {
+              "name": "Remada unilateral na polia",
+              "equipment": "cable"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 10,
+                "max": 12
+              }
+            },
+            "notes": "Repetições por lado."
+          },
+          {
+            "exercise": {
+              "name": "Rosca direta com barra W",
+              "equipment": "barbell"
+            },
+            "prescription": {
+              "sets": [
+                {
+                  "type": "working",
+                  "reps": 12
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 8
+                }
+              ],
+              "rest_seconds": 77
+            }
+          },
+          {
+            "exercise": {
+              "name": "Rosca Martelo",
+              "equipment": "dumbbell"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 10,
+                "max": 12
+              }
+            }
+          },
+          {
+            "exercise": {
+              "name": "Abdominal supra com pernas elevadas",
+              "equipment": "bodyweight"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": 15
+            }
+          },
+          {
+            "exercise": {
+              "name": "Elevação de pernas deitado",
+              "equipment": "bodyweight"
+            },
+            "prescription": {
+              "rest_seconds": 15,
+              "sets": 2,
+              "duration_seconds": {
+                "min": 30,
+                "max": 30
+              }
+            },
+            "notes": "Abdominal infra: 30 s de execução e 15 s de descanso."
+          },
+          {
+            "exercise": {
+              "name": "Esteira",
+              "equipment": "treadmill"
+            },
+            "prescription": {
+              "rest_seconds": 0,
+              "sets": 1,
+              "duration_seconds": {
+                "min": 123,
+                "max": 123
+              }
+            },
+            "notes": "Corrida intervalada: alternar 1 min leve e 30 s rápido durante o tempo total prescrito."
+          }
+        ]
+      },
+      {
+        "name": "Treino C",
+        "exercises": [
+          {
+            "exercise": {
+              "name": "Ponte de glúteos unilateral no solo",
+              "equipment": "bodyweight"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": [
+                {
+                  "type": "warmup",
+                  "reps": 7
+                },
+                {
+                  "type": "warmup",
+                  "reps": 7
+                }
+              ]
+            },
+            "notes": "Preparação: realizar as mobilidades da ficha antes desta sequência. Repetições por perna."
+          },
+          {
+            "exercise": {
+              "name": "Agachamento isométrico na parede",
+              "equipment": "bodyweight"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": [
+                {
+                  "type": "warmup",
+                  "duration_seconds": {
+                    "min": 17,
+                    "max": 17
+                  }
+                },
+                {
+                  "type": "warmup",
+                  "duration_seconds": {
+                    "min": 17,
+                    "max": 17
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "exercise": {
+              "name": "Prancha",
+              "equipment": "bodyweight"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": [
+                {
+                  "type": "warmup",
+                  "duration_seconds": {
+                    "min": 19,
+                    "max": 19
+                  }
+                },
+                {
+                  "type": "warmup",
+                  "duration_seconds": {
+                    "min": 19,
+                    "max": 19
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "exercise": {
+              "name": "Prancha lateral",
+              "equipment": "bodyweight"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": [
+                {
+                  "type": "warmup",
+                  "duration_seconds": {
+                    "min": 30,
+                    "max": 30
+                  }
+                },
+                {
+                  "type": "warmup",
+                  "duration_seconds": {
+                    "min": 30,
+                    "max": 30
+                  }
+                },
+                {
+                  "type": "warmup",
+                  "duration_seconds": {
+                    "min": 30,
+                    "max": 30
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "exercise": {
+              "name": "Agachamento livre com barra",
+              "equipment": "barbell"
+            },
+            "prescription": {
+              "sets": [
+                {
+                  "type": "working",
+                  "reps": 12
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 8
+                }
+              ],
+              "rest_seconds": 77
+            }
+          },
+          {
+            "exercise": {
+              "name": "Leg press 45°",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": [
+                {
+                  "type": "working",
+                  "reps": 12
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 8
+                }
+              ],
+              "rest_seconds": 77
+            }
+          },
+          {
+            "exercise": {
+              "name": "Agachamento hack na máquina",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "sets": [
+                {
+                  "type": "working",
+                  "reps": 12
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 8
+                }
+              ],
+              "rest_seconds": 77
+            }
+          },
+          {
+            "exercise": {
+              "name": "Banco Extensor",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 10,
+                "max": 12
+              }
+            },
+            "notes": "Após as séries, executar o drop indicado na ficha. Registrar o drop como série adicional quando realizado."
+          },
+          {
+            "exercise": {
+              "name": "Panturrilha em pé na máquina",
+              "equipment": "machine"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 12,
+                "max": 15
+              }
+            }
+          },
+          {
+            "exercise": {
+              "name": "Bicicleta ergométrica",
+              "equipment": "bike"
+            },
+            "prescription": {
+              "rest_seconds": 0,
+              "sets": 1,
+              "duration_seconds": {
+                "min": 1200,
+                "max": 1200
+              }
+            },
+            "notes": "Alternar 30 s leve e 30 s pesado durante os 20 minutos."
+          }
+        ]
+      },
+      {
+        "name": "Treino D",
+        "exercises": [
+          {
+            "exercise": {
+              "name": "Rotação externa de ombro deitado com halter",
+              "equipment": "dumbbell"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": [
+                {
+                  "type": "warmup",
+                  "reps": {
+                    "min": 10,
+                    "max": 12
+                  }
+                },
+                {
+                  "type": "warmup",
+                  "reps": {
+                    "min": 10,
+                    "max": 12
+                  }
+                },
+                {
+                  "type": "warmup",
+                  "reps": {
+                    "min": 10,
+                    "max": 12
+                  }
+                }
+              ]
+            },
+            "notes": "Manguito: realizar a rotação externa deitado de lado, com cotovelo a 90°; repetir do outro lado."
+          },
+          {
+            "exercise": {
+              "name": "Supino com barra e quadril elevado",
+              "equipment": "barbell"
+            },
+            "prescription": {
+              "sets": [
+                {
+                  "type": "working",
+                  "reps": 12
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 8
+                }
+              ],
+              "rest_seconds": 77
+            },
+            "notes": "Manter o quadril elevado e afastado do banco durante o supino."
+          },
+          {
+            "exercise": {
+              "name": "Supino 30° Bilateral",
+              "equipment": "dumbbell"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 10,
+                "max": 12
+              }
+            }
+          },
+          {
+            "exercise": {
+              "name": "Tríceps testa com barra W",
+              "equipment": "barbell"
+            },
+            "prescription": {
+              "sets": [
+                {
+                  "type": "working",
+                  "reps": 12
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 8
+                }
+              ],
+              "rest_seconds": 77
+            }
+          },
+          {
+            "exercise": {
+              "name": "Tríceps com corda",
+              "equipment": "cable"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 10,
+                "max": 12
+              }
+            }
+          },
+          {
+            "exercise": {
+              "name": "Desenvolvimento com halteres sentado",
+              "equipment": "dumbbell"
+            },
+            "prescription": {
+              "sets": [
+                {
+                  "type": "working",
+                  "reps": 12
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 10
+                },
+                {
+                  "type": "working",
+                  "reps": 8
+                }
+              ],
+              "rest_seconds": 77
+            }
+          },
+          {
+            "exercise": {
+              "name": "Elevação Lateral",
+              "equipment": "dumbbell"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 10,
+                "max": 12
+              }
+            }
+          },
+          {
+            "exercise": {
+              "name": "Elevação frontal com halteres",
+              "equipment": "dumbbell"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": {
+                "min": 10,
+                "max": 12
+              }
+            }
+          },
+          {
+            "exercise": {
+              "name": "Esteira",
+              "equipment": "treadmill"
+            },
+            "prescription": {
+              "rest_seconds": 0,
+              "sets": 1,
+              "duration_seconds": {
+                "min": 321,
+                "max": 321
+              }
+            },
+            "notes": "Corrida intervalada: alternar 1 min leve e 30 s rápido durante o tempo total prescrito."
+          },
+          {
+            "exercise": {
+              "name": "Flexão de braços",
+              "equipment": "bodyweight"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 2,
+              "reps": 6
+            }
+          },
+          {
+            "exercise": {
+              "name": "Abdominal sit-up",
+              "equipment": "bodyweight"
+            },
+            "prescription": {
+              "rest_seconds": 77,
+              "sets": 3,
+              "reps": 15
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

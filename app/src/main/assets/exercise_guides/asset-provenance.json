@@ -1,0 +1,392 @@
+{
+  "source": "Treino original anatomy artwork",
+  "revision": "treino-anatomy-2026-11-25-flexor-abcd",
+  "images": [
+    {
+      "path": "exercise_guides/anatomy/atlas-00.png",
+      "sha256": "243fa70c7263af833da257791e0eb7d4d606f467ddbdfebaa780f8ebb334bac3",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-01.png",
+      "sha256": "4cceba1cec48502ddfd09a73c662af76cd7a5f4fbfcf78258445fe5e71c5495d",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-02.png",
+      "sha256": "154a7e97063b4d8cae2f71757f03afbc5f814014033f7063bf9375ced77165e4",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.48
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-03.png",
+      "sha256": "8abf0effc0f7f1e0f0e6527615308f9752722e24c78cc5531034c0f140bab28b",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-04.png",
+      "sha256": "f9e045f085c3aad1c392c1a2e55e05406df5690e9f9ce094a26a091076010852",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-05.png",
+      "sha256": "e4445b6a3b284c175dd7568b3996e5f3823a708f262a7d67e233df47e9fe1ef2",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-06.png",
+      "sha256": "f51c43533a44ed561c6129e08f6a7d48d7389a92377a9dd4df922ea158ac0f6e",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-07.png",
+      "sha256": "9fb5ad25770b7c8743eff6d99fa729507dc2c3295245518845fcdab59c3579d1",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-08.png",
+      "sha256": "ff9896c530904dff02cae3bc995b41adee05607c28cf5bf01be3fa399afd870a",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-09.png",
+      "sha256": "8d94fbae13b74e0f1c73cff87b9f8fbb3ed565876cc5a09d5e88d998e99cc6b8",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-10.png",
+      "sha256": "1a6c2d1f19f98bf40a1f22cb92e2df3f4e75755411d57c308d2753157fb67f8d",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-11.png",
+      "sha256": "6dcf38dd5258b8fbe1c121b8598dc6146da113cccae7fcbefc5ecba5d5cd591a",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-12.png",
+      "sha256": "5fc23c120822e7525d8dd070aeeaaaa191378264844e1be87cebf881c0990ac2",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-13.png",
+      "sha256": "4d2e397cc9a5824c5962aa68ec5875214425af41594bb461550196373d5f83bd",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.41
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-14.png",
+      "sha256": "73cded30db148abcd79bab1724697cfa4d66b9fb7308c67598ee9c42a2150b86",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-15.png",
+      "sha256": "1c66c8b22f352cc0eb73f2bf4444476ee42fce12f81314805209cfe926c03c7a",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-16.png",
+      "sha256": "4fcda3722477fa52fd723735a4c58538472bddae42a6aa0159d4409cecfbd2b0",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-17.png",
+      "sha256": "4283ef7f2595033639ebdd9f3fb2f1c86b1c7151e2c34799b5e8ad4ef2066e0d",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-18.png",
+      "sha256": "4b9b30f642b8967dc483019eb29568007d9cadb1266bc8b56e38f697a788a5dd",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.47
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-19.png",
+      "sha256": "b97d8c7c7774d2ae9d71e717c0eb992b6b1676bca82f6655118f0b5ea8c74394",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-20.png",
+      "sha256": "af7087ce5cd23c97f62d253ba03107d9ab8970e0be8bf163b08401f7feee9fe6",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-21.png",
+      "sha256": "4ae200184dcdf8c7b68adbec13a07eb98ff1e9b385976b2d39783711edca925d",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-22.png",
+      "sha256": "91d441141bc489d01eaec6c9234443f7bd1b6af421f25101da2018a5dad87056",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-23.png",
+      "sha256": "806cd46ca4bd828e714b673bd538c66e80573750ed0ce70e1c094a7ef56ad35f",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-24.png",
+      "sha256": "6cf694ed55d3370af1295ed370cb6dd5dac3089e5092cd76086e3c14b1d3b1a1",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-25.png",
+      "sha256": "3458562b642d31e8deeaed33cd873fb554cd7cf654f4ca566a9ef9ad84da454c",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-26.png",
+      "sha256": "bb95316fda9641ced684d9d2ef3b14d033688807db0b74fe3e5f098e3306cc2c",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-27.png",
+      "sha256": "9643744c9ead8540ae2425c9603df132bfe3cbd1338b581f638f96a9c9c663e4",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-28.png",
+      "sha256": "2d394d5937847f5fdbd197124c1439d7c53a5dffc19f34649a131e68f68eb3b8",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-29.png",
+      "sha256": "bc5414890fbf57220d1dd0c67a8c44348df4a63773615e85c29f716b4fdd6ce5",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-30.png",
+      "sha256": "d02cd3337c543fb2f1415d50caff2efb99e2edc371a94f46e9cb3996bb257697",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-31.png",
+      "sha256": "a79c5cef5aa9eb43de08ea7de50da858fdb0ecaf000f5d4154051947f036afc7",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-32.png",
+      "sha256": "27aafd7f058f74b4fc54b35459e44ecc3f1d2384a42b4a6e2e5c09cb7ddfc329",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.386
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-33.png",
+      "sha256": "705eea78e18b4cad233c8681df54b5fb4af9cd82df7537240ed1b2393eff547e",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-34.png",
+      "sha256": "0e5ac48f122633979da33b5e630ff4dd52e9bc2d86781c73ed2102fccbf000f6",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-35.png",
+      "sha256": "569f5a81a47acb7b66aa1393c555fac23cf5c5ce991c483c406e13d3011ddf22",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-36.png",
+      "sha256": "a0a4d52703151752290909e8c45115dbb53ee26dc56f3c4ac7270072e4b574a7",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.478
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-37.png",
+      "sha256": "3a814c1b6278f07a4973e209a3156aa5cb4ed1aecbb8c2fea0bbc35720b198fc",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.49
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-38.png",
+      "sha256": "9a50b84654944417989753a7b7f7b1bee7dd2093bfcef7dae1a0cc804646c6ef",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-39.png",
+      "sha256": "2bd975138411171f3bebf51503968e419f7cc59fa4546661ee1adf2dfee64805",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-40.png",
+      "sha256": "673df8622368bdbf52acd3bcd8f077fe550988ff2158835e8a31d7fa49fb6cc3",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.5
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-41.png",
+      "sha256": "6481559bb4e1e26195a82d20058d51c51e0bb9f2a71718285a3591da1d8c6242",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.455
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-42.png",
+      "sha256": "0287e8cd27d68dfd806de6c07dfd3c76a57a1799941d63677b167d86b8c88075",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.45
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-43.png",
+      "sha256": "3f33aa2169a694e1ab9831105104bf46cc85d41f691c0f41d2bde4c80178f9b4",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.49267578125
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-44.png",
+      "sha256": "a06620ac53f91ea30a2998e010af6b6718c2e4c210797a25381aa5f8a6062008",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.45947265625
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-45.png",
+      "sha256": "2b89d59dba084b3de02ecdd1f3dfce62e6cf78c154025cc1550f1e2a450b47e4",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.51953125
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-46.png",
+      "sha256": "737cbc9cd066a4160498a479bd4ef0d54f8dfb0746f2527ddc91c38dc1871458",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.416015625
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-47.png",
+      "sha256": "f2c4b25ba39fa740f245ef82298696e0f50ff9179c4542663649c92033631fe9",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.4443359375
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-48.png",
+      "sha256": "f526168abe4c331d253f97b28e89a50cf40ff97e8631ccc869ccb46fb9d1c923",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.42138671875
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-49.png",
+      "sha256": "51dbae9b46202bf0af8db9afb310470ac59bb15ebdcb3d1398079aa04e1ec6f9",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.50927734375
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-50.png",
+      "sha256": "bc8cc90d6b92461882566c756cddf2bcd205b409432522eb2fa6fad63e83c544",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.46
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-51.png",
+      "sha256": "a0628249f7168eae439440240cfe7c0d5c3fcb7750a804f910ca60daa329df97",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.98
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-52.png",
+      "sha256": "89b9ae12bf066905c2fd09a87cbf8c0aa2d79244bc54d506f01793df20e05982",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 1,
+      "rows": 1
+    },
+    {
+      "path": "exercise_guides/anatomy/atlas-53.png",
+      "sha256": "3d4b2345b66ae705f6c56411caec72469198190aa52726f0baa829fb47475a58",
+      "generator": "image_gen",
+      "review": "reviewed",
+      "rowSplit": 0.48,
+      "rows": 2
+    },
+    {
+      "path": "exercise_guides/anatomy/approved-pulldown.png",
+      "sha256": "776e3117af618803e86435e593d2dde72f98711a87497f989a31ad25608e7b3f",
+      "generator": "image_gen",
+      "review": "reviewed"
+    }
+  ]
+}

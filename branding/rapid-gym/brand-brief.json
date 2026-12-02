@@ -1,0 +1,23 @@
+{
+  "name": "Rapid Gym",
+  "repository_name": "rapidgym",
+  "tagline": {
+    "pt-BR": "Cada série conta.",
+    "en": "Every set counts.",
+    "es": "Cada serie cuenta."
+  },
+  "palette": {
+    "lime": "#C6F24E",
+    "graphite": "#0C0D0B",
+    "warm_white": "#F5F6F0"
+  },
+  "symbol": {
+    "variant": "B3.2",
+    "status": "approved",
+    "description": "Figura abstrata levantando uma barra em pinceladas. O gesto ascendente sugere a letra R.",
+    "approved_board": "final/prancha-b3-2.png",
+    "symbol_image": "final/simbolo-b3-2.png",
+    "icon_512": "final/icone-512.png",
+    "wordmark": "final/wordmark.png"
+  }
+}

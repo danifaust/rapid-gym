@@ -1,0 +1,1390 @@
+{
+  "texts": {
+    "Abdominal bicicleta": "Bicycle crunch",
+    "Abdominal inverso": "Reverse crunch",
+    "Abdominal na polia alta": "Kneeling cable crunch",
+    "Abdominal no solo": "Floor crunch",
+    "Abdominal remador": "Rowing sit-up",
+    "Abdominal sit-up": "Sit-up",
+    "Abdominal supra com pernas elevadas": "Crunch with raised legs",
+    "Abdominal twist sentado": "Seated Russian twist",
+    "Abdômen": "Core",
+    "Abdômen como estabilizador": "Abdominals as stabilizers",
+    "Abdômen e oblíquos": "Abdominals and obliques",
+    "Adutores": "Adductors",
+    "Adutores e abdômen": "Adductors and abdominals",
+    "Adutores e eretores da coluna": "Adductors and spinal erectors",
+    "Adutores e estabilizadores do quadril": "Adductors and hip stabilizers",
+    "Adutores e estabilizadores do tronco": "Adductors and trunk stabilizers",
+    "Adutores e posteriores da coxa": "Adductors and hamstrings",
+    "Afundo com halteres": "Dumbbell lunge",
+    "Agachamento búlgaro com halteres": "Dumbbell Bulgarian split squat",
+    "Agachamento goblet com halter": "Dumbbell goblet squat",
+    "Agachamento hack na máquina": "Machine hack squat",
+    "Agachamento isométrico na parede": "Wall sit",
+    "Agachamento livre com barra": "Barbell back squat",
+    "Agachamento no Smith": "Smith machine squat",
+    "Alongamento de flexores do quadril ajoelhado": "Kneeling hip flexor stretch",
+    "Alongamento de panturrilha na parede": "Wall calf stretch",
+    "Alongamento de peitoral na porta": "Doorway chest stretch",
+    "Alongamento de posteriores da coxa sentado": "Seated hamstring stretch",
+    "Alongamento de quadríceps em pé": "Standing quadriceps stretch",
+    "Alongamento de tríceps acima da cabeça": "Overhead triceps stretch",
+    "Alongamentos": "Stretching",
+    "Ancôneo": "Anconeus",
+    "Banco Abdutor": "Hip abduction machine",
+    "Banco Adutor": "Hip adduction machine",
+    "Banco Extensor": "Leg extension machine",
+    "Banco Flexor": "Seated leg curl",
+    "Barra": "Barbell",
+    "Barra fixa pronada": "Overhand pull-up",
+    "Barra fixa supinada": "Chin-up",
+    "Bicicleta": "Bike",
+    "Bicicleta ergométrica": "Stationary bike",
+    "Bird dog": "Bird dog",
+    "Braquial": "Brachialis",
+    "Braquial e braquiorradial": "Brachialis and brachioradialis",
+    "Braquial e bíceps": "Brachialis and biceps",
+    "Braquiorradial": "Brachioradialis",
+    "Braquiorradial e braquial": "Brachioradialis and brachialis",
+    "Braços": "Arms",
+    "Bíceps": "Biceps",
+    "Bíceps e braquial": "Biceps and brachialis",
+    "Bíceps e deltoide posterior": "Biceps and rear deltoid",
+    "Bíceps e eretores da coluna": "Biceps and spinal erectors",
+    "Bíceps e redondo maior": "Biceps and teres major",
+    "Bíceps, romboides e trapézio médio": "Biceps, rhomboids and middle trapezius",
+    "Cardio": "Cardio",
+    "Corrida na esteira": "Treadmill running",
+    "Costas": "Back",
+    "Crucifixo Inverso": "Reverse pec deck",
+    "Crucifixo inverso com halteres": "Bent-over dumbbell reverse fly",
+    "Crucifixo na polia": "Cable chest fly",
+    "Crucifixo no Voador": "Pec deck fly",
+    "Dead bug": "Dead bug",
+    "Deltoide anterior": "Anterior deltoid",
+    "Deltoide anterior e abdômen": "Anterior deltoid and abdominals",
+    "Deltoide anterior e tríceps": "Anterior deltoid and triceps",
+    "Deltoide lateral": "Lateral deltoid",
+    "Deltoide posterior": "Rear deltoid",
+    "Deltoide posterior e trapézio médio": "Rear deltoid and middle trapezius",
+    "Deltoides anterior e lateral": "Anterior and lateral deltoids",
+    "Desenvolvimento Neutro": "Neutral-grip machine shoulder press",
+    "Desenvolvimento com barra sentado": "Seated barbell shoulder press",
+    "Desenvolvimento com halteres em pé": "Standing dumbbell shoulder press",
+    "Desenvolvimento com halteres sentado": "Seated dumbbell shoulder press",
+    "Dorsais": "Lats",
+    "Dorsais e bíceps": "Lats and biceps",
+    "Dorsais, romboides e trapézio médio": "Lats, rhomboids and middle trapezius",
+    "Elevação Lateral": "Lateral raise",
+    "Elevação de pernas deitado": "Lying leg raise",
+    "Elevação frontal com halteres": "Dumbbell front raise",
+    "Elevação pélvica com barra": "Barbell hip thrust",
+    "Elíptico": "Elliptical",
+    "Eretores da coluna": "Spinal erectors",
+    "Eretores da coluna e estabilizadores do tronco": "Spinal erectors and trunk stabilizers",
+    "Estabilizadores do ombro": "Shoulder stabilizers",
+    "Estabilizadores do quadril": "Hip stabilizers",
+    "Estabilizadores do tronco": "Trunk stabilizers",
+    "Estabilizadores dos tornozelos": "Ankle stabilizers",
+    "Esteira": "Treadmill",
+    "Extensão com braços apoiados": "Supported-arm extension",
+    "Extensão lombar na máquina": "Seated machine back extension",
+    "Extensão lombar no banco 45°": "45° bench back extension",
+    "Face pull": "Face pull",
+    "Flexores do quadril": "Hip flexors",
+    "Flexores do quadril e oblíquos": "Hip flexors and obliques",
+    "Flexão de braços": "Push-up",
+    "Gastrocnêmio": "Gastrocnemius",
+    "Gastrocnêmio e estabilizadores dos tornozelos": "Gastrocnemius and ankle stabilizers",
+    "Gastrocnêmio e sóleo": "Gastrocnemius and soleus",
+    "Glúteo máximo": "Gluteus maximus",
+    "Glúteo médio e estabilizadores do ombro": "Gluteus medius and shoulder stabilizers",
+    "Glúteo médio e estabilizadores do tronco": "Gluteus medius and trunk stabilizers",
+    "Glúteos": "Glutes",
+    "Glúteos e cintura escapular": "Glutes and shoulder girdle",
+    "Glúteos e deltoides": "Glutes and deltoids",
+    "Glúteos e estabilizadores do tronco": "Glutes and trunk stabilizers",
+    "Glúteos e posteriores da coxa": "Glutes and hamstrings",
+    "Glúteos e quadríceps": "Glutes and quadriceps",
+    "Glúteos médio e mínimo": "Gluteus medius and minimus",
+    "Halteres": "Dumbbells",
+    "Horizontal com banco móvel": "Horizontal with moving seat",
+    "Iliopsoas e reto femoral": "Iliopsoas and rectus femoris",
+    "Infraespinal e redondo menor": "Infraspinatus and teres minor",
+    "Latíssimo do dorso": "Latissimus dorsi",
+    "Leg Press Horizontal": "Horizontal leg press",
+    "Leg press 45°": "45° leg press",
+    "Levantamento terra com barra hexagonal": "Trap bar deadlift",
+    "Mergulho nas paralelas": "Parallel bar dip",
+    "Mergulho sentado": "Seated dip",
+    "Mesa flexora deitada": "Lying leg curl",
+    "Máquina": "Machine",
+    "Oblíquos": "Obliques",
+    "Oblíquos e flexores do quadril": "Obliques and hip flexors",
+    "Oblíquos e reto abdominal": "Obliques and rectus abdominis",
+    "Oblíquos e transverso abdominal": "Obliques and transversus abdominis",
+    "Ombros": "Shoulders",
+    "Pallof press": "Pallof press",
+    "Panturrilha": "Calves",
+    "Panturrilha em pé na máquina": "Standing machine calf raise",
+    "Panturrilha na Máquina ou Leg Press": "Machine or leg press calf raise",
+    "Panturrilha no leg press": "Leg press calf raise",
+    "Panturrilha sentada na máquina": "Seated machine calf raise",
+    "Peito": "Chest",
+    "Peitoral maior": "Pectoralis major",
+    "Peitoral maior e deltoide anterior": "Pectoralis major and anterior deltoid",
+    "Peitoral maior e tríceps": "Pectoralis major and triceps",
+    "Peitoral maior, porção clavicular": "Pectoralis major, clavicular portion",
+    "Peitoral maior, porção esternocostal": "Pectoralis major, sternocostal portion",
+    "Pernas": "Legs",
+    "Peso corporal": "Bodyweight",
+    "Polia": "Cable",
+    "Ponte de glúteos no solo": "Floor glute bridge",
+    "Ponte de glúteos unilateral no solo": "Single-leg floor glute bridge",
+    "Posteriores da coxa": "Hamstrings",
+    "Posteriores da coxa e abdômen": "Hamstrings and abdominals",
+    "Posteriores da coxa e eretores da coluna": "Hamstrings and spinal erectors",
+    "Posteriores da coxa e estabilizadores do tronco": "Hamstrings and trunk stabilizers",
+    "Posteriores da coxa e glúteo máximo": "Hamstrings and gluteus maximus",
+    "Posteriores da coxa e glúteos": "Hamstrings and glutes",
+    "Posteriores da coxa e panturrilhas": "Hamstrings and calves",
+    "Posteriores da coxa, panturrilhas e cintura escapular": "Hamstrings, calves and shoulder girdle",
+    "Prancha": "Plank",
+    "Prancha lateral": "Side plank",
+    "Pulldown Máquina": "Machine lat pulldown",
+    "Pulley Frente Neutra Aberta": "Wide neutral-grip lat pulldown",
+    "Pullover na polia": "Straight-arm cable pulldown",
+    "Puxada frente pronada na polia": "Wide-grip overhand cable lat pulldown",
+    "Puxada frente supinada na polia": "Underhand cable lat pulldown",
+    "Quadríceps": "Quadriceps",
+    "Quadríceps e glúteos": "Quadriceps and glutes",
+    "Quadríceps e glúteos da perna da frente": "Front-leg quadriceps and glutes",
+    "Quadríceps, glúteos e panturrilhas": "Quadriceps, glutes and calves",
+    "Redondo maior e tríceps, cabeça longa": "Teres major and triceps long head",
+    "Remada Baixa Neutra": "Seated neutral-grip cable row",
+    "Remada cavalinho": "T-bar row",
+    "Remada curvada com barra": "Bent-over barbell row",
+    "Remada unilateral com halter": "One-arm dumbbell row",
+    "Remada unilateral na polia": "Single-arm seated cable row",
+    "Reto abdominal": "Rectus abdominis",
+    "Reto abdominal e estabilizadores do quadril": "Rectus abdominis and hip stabilizers",
+    "Reto abdominal e transverso abdominal": "Rectus abdominis and transversus abdominis",
+    "Romboides e rotadores externos": "Rhomboids and external rotators",
+    "Romboides e trapézio médio": "Rhomboids and middle trapezius",
+    "Rosca Martelo": "Hammer curl",
+    "Rosca Scott": "Machine preacher curl",
+    "Rosca Scott com barra": "Barbell preacher curl",
+    "Rosca alternada com halteres": "Alternating dumbbell curl",
+    "Rosca concentrada": "Concentration curl",
+    "Rosca direta com barra": "Barbell curl",
+    "Rosca direta com barra W": "EZ-bar curl",
+    "Rosca direta com halteres": "Dumbbell curl",
+    "Rosca inclinada com halteres": "Incline dumbbell curl",
+    "Rosca inversa com barra": "Reverse barbell curl",
+    "Rosca na polia baixa": "Low cable curl",
+    "Rotação externa de ombro deitado com halter": "Side-lying dumbbell shoulder external rotation",
+    "Stiff unilateral com halteres": "Single-leg dumbbell Romanian deadlift",
+    "Supino 30° Bilateral": "30° incline dumbbell bench press",
+    "Supino Reto Vertical": "Seated machine chest press",
+    "Supino com barra e quadril elevado": "Barbell bench press with hip bridge",
+    "Supino declinado com barra": "Decline barbell bench press",
+    "Supino fechado com barra": "Close-grip barbell bench press",
+    "Supino inclinado com barra": "Incline barbell bench press",
+    "Supino reto com barra": "Barbell bench press",
+    "Supino reto com halteres": "Dumbbell bench press",
+    "Supraespinal e trapézio superior": "Supraspinatus and upper trapezius",
+    "Sóleo": "Soleus",
+    "Tendão de Aquiles": "Achilles tendon",
+    "Tensor da fáscia lata": "Tensor fasciae latae",
+    "Terra romeno com barra": "Barbell Romanian deadlift",
+    "Terra romeno com halteres": "Dumbbell Romanian deadlift",
+    "Tríceps": "Triceps",
+    "Tríceps Máquina": "Triceps machine",
+    "Tríceps Pulley": "Cable triceps pushdown",
+    "Tríceps acima da cabeça na polia com corda": "Overhead cable rope triceps extension",
+    "Tríceps coice com halter": "Dumbbell triceps kickback",
+    "Tríceps com corda": "Rope triceps pushdown",
+    "Tríceps e peitoral maior": "Triceps and pectoralis major",
+    "Tríceps francês com halter": "Overhead dumbbell triceps extension",
+    "Tríceps testa com barra": "Barbell lying triceps extension",
+    "Tríceps testa com barra W": "Lying EZ-bar triceps extension",
+    "Tríceps unilateral na polia": "Single-arm cable triceps pushdown",
+    "Tríceps, cabeça longa": "Triceps long head",
+    "Tríceps, com ênfase na cabeça longa": "Triceps, emphasis on the long head",
+    "Tríceps, deltoide anterior e glúteos": "Triceps, anterior deltoid and glutes"
+  },
+  "variants": {
+    "07e8e8c0-115a-3636-a98d-87fca66e41a0:main": {
+      "cues": [
+        "Keep wrists aligned with forearms and control the weight throughout."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on the bench with your feet planted and shoulders supported. Hold the weight above your chest.",
+        "Bend your elbows to lower the weight toward your chest with control.",
+        "Press up without losing contact with the bench."
+      ]
+    },
+    "0816814b-fed2-3e55-85ce-d1952a9f1d8b:main": {
+      "cues": [
+        "Keep your shoulders level and avoid rolling your torso."
+      ],
+      "note": "",
+      "steps": [
+        "Support one hand and knee on a bench, with a dumbbell in the other hand.",
+        "Pull the dumbbell toward your hip without twisting your torso.",
+        "Extend the arm slowly, then repeat on the other side."
+      ]
+    },
+    "0ed6222c-d471-3c74-8b49-4be90cdbc638:main": {
+      "cues": [
+        "Keep the grip shown for the selected variation and avoid swinging."
+      ],
+      "note": "Use the angled sections of the EZ-bar and keep wrists aligned.",
+      "steps": [
+        "Stand tall, holding the weight with your upper arms beside your torso.",
+        "Bend your elbows to raise the weight while keeping your upper arms steady.",
+        "Lower with control to the starting position."
+      ]
+    },
+    "114029e5-1d6f-3289-8ec0-4ddf6695a0c2:main": {
+      "cues": [
+        "Keep your chest supported and avoid shrugging."
+      ],
+      "note": "",
+      "steps": [
+        "Sit facing the machine with your chest against the pad.",
+        "With a slight bend in your elbows, open your arms out to the sides.",
+        "Return the handles forward slowly."
+      ]
+    },
+    "16bdae00-54e1-3c3b-a663-f8a8d8954258:main": {
+      "cues": [
+        "Avoid letting your hips sag or lifting them excessively."
+      ],
+      "note": "",
+      "steps": [
+        "Support your forearms with elbows below your shoulders and legs extended.",
+        "Lift your body into a straight line from head to heels.",
+        "Hold while breathing, then lower with control."
+      ]
+    },
+    "17cfe150-6fae-3210-a02c-ec70dae1c797:main": {
+      "cues": [
+        "Keep your wrists aligned and avoid using leg momentum."
+      ],
+      "note": "Seated barbell variation: support your back and keep feet planted.",
+      "steps": [
+        "Hold the weight near shoulder height with a stable torso and the supports shown in the variation.",
+        "Press upward without arching your lower back.",
+        "Lower the weight slowly to the starting position."
+      ]
+    },
+    "1ada40a4-0353-3385-90ab-c61e9893a13a:main": {
+      "cues": [
+        "Reduce the range if your lower back starts lifting from the floor."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on your back with arms raised and hips and knees bent to 90°.",
+        "Extend one arm and the opposite leg without arching your lower back.",
+        "Return and alternate sides."
+      ]
+    },
+    "20cecb48-8548-3176-9156-942268ba8fa8:leg_press": {
+      "cues": [
+        "The movement comes from the ankles, not from bending the knees."
+      ],
+      "note": "",
+      "steps": [
+        "Support your back and hips in the leg press and place the balls of your feet securely on the platform.",
+        "Keep your legs steady and push through your ankles to raise your heels.",
+        "Return with control without losing foot contact."
+      ]
+    },
+    "20cecb48-8548-3176-9156-942268ba8fa8:main": {
+      "cues": [
+        "Move through your ankles without bouncing or using your knees for momentum."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the machine supports and place the balls of your feet on the base, leaving heels free.",
+        "Raise your heels against resistance.",
+        "Lower your heels slowly to a comfortable range."
+      ]
+    },
+    "236d3ba4-8b03-3d23-bc61-e666c64d34b1:main": {
+      "cues": [
+        "Keep your torso steady and the movement at your elbows."
+      ],
+      "note": "",
+      "steps": [
+        "Stand in front of the high pulley and hold the handle with your upper arms beside your torso.",
+        "Extend your elbows to press the handle down.",
+        "Bend your elbows again slowly without moving your upper arms forward."
+      ]
+    },
+    "24fb02eb-c427-381c-8e78-857036231190:main": {
+      "cues": [
+        "This is a shoulder-supported hack squat machine, not a seated leg press."
+      ],
+      "note": "The reference sheet says “agachamento back”; the illustration is a hack squat machine. Confirm the intended model.",
+      "steps": [
+        "Place your back and shoulders against the sled pads and plant your feet on the platform.",
+        "Release the machine’s safety mechanism as instructed and bend your knees to lower the sled.",
+        "Push through your feet to raise the sled without abruptly locking your knees."
+      ]
+    },
+    "25084993-ea04-319e-a83a-0daad88e4d92:main": {
+      "cues": [
+        "Keep your pelvis square; reduce the range or use support if needed."
+      ],
+      "note": "",
+      "steps": [
+        "Hold the dumbbells and balance on one leg with the knee slightly bent.",
+        "Hinge at that hip, letting your torso lean forward and the free leg extend backward.",
+        "Return by extending the supporting hip, then switch sides."
+      ]
+    },
+    "257c69fe-82be-3a2b-9343-43f93fdaa541:main": {
+      "cues": [
+        "Keep the movement at the elbows; do not use torso momentum."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the bench and rest the backs of your upper arms on the preacher pad.",
+        "Bend your elbows to raise the weight without lifting your arms off the pad.",
+        "Lower slowly to a comfortable elbow extension."
+      ]
+    },
+    "27608360-63e1-325f-a0f9-0257e669ca9a:main": {
+      "cues": [
+        "Keep your knees aligned and avoid rocking your hips."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the seat for a comfortable leg reach and sit securely.",
+        "Pedal smoothly using the resistance and pace set for your workout.",
+        "Slow down gradually before getting off."
+      ]
+    },
+    "285d17da-e50b-3782-a15e-7b4a45190044:main": {
+      "cues": [
+        "This is a seated dip machine, with handles beside the hips."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the seat and thigh restraint. Hold the levers beside your body.",
+        "Keep your back supported and push the levers down by extending your elbows.",
+        "Return with control without shrugging."
+      ]
+    },
+    "285d17da-e50b-3782-a15e-7b4a45190044:supported": {
+      "cues": [
+        "Use this variation only for a machine with supported upper arms."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the seat and support your upper arms on the machine’s front pad.",
+        "Extend your elbows to move the handles away.",
+        "Bend your elbows again with control while keeping your upper arms supported."
+      ]
+    },
+    "2886de63-ae22-3443-b778-bec69d8b1b59:main": {
+      "cues": [
+        "Do not let your hips sag or your head reach forward."
+      ],
+      "note": "",
+      "steps": [
+        "Place your hands on the floor and hold your body straight with your abdomen engaged.",
+        "Bend your elbows to lower your chest toward the floor.",
+        "Push the floor away to return while keeping your body aligned."
+      ]
+    },
+    "2cbeda12-9c17-39b5-bfc8-443b0f11d938:main": {
+      "cues": [
+        "Follow the incline specified for your variation; the original bilateral dumbbell exercise uses 30°."
+      ],
+      "note": "",
+      "steps": [
+        "Set the incline bench and plant your feet with your back and shoulders supported.",
+        "Start with the weight beside your upper chest and press upward.",
+        "Bend your elbows to return with control."
+      ]
+    },
+    "326febb5-0f42-38ec-9667-6f39e033c96d:main": {
+      "cues": [
+        "Keep your torso steady and avoid arching your lower back."
+      ],
+      "note": "",
+      "steps": [
+        "Face away from the low pulley and bring the rope above and behind your head.",
+        "Keep your upper arms near your ears and extend your elbows.",
+        "Bend your elbows again with control."
+      ]
+    },
+    "33cb603d-934a-32b9-9bf4-d6063bf42485:main": {
+      "cues": [
+        "This variation illustrates walking."
+      ],
+      "note": "",
+      "steps": [
+        "Step onto the treadmill when stopped or moving slowly and attach the safety clip if available.",
+        "Set the speed and incline for your workout and walk with controlled steps.",
+        "Reduce speed and wait for the belt to stop before stepping off."
+      ]
+    },
+    "33cb603d-934a-32b9-9bf4-d6063bf42485:run": {
+      "cues": [
+        "Avoid overstriding or leaning on the handrails while running."
+      ],
+      "note": "",
+      "steps": [
+        "Attach the treadmill safety clip if available and begin at a comfortable speed.",
+        "Increase speed gradually and run with a natural stride and opposite arm swing.",
+        "Reduce speed gradually and wait for the belt to stop before stepping off."
+      ]
+    },
+    "381a777b-04fa-311c-9665-ca58d3f4f4e3:main": {
+      "cues": [
+        "Keep the movement at the elbows; do not use torso momentum."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the bench and rest the backs of your upper arms on the preacher pad.",
+        "Bend your elbows to raise the weight without lifting your arms off the pad.",
+        "Lower slowly to a comfortable elbow extension."
+      ]
+    },
+    "3c38e0fc-4dca-3af2-b931-d17628f39f6e:main": {
+      "cues": [
+        "Keep your back neutral and avoid rocking your torso."
+      ],
+      "note": "Seated cable variation: row with one arm, keep your torso square, then change sides.",
+      "steps": [
+        "Sit with your feet braced and torso steady. Hold the handle.",
+        "Pull toward your abdomen, moving your elbows back beside your torso.",
+        "Extend your arms again with control."
+      ]
+    },
+    "3c99fa95-0f0e-31b0-915e-dbf8f0807cb6:main": {
+      "cues": [
+        "Keep your knees tracking in the direction of your feet and your heels supported."
+      ],
+      "note": "Hold one dumbbell in front of your chest.",
+      "steps": [
+        "Set up the load and foot position shown in this variation, keeping your torso stable.",
+        "Bend your hips and knees to lower within a controlled range.",
+        "Push through your feet to stand back up."
+      ]
+    },
+    "3f3505cf-51fc-31ac-88cb-4febb1c7a5a1:main": {
+      "cues": [
+        "Keep the grip shown for the selected variation and avoid swinging."
+      ],
+      "note": "Use an overhand grip with palms facing down.",
+      "steps": [
+        "Stand tall, holding the weight with your upper arms beside your torso.",
+        "Bend your elbows to raise the weight while keeping your upper arms steady.",
+        "Lower with control to the starting position."
+      ]
+    },
+    "45a85ff9-3efe-3201-9783-2e6da913aef9:main": {
+      "cues": [
+        "Keep wrists aligned and never let the bar drop toward your face."
+      ],
+      "note": "Hold the angled sections of the EZ-bar with aligned wrists.",
+      "steps": [
+        "Lie on the bench with the bar above you and upper arms steady.",
+        "Bend your elbows to lower the bar toward the area above your forehead.",
+        "Extend your elbows with control."
+      ]
+    },
+    "4aee461f-646e-3a52-8905-662d466c26bf:main": {
+      "cues": [
+        "Keep the grip shown for the selected variation and avoid swinging."
+      ],
+      "note": "Stand facing the low pulley and curl its handle upward.",
+      "steps": [
+        "Stand tall, holding the weight with your upper arms beside your torso.",
+        "Bend your elbows to raise the weight while keeping your upper arms steady.",
+        "Lower with control to the starting position."
+      ]
+    },
+    "4b871674-51de-3d4c-a67d-640bd9ce6380:main": {
+      "cues": [
+        "Keep your hips and legs steady; the illustration shows center to one side."
+      ],
+      "note": "",
+      "steps": [
+        "Sit with knees bent, feet planted and torso slightly reclined.",
+        "Rotate your torso with control, moving your hands toward one side.",
+        "Return through the center and repeat to the other side."
+      ]
+    },
+    "4b9ff9db-fef6-3672-9382-b0a61ed75fbb:main": {
+      "cues": [
+        "Keep the pull in front of your body and your shoulders controlled."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the seat and thigh pads. Hold the grips shown for this variation.",
+        "Pull your elbows down, bringing the handles or bar in front of your upper chest.",
+        "Return slowly without swinging your torso."
+      ]
+    },
+    "4cb6763a-f969-3d34-9040-c2279570c4f8:main": {
+      "cues": [
+        "Avoid finishing by arching your lower back."
+      ],
+      "note": "",
+      "steps": [
+        "Lie with knees bent and feet planted on the floor.",
+        "Raise your hips by contracting your glutes until torso and thighs align.",
+        "Lower slowly."
+      ]
+    },
+    "4cb7e075-af74-37d3-9a2a-30fa69385a3b:main": {
+      "cues": [
+        "Keep the grip shown for the selected variation and avoid swinging."
+      ],
+      "note": "",
+      "steps": [
+        "Stand tall, holding the weight with your upper arms beside your torso.",
+        "Bend your elbows to raise the weight while keeping your upper arms steady.",
+        "Lower with control to the starting position."
+      ]
+    },
+    "51b7a003-1219-38de-8a23-b83662c48a49:main": {
+      "cues": [
+        "Only the press moves between frames; keep the bridge still and avoid excessive lower-back arching."
+      ],
+      "note": "",
+      "steps": [
+        "Support your head, shoulders and upper back on the bench with feet firmly planted.",
+        "Raise your hips off the bench and hold a stable bridge with torso and thighs aligned.",
+        "Keeping the bridge steady, bend your elbows to lower the bar toward your chest.",
+        "Press the bar up with control while keeping your hips raised throughout the set."
+      ]
+    },
+    "591dd8e5-0039-36f2-b5bf-93d352e042ae:main": {
+      "cues": [
+        "This is the lying leg curl, distinct from the seated machine."
+      ],
+      "note": "",
+      "steps": [
+        "Lie face down on the leg curl bench and align your knees with the pivot.",
+        "Set the roller behind the lower legs near the ankles, then bend your knees to raise it.",
+        "Extend your knees again slowly with hips against the bench."
+      ]
+    },
+    "5d4ab702-063f-332f-9119-924ef11535c8:main": {
+      "cues": [
+        "Keep wrists aligned and never let the bar drop toward your face."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on the bench with the bar above you and upper arms steady.",
+        "Bend your elbows to lower the bar toward the area above your forehead.",
+        "Extend your elbows with control."
+      ]
+    },
+    "5e346bc5-3da2-36b0-a951-4b9995d4d21f:main": {
+      "cues": [
+        "Keep your arms long and avoid leaning backward at the top."
+      ],
+      "note": "",
+      "steps": [
+        "Stand inside the hexagonal bar and grip the side handles.",
+        "Bend your hips and knees with a neutral spine, then push the floor away to stand up.",
+        "Lower the bar with control until the plates touch down."
+      ]
+    },
+    "5eaa1500-2ca3-310d-83b4-338077fa6413:main": {
+      "cues": [
+        "This is the seated dumbbell variation; avoid leg drive or excessive lower-back arching."
+      ],
+      "note": "",
+      "steps": [
+        "Sit with your back supported and feet firmly on the floor.",
+        "Hold the dumbbells beside your shoulders with elbows bent.",
+        "Press them upward until your elbows are nearly extended.",
+        "Lower with control while keeping your back and hips supported."
+      ]
+    },
+    "5f27fbb5-5c40-34f1-8ee4-aef8e24d284c:main": {
+      "cues": [
+        "Keep your hips on the seat and do not force the opening."
+      ],
+      "note": "",
+      "steps": [
+        "Sit with your back supported and the pads on the insides of your thighs.",
+        "Bring your legs together against the resistance.",
+        "Open them again slowly within a comfortable range."
+      ]
+    },
+    "6031be0d-6258-31c0-8d12-685ed77b9332:main": {
+      "cues": [
+        "Keep the grip shown for the selected variation and avoid swinging."
+      ],
+      "note": "Alternate arms without swinging your torso.",
+      "steps": [
+        "Stand tall, holding the weight with your upper arms beside your torso.",
+        "Bend your elbows to raise the weight while keeping your upper arms steady.",
+        "Lower with control to the starting position."
+      ]
+    },
+    "68631af3-2fe2-3015-b13f-22facdc71653:main": {
+      "cues": [
+        "Avoid shrugging or swinging the weights."
+      ],
+      "note": "",
+      "steps": [
+        "Hinge at your hips with your back neutral and dumbbells below your shoulders.",
+        "Open your arms out to the sides with a slight elbow bend.",
+        "Lower with control without moving your torso."
+      ]
+    },
+    "6a794ce2-0878-3774-8563-22420987f836:main": {
+      "cues": [
+        "Use the supporting leg rather than arching your lower back."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on your back with one foot planted and the other leg raised.",
+        "Push through the planted foot to raise your hips without twisting your pelvis.",
+        "Lower with control, then repeat on the other side."
+      ]
+    },
+    "6f92b9b5-4704-365c-aaa2-9ff7f2f4b501:main": {
+      "cues": [
+        "This variation uses a neutral grip; machine adjustments vary by model."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the seat and keep your back against the backrest, with handles near shoulder height.",
+        "Hold the parallel handles with palms facing each other and press upward.",
+        "Lower with control while keeping your torso supported."
+      ]
+    },
+    "7048b50d-a1bc-391b-a1aa-09fc1437cf9d:main": {
+      "cues": [
+        "Keep your back supported and avoid using momentum."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the seat, align your knees with the machine pivot and place the roller above your ankles.",
+        "Extend your knees to raise the roller.",
+        "Bend your knees again with control."
+      ]
+    },
+    "71710f19-8fd2-3241-8e41-e6e1136d7552:main": {
+      "cues": [
+        "Keep your knees tracking in the direction of your feet and your heels supported."
+      ],
+      "note": "Place the bar on the upper-back support position shown, not on your neck.",
+      "steps": [
+        "Set up the load and foot position shown in this variation, keeping your torso stable.",
+        "Bend your hips and knees to lower within a controlled range.",
+        "Push through your feet to stand back up."
+      ]
+    },
+    "738adf11-b80a-315c-a810-eed8f172114b:main": {
+      "cues": [
+        "Keep your torso steady and do not let the weights slam."
+      ],
+      "note": "",
+      "steps": [
+        "Sit with your back supported and the pads against the outsides of your thighs.",
+        "Open your legs against the machine’s resistance.",
+        "Bring them together again slowly."
+      ]
+    },
+    "78b01689-54be-3183-987d-bf4d9e72f6d4:main": {
+      "cues": [
+        "Do not round your back just to reach your foot."
+      ],
+      "note": "Highlights identify tissues being stretched, not measured activation. Hold gently without bouncing.",
+      "steps": [
+        "Sit with one leg extended and the other bent.",
+        "Hinge forward from your hips while keeping your spine long.",
+        "Hold within a comfortable range, then switch sides."
+      ]
+    },
+    "792ced11-b359-3f9a-85bb-c917848c6869:main": {
+      "cues": [
+        "Support your knees on the floor if you need an easier variation."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on your side with your lower elbow under your shoulder.",
+        "Lift your hips and align your head, torso and legs.",
+        "Hold while breathing, then repeat on the other side."
+      ]
+    },
+    "79830430-5997-30e9-b75c-6521121d30c4:main": {
+      "cues": [
+        "Avoid kicking, swinging or reaching with your neck."
+      ],
+      "note": "Use an underhand grip, with palms facing you.",
+      "steps": [
+        "Grip the bar using the grip shown for this variation and stabilize your body.",
+        "Pull yourself up by moving your elbows down toward your sides.",
+        "Lower slowly with controlled shoulders."
+      ]
+    },
+    "79f6ce10-1ab4-3deb-8279-7849a71de6b9:main": {
+      "cues": [
+        "Avoid forcing your arms too far back."
+      ],
+      "note": "",
+      "steps": [
+        "Sit with your back supported and your arms against the machine supports.",
+        "Bring your arms together in front of your chest.",
+        "Open your arms again to a comfortable range."
+      ]
+    },
+    "81b3b511-bf19-34f2-9671-5bba7f6ccbed:main": {
+      "cues": [
+        "Stop lowering when you can no longer keep a neutral back position."
+      ],
+      "note": "",
+      "steps": [
+        "Stand holding the weight close to your thighs, with knees slightly bent.",
+        "Push your hips back and hinge forward while keeping your spine neutral.",
+        "Extend your hips to return, keeping the load close."
+      ]
+    },
+    "876a2cb3-e463-39bd-8522-4fef9826466a:main": {
+      "cues": [
+        "This is a static hold with one frame. Set the series by duration using the time prescribed in your plan."
+      ],
+      "note": "",
+      "steps": [
+        "Place your back against a wall with both feet flat on the floor in front of you.",
+        "Slide down to a comfortable hold with thighs near horizontal and knees around 90°.",
+        "Keep your back and pelvis supported and breathe normally for the prescribed time.",
+        "Slide up with control to finish."
+      ]
+    },
+    "87d0c91e-3054-318b-b2e1-937bb1077a9f:main": {
+      "cues": [
+        "Avoid bouncing or turning the rear foot outward."
+      ],
+      "note": "Highlights identify tissues being stretched, not measured activation. Hold gently without bouncing.",
+      "steps": [
+        "Place your hands on a wall and step one leg back.",
+        "Keep the rear heel down and gently lean forward.",
+        "Hold, then switch sides."
+      ]
+    },
+    "89e2a147-cfed-3e85-9a7b-2c451e917975:main": {
+      "cues": [
+        "Keep the grip shown for the selected variation and avoid swinging."
+      ],
+      "note": "Use a neutral, thumbs-up grip for the hammer curl.",
+      "steps": [
+        "Stand tall, holding the weight with your upper arms beside your torso.",
+        "Bend your elbows to raise the weight while keeping your upper arms steady.",
+        "Lower with control to the starting position."
+      ]
+    },
+    "8c35ee0d-8946-373f-b257-ac3f7e41e481:main": {
+      "cues": [
+        "Keep your upper arm still; only the forearm moves."
+      ],
+      "note": "",
+      "steps": [
+        "Support one hand and knee on a bench and hold a dumbbell in the other hand.",
+        "Keep your upper arm beside your torso and extend the elbow to move the weight backward.",
+        "Return slowly, then switch sides."
+      ]
+    },
+    "8ebac876-682c-3ead-95c9-8d46b9d10ed0:main": {
+      "cues": [
+        "Avoid raising your leg so high that your lower back arches."
+      ],
+      "note": "",
+      "steps": [
+        "Start on hands and knees with hands under shoulders and knees under hips.",
+        "Extend one arm and the opposite leg without rotating your pelvis.",
+        "Return and alternate sides."
+      ]
+    },
+    "8f9b4ba7-c26f-36fd-a04d-4ef9a8d4f396:main": {
+      "cues": [
+        "Do not pull your head with your hands."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on your back with hands lightly beside your head.",
+        "Rotate one shoulder toward the opposite knee as the other leg extends.",
+        "Return through the center and alternate sides with control."
+      ]
+    },
+    "8fd4bf75-cc12-382b-95d6-a004881f45f4:main": {
+      "cues": [
+        "Keep your knees tracking in the direction of your feet and your heels supported."
+      ],
+      "note": "Use the Smith machine’s guided bar and follow its safety-lock instructions.",
+      "steps": [
+        "Set up the load and foot position shown in this variation, keeping your torso stable.",
+        "Bend your hips and knees to lower within a controlled range.",
+        "Push through your feet to stand back up."
+      ]
+    },
+    "9241a4b7-7a57-3cd9-9cc0-e85b2f61c7a5:main": {
+      "cues": [
+        "Avoid forcing the bottom position or swinging your legs."
+      ],
+      "note": "",
+      "steps": [
+        "Support yourself on the parallel bars with your shoulders controlled.",
+        "Bend your elbows to lower your body within a comfortable range.",
+        "Push through your hands to return."
+      ]
+    },
+    "92530195-6697-3b25-b1ad-6c2c6ca5825c:main": {
+      "cues": [
+        "Keep your torso steady and avoid arching your lower back."
+      ],
+      "note": "",
+      "steps": [
+        "Hold the dumbbell above and behind your head, with your upper arms near your ears.",
+        "Extend your elbows to raise the weight overhead.",
+        "Bend your elbows again slowly."
+      ]
+    },
+    "92a5585e-14c7-32cc-9177-f1ffbd0d6ed1:main": {
+      "cues": [
+        "Keep your wrists aligned and your torso against the backrest."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the seat so the handles are near chest height and keep your back supported.",
+        "Press the handles forward without shrugging.",
+        "Return slowly without letting the weights slam."
+      ]
+    },
+    "94bb2576-cae1-37fa-b5b7-fcc49fca6e9e:main": {
+      "cues": [
+        "Keep your torso steady and the movement at your elbows."
+      ],
+      "note": "Use one hand on the pulley handle, then repeat on the other side.",
+      "steps": [
+        "Stand in front of the high pulley and hold the handle with your upper arms beside your torso.",
+        "Extend your elbows to press the handle down.",
+        "Bend your elbows again slowly without moving your upper arms forward."
+      ]
+    },
+    "94bce473-3c9b-3972-8c53-4ded3bf21294:main": {
+      "cues": [
+        "Do not use momentum or roll your weight onto your neck."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on your back with knees bent and arms beside your body.",
+        "Curl your pelvis toward your ribs, lifting your hips slightly from the floor.",
+        "Lower slowly while keeping your knees bent."
+      ]
+    },
+    "96305225-1881-384c-bcd8-65ac62e5c36a:main": {
+      "cues": [
+        "Keep the grip shown for the selected variation and avoid swinging."
+      ],
+      "note": "",
+      "steps": [
+        "Stand tall, holding the weight with your upper arms beside your torso.",
+        "Bend your elbows to raise the weight while keeping your upper arms steady.",
+        "Lower with control to the starting position."
+      ]
+    },
+    "9633545b-3828-37c9-9a0c-5029e60ebd85:main": {
+      "cues": [
+        "Keep your shoulder stable and avoid using torso momentum."
+      ],
+      "note": "",
+      "steps": [
+        "Sit with your legs apart and brace the back of your upper arm against your inner thigh.",
+        "Bend your elbow to raise the dumbbell without moving your upper arm.",
+        "Lower slowly and repeat on the other side."
+      ]
+    },
+    "988da858-9c80-31bd-b6a4-d0f2ae620764:main": {
+      "cues": [
+        "Keep your hips and chest facing forward."
+      ],
+      "note": "",
+      "steps": [
+        "Stand side-on to a cable set at chest height and hold the handle with both hands.",
+        "Press your hands forward while resisting the cable’s pull to rotate you.",
+        "Return to your chest and repeat on the other side."
+      ]
+    },
+    "9c18fee5-e9bc-3ac2-9002-d25833336f15:main": {
+      "cues": [
+        "Keep wrists aligned with forearms and control the weight throughout."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on the bench with your feet planted and shoulders supported. Hold the weight above your chest.",
+        "Bend your elbows to lower the weight toward your chest with control.",
+        "Press up without losing contact with the bench."
+      ]
+    },
+    "9c1a0366-6e11-34e2-80d4-48ea1ecfd161:main": {
+      "cues": [
+        "Rotate at the shoulder; do not straighten the elbow or lift the upper arm away from your ribs."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on your side with the upper arm against your ribs and the elbow bent to 90°.",
+        "Hold a light dumbbell and rotate the shoulder to raise the forearm within a comfortable range.",
+        "Lower with control, keeping the elbow beside your torso and bent throughout.",
+        "Repeat on the other side."
+      ]
+    },
+    "9d1311b0-9e58-3b35-8206-ab10ff79fa1b:main": {
+      "cues": [
+        "Keep your torso upright and use comfortable knee padding."
+      ],
+      "note": "Highlights identify tissues being stretched, not measured activation. Hold gently without bouncing.",
+      "steps": [
+        "Kneel with one foot forward and the opposite knee on a padded support.",
+        "Gently tuck your pelvis and shift your hips forward.",
+        "Hold without arching your lower back, then switch sides."
+      ]
+    },
+    "9da78137-a59c-37f9-8c02-3f9c3ad5c3b8:main": {
+      "cues": [
+        "Check the bench supports and use an appropriate safety setup."
+      ],
+      "note": "",
+      "steps": [
+        "Secure your legs on the decline bench before taking the bar.",
+        "Lower the bar toward your chest with your shoulders supported.",
+        "Press up and return the bar to its supports when finished."
+      ]
+    },
+    "9e521f42-084b-36f3-8378-15ccc8c4081e:main": {
+      "cues": [
+        "Lower your arm or reduce the range if your shoulder feels uncomfortable."
+      ],
+      "note": "Highlights identify tissues being stretched, not measured activation. Hold gently without bouncing.",
+      "steps": [
+        "Place one forearm on a door frame with the elbow near shoulder height.",
+        "Step forward and gently turn your torso away from that arm.",
+        "Hold comfortably, then switch sides."
+      ]
+    },
+    "9f352a4a-f7ba-34f6-b66f-ed1292055a51:main": {
+      "cues": [
+        "Keep your wrists aligned and avoid using leg momentum."
+      ],
+      "note": "Standing dumbbell variation: keep your torso steady without leg drive.",
+      "steps": [
+        "Hold the weight near shoulder height with a stable torso and the supports shown in the variation.",
+        "Press upward without arching your lower back.",
+        "Lower the weight slowly to the starting position."
+      ]
+    },
+    "9f6e7d57-e04d-3dac-916d-6af8e9d7667a:main": {
+      "cues": [
+        "Do not force your arms excessively behind your torso."
+      ],
+      "note": "",
+      "steps": [
+        "Set the cable height and hold a handle in each hand. Step forward into a stable stance.",
+        "With slightly bent elbows, bring your hands together in front of your chest.",
+        "Open your arms again with control, keeping the elbow angle steady."
+      ]
+    },
+    "a0a8c0b7-5af2-3708-967f-d9cdac2b9e3a:main": {
+      "cues": [
+        "Keep your back neutral and avoid rocking your torso."
+      ],
+      "note": "",
+      "steps": [
+        "Sit with your feet braced and torso steady. Hold the handle.",
+        "Pull toward your abdomen, moving your elbows back beside your torso.",
+        "Extend your arms again with control."
+      ]
+    },
+    "a2ccd5b3-17c5-321c-98a9-a682dbbb0c7a:main": {
+      "cues": [
+        "Do not hyperextend your lower back or throw your head backward."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the pad below your hip crease and secure your feet.",
+        "Hinge forward at your hips while keeping your spine neutral.",
+        "Raise your torso only until it aligns with your legs."
+      ]
+    },
+    "a6449120-fae3-3d8b-8c69-995f6755dc0f:main": {
+      "cues": [
+        "Keep your shoulders stable throughout."
+      ],
+      "note": "",
+      "steps": [
+        "Sit on an incline bench with your back supported and arms hanging beside your body.",
+        "Bend your elbows without moving your upper arms forward.",
+        "Lower slowly to a comfortable elbow extension."
+      ]
+    },
+    "a8019083-3aee-3f22-9fce-f21b07ad33d1:main": {
+      "cues": [
+        "Follow the incline specified for your variation; the original bilateral dumbbell exercise uses 30°."
+      ],
+      "note": "",
+      "steps": [
+        "Set the incline bench and plant your feet with your back and shoulders supported.",
+        "Start with the weight beside your upper chest and press upward.",
+        "Bend your elbows to return with control."
+      ]
+    },
+    "abba1001-5e8e-35c4-b9ec-1390565e4249:main": {
+      "cues": [
+        "Keep the pull in front of your body and your shoulders controlled."
+      ],
+      "note": "Use a shoulder-width underhand grip and pull in front of your upper chest.",
+      "steps": [
+        "Adjust the seat and thigh pads. Hold the grips shown for this variation.",
+        "Pull your elbows down, bringing the handles or bar in front of your upper chest.",
+        "Return slowly without swinging your torso."
+      ]
+    },
+    "ace84983-c9f0-3aac-a99e-24d20569cb02:main": {
+      "cues": [
+        "Keep your spine stable; use the supports specified for the selected row variation."
+      ],
+      "note": "",
+      "steps": [
+        "Hold the weight and hinge at your hips with your knees slightly bent and back neutral.",
+        "Pull the weight toward your abdomen, moving your elbows back.",
+        "Lower with control without changing your torso position."
+      ]
+    },
+    "aece2077-116d-3c5a-aa50-84f67205dab3:main": {
+      "cues": [
+        "Keep your front knee aligned with your foot and your pelvis stable."
+      ],
+      "note": "",
+      "steps": [
+        "Stand in front of a bench with the rear foot supported on it and dumbbells beside your body.",
+        "Bend the front knee and lower your body in a controlled split squat.",
+        "Push through the front foot to return, then repeat on the other side."
+      ]
+    },
+    "b8d27ba5-5d3b-3483-815a-36a2334d4045:main": {
+      "cues": [
+        "Move through your ankles without bouncing or using your knees for momentum."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the machine supports and place the balls of your feet on the base, leaving heels free.",
+        "Raise your heels against resistance.",
+        "Lower your heels slowly to a comfortable range."
+      ]
+    },
+    "bc51b909-d6dc-3caf-81e1-5a32d90c8684:main": {
+      "cues": [
+        "Keep your knees bent and avoid using torso momentum."
+      ],
+      "note": "",
+      "steps": [
+        "Sit with knees bent and adjust the thigh pads above your knees.",
+        "Place the balls of your feet on the block, then raise your heels.",
+        "Lower your heels slowly to a comfortable range."
+      ]
+    },
+    "bd07e29f-de12-3886-b433-614c2969e4d6:main": {
+      "cues": [
+        "Do not pull your head or swing your legs."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on your back with your legs raised and knees in a comfortable position.",
+        "Keep hands lightly beside your head or arms crossed and lift your shoulder blades.",
+        "Lower slowly while keeping your legs still."
+      ]
+    },
+    "c2268d3c-ad94-3da9-805d-2fe6a826cc29:main": {
+      "cues": [
+        "Bend your knees or reduce the range if needed to control your lower back."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on your back with legs extended and arms beside your body.",
+        "Raise your legs with control while keeping your pelvis stable.",
+        "Lower only as far as you can without arching your lower back."
+      ]
+    },
+    "c75f27b9-1a77-3bee-b39f-26261ff94ccc:main": {
+      "cues": [
+        "Keep your neck relaxed and avoid using momentum."
+      ],
+      "note": "",
+      "steps": [
+        "Lie on your back with knees bent and hands lightly beside your head or arms crossed.",
+        "Lift your shoulder blades by bringing your ribs toward your pelvis.",
+        "Lower slowly without pulling your head."
+      ]
+    },
+    "d0c6e431-758e-3603-95c4-55a347c16cde:main": {
+      "cues": [
+        "Keep knees near each other, without bouncing or forcing pain."
+      ],
+      "note": "Highlights identify tissues being stretched, not measured activation. Hold gently without bouncing.",
+      "steps": [
+        "Stand beside a support for balance.",
+        "Hold one ankle behind you and gently bring the heel toward your glute.",
+        "Hold while breathing, then change sides."
+      ]
+    },
+    "d0f31f81-5f9d-31c2-9765-c112d5153fc0:main": {
+      "cues": [
+        "Stop lowering when you can no longer keep a neutral back position."
+      ],
+      "note": "",
+      "steps": [
+        "Stand holding the weight close to your thighs, with knees slightly bent.",
+        "Push your hips back and hinge forward while keeping your spine neutral.",
+        "Extend your hips to return, keeping the load close."
+      ]
+    },
+    "d3c9b763-3909-3c94-9325-879e3d7fa1dd:main": {
+      "cues": [
+        "Keep your torso steady and avoid shrugging."
+      ],
+      "note": "",
+      "steps": [
+        "Stand with dumbbells in front of your thighs and elbows slightly bent.",
+        "Raise your arms forward to about shoulder height.",
+        "Lower slowly without swinging."
+      ]
+    },
+    "d6a93930-66f7-348e-8cf5-b5bacbe9fedf:main": {
+      "cues": [
+        "Finish with hip extension rather than arching your lower back."
+      ],
+      "note": "",
+      "steps": [
+        "Support your upper back on a bench and place a padded bar over your hips.",
+        "With feet planted, raise your hips until your torso and thighs align.",
+        "Lower with control while keeping your supports."
+      ]
+    },
+    "d985e058-cbf4-3790-9957-f0edd177d345:main": {
+      "cues": [
+        "Keep your knees tracking in the direction of your feet."
+      ],
+      "note": "",
+      "steps": [
+        "Sit with your back and hips supported and feet securely on the platform.",
+        "Bend your knees to lower the sled within a range that keeps your hips supported.",
+        "Push the platform away without locking your knees abruptly."
+      ]
+    },
+    "de9d9c52-29cb-3e2b-8aa0-f9241abb2f33:main": {
+      "cues": [
+        "Keep your spine stable; use the supports specified for the selected row variation."
+      ],
+      "note": "",
+      "steps": [
+        "Hold the weight and hinge at your hips with your knees slightly bent and back neutral.",
+        "Pull the weight toward your abdomen, moving your elbows back.",
+        "Lower with control without changing your torso position."
+      ]
+    },
+    "dfbe07f4-3b62-3c64-bb4c-bfe1a24e6482:main": {
+      "cues": [
+        "This model has a horizontally moving seat and a fixed footplate."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the seat and place your whole feet on the fixed platform.",
+        "Push against the platform so the seat moves away as your knees extend, without locking them.",
+        "Return with control, keeping your hips and back supported."
+      ]
+    },
+    "dff06068-6cf5-324a-9123-927f2d3bd75e:main": {
+      "cues": [
+        "Keep the pull in front of your body and your shoulders controlled."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the seat and thigh pads. Hold the grips shown for this variation.",
+        "Pull your elbows down, bringing the handles or bar in front of your upper chest.",
+        "Return slowly without swinging your torso."
+      ]
+    },
+    "e0aedc17-bdee-3b89-90fd-c37246b5cef1:main": {
+      "cues": [
+        "Keep wrists aligned with forearms and control the weight throughout."
+      ],
+      "note": "Hold the bar around shoulder width and keep elbows close to your body.",
+      "steps": [
+        "Lie on the bench with your feet planted and shoulders supported. Hold the weight above your chest.",
+        "Bend your elbows to lower the weight toward your chest with control.",
+        "Press up without losing contact with the bench."
+      ]
+    },
+    "e1c86d92-38df-38a4-9dfc-e8fbbf9e44cd:main": {
+      "cues": [
+        "Use a comfortable range without hyperextending your lower back."
+      ],
+      "note": "",
+      "steps": [
+        "Adjust the seat and supports to stabilize your pelvis.",
+        "Press against the back pad to extend your torso to neutral.",
+        "Return with control."
+      ]
+    },
+    "e54201cb-9640-363f-8282-3d5df0b3b980:main": {
+      "cues": [
+        "Keep the pull in front of your body and your shoulders controlled."
+      ],
+      "note": "Use a wide overhand grip with palms facing forward. This uses a bar on a high cable, not articulated machine handles.",
+      "steps": [
+        "Adjust the seat and thigh pads. Hold the grips shown for this variation.",
+        "Pull your elbows down, bringing the handles or bar in front of your upper chest.",
+        "Return slowly without swinging your torso."
+      ]
+    },
+    "e7bae35a-e3e7-3603-a3f0-02b6e08c4c9e:main": {
+      "cues": [
+        "Keep your torso steady and the movement at your elbows."
+      ],
+      "note": "Use a rope attachment and keep your upper arms beside your torso.",
+      "steps": [
+        "Stand in front of the high pulley and hold the handle with your upper arms beside your torso.",
+        "Extend your elbows to press the handle down.",
+        "Bend your elbows again slowly without moving your upper arms forward."
+      ]
+    },
+    "eb9ca601-0532-35e8-ab2f-dd99d6a2a063:main": {
+      "cues": [
+        "Do not force the elbow or arch your lower back."
+      ],
+      "note": "Highlights identify tissues being stretched, not measured activation. Hold gently without bouncing.",
+      "steps": [
+        "Raise one arm and bend the elbow to reach down your back.",
+        "Support the raised elbow gently with your other hand.",
+        "Hold while breathing, then change sides."
+      ]
+    },
+    "ed53e98c-2adf-31cf-ac65-b795303cb361:main": {
+      "cues": [
+        "The working roller is behind the ankles; the thigh restraint is above the legs."
+      ],
+      "note": "",
+      "steps": [
+        "Sit with your back supported and align your knees with the machine pivot.",
+        "Place the thigh restraint above your thighs and the working roller behind your lower legs, near the ankles.",
+        "Bend your knees to bring the roller down and back without lifting your thighs.",
+        "Return slowly to the start."
+      ]
+    },
+    "ef14258d-80a9-304d-80f4-6e9ca23e4b19:main": {
+      "cues": [
+        "Keep your neck neutral and avoid leaning backward to pull."
+      ],
+      "note": "",
+      "steps": [
+        "Set the cable around face height and hold the rope with both hands.",
+        "Pull the rope toward your face, opening your elbows and separating your hands.",
+        "Extend your arms again with control."
+      ]
+    },
+    "f2145d05-5874-363e-b410-8000c2833a7f:main": {
+      "cues": [
+        "Keep the elbow angle nearly constant and do not arch your lower back."
+      ],
+      "note": "",
+      "steps": [
+        "Face the high pulley with your arms raised and elbows slightly bent.",
+        "Pull the handle down toward your thighs by moving at the shoulders.",
+        "Return with control to the starting position."
+      ]
+    },
+    "f285e814-43a5-3f5d-9c59-7b47e08f4b9e:main": {
+      "cues": [
+        "Keep your posture upright without leaning heavily on the handles."
+      ],
+      "note": "",
+      "steps": [
+        "Step onto the pedals carefully and hold the handles.",
+        "Move your arms and legs together in a smooth, controlled stride.",
+        "Reduce your pace and wait for the pedals to stop before stepping off."
+      ]
+    },
+    "f35ee81c-c9b2-3f3b-8771-b92e244021c1:main": {
+      "cues": [
+        "Avoid shrugging or using leg momentum."
+      ],
+      "note": "",
+      "steps": [
+        "Stand with dumbbells beside your body and elbows slightly bent.",
+        "Raise your arms out to the sides to about shoulder height.",
+        "Lower slowly to the starting position."
+      ]
+    },
+    "f3f04b1a-47b6-3332-a243-93144f465755:main": {
+      "cues": [
+        "Avoid turning the movement into a hip hinge only."
+      ],
+      "note": "",
+      "steps": [
+        "Kneel facing the high pulley, holding the rope beside your head.",
+        "Curl your torso by bringing your ribs toward your pelvis.",
+        "Return slowly without pulling the rope with your arms."
+      ]
+    },
+    "f590672b-c4c1-3bcb-90fb-21c1c913f73b:main": {
+      "cues": [
+        "Avoid pulling with your neck or using your arms for momentum."
+      ],
+      "note": "",
+      "steps": [
+        "Lie with knees bent, feet planted and arms crossed over your chest.",
+        "Raise your torso toward your thighs with control.",
+        "Lower slowly until your back is supported again."
+      ]
+    },
+    "f67f52d3-ab4d-3b85-bf77-b1c7e00efaba:main": {
+      "cues": [
+        "Keep your front knee aligned with your foot and avoid bouncing."
+      ],
+      "note": "",
+      "steps": [
+        "Stand holding the dumbbells at your sides.",
+        "Step into a split stance and bend both knees to lower with control.",
+        "Push through the front foot to return and alternate sides as prescribed."
+      ]
+    },
+    "fe6c77c9-0767-3e15-a013-bd80df3dfceb:main": {
+      "cues": [
+        "Avoid kicking, swinging or reaching with your neck."
+      ],
+      "note": "Use an overhand grip, with palms facing away from you.",
+      "steps": [
+        "Grip the bar using the grip shown for this variation and stabilize your body.",
+        "Pull yourself up by moving your elbows down toward your sides.",
+        "Lower slowly with controlled shoulders."
+      ]
+    },
+    "ff5e0506-2bfd-349d-8506-64165838ae08:main": {
+      "cues": [
+        "Avoid throwing your arms for momentum; reduce the range if control is lost."
+      ],
+      "note": "",
+      "steps": [
+        "Lie with legs extended and arms overhead.",
+        "Raise your torso and bend your knees toward your chest as your arms reach forward.",
+        "Return slowly to the starting position."
+      ]
+    }
+  }
+}
