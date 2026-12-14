@@ -1,7 +1,9 @@
 # Rapid Gym
 
-Rapid Gym is a native Android workout tracker. It stores your programs and
-workouts on your device and works offline without a user account.
+Rapid Gym is a free, ad-free Android app that makes it easy to track your gym
+workouts. Log sets as you train and see your progress over time. It works
+offline, stores workouts on your device, and requires no account.
+The source code is publicly available under a [noncommercial license](LICENSE).
 
 - Build routines, log sets, and use a rest timer with optional alerts.
 - Browse exercise demonstrations and review progress and personal records.
