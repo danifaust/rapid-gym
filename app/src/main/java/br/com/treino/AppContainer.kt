@@ -8,6 +8,7 @@ import br.com.treino.domain.repository.*
 import br.com.treino.importexport.AndroidProgramFiles
 import br.com.treino.data.timer.AndroidRestTimer
 import br.com.treino.data.timer.TimedExerciseTimer
+import br.com.treino.data.timer.WorkoutIdleMonitor
 import br.com.treino.importexport.backup.AndroidBackupFiles
 import br.com.treino.importexport.backup.AutomaticBackups
 import br.com.treino.domain.usecase.WorkoutCommandQueue
@@ -29,4 +30,5 @@ class AppContainer(context: Context) {
     val backupFiles = AndroidBackupFiles(context.applicationContext)
     val automaticBackups = AutomaticBackups(context.applicationContext, maintenance, backupFiles)
     val workoutWrites = WorkoutCommandQueue(CoroutineScope(SupervisorJob() + Dispatchers.IO))
+    val workoutIdle = WorkoutIdleMonitor(context.applicationContext, sessions, exerciseTimer, restTimer, workoutWrites, automaticBackups::afterWorkout)
 }

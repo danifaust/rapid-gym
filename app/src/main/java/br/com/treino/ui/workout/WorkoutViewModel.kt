@@ -51,6 +51,7 @@ class WorkoutViewModel(
     private val clock: Clock = Clock.systemUTC(),
     private val exerciseTimer: TimedExerciseTimer? = null,
     private val onWorkoutSaved: () -> Unit = {},
+    private val onWorkoutInteraction: () -> Unit = {},
 ) : ViewModel() {
     private val _state = MutableStateFlow(WorkoutUiState(now = clock.instant(), exerciseTimerAvailable = exerciseTimer != null,
         exerciseTimerAutomaticRest = exerciseTimer?.automaticRest?.value))
@@ -143,6 +144,7 @@ class WorkoutViewModel(
     fun clearFocus() { _state.update { it.copy(focused = null, focusRequest = null) } }
     fun edit(key: WorkoutFieldKey, raw: String) {
         if (_state.value.finishing) return
+        onWorkoutInteraction()
         val set = _state.value.session?.exercises?.flatMap { it.sets }?.firstOrNull { it.id == key.setId } ?: return
         val parsed = runCatching {
             parseWorkoutEdit(key.field, raw, _state.value.settings.weightUnit).also { edit ->
@@ -295,6 +297,7 @@ class WorkoutViewModel(
     }
 
     private fun command(action: suspend () -> Unit) {
+        onWorkoutInteraction()
         _state.update { it.copy(pendingWrites = it.pendingWrites + 1, error = null) }
         val result = writes.submit(action)
         viewModelScope.launch {

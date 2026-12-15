@@ -264,6 +264,21 @@ class RoomSessionRepository(
         db.sessions().finishSession(id, clock.instant(), notes ?: session.notes)
     }
 
+    override suspend fun finishIdleSession(id: UUID, cutoff: Instant, stillIdle: () -> Boolean) = db.withTransaction {
+        val dao = db.sessions()
+        val row = dao.getSession(id) ?: return@withTransaction false
+        val session = row.session
+        if (session.finishedAt != null) return@withTransaction false
+        val lastSet = row.exercises.asSequence().flatMap { it.sets.asSequence() }
+            .filter { it.status == SetStatus.COMPLETED }
+            .mapNotNull { it.completedAt }.maxOrNull()
+        val finishedAt = maxOf(session.startedAt, lastSet ?: session.startedAt)
+        if (finishedAt > cutoff || !stillIdle()) return@withTransaction false
+        dao.skipRemainingSets(id)
+        dao.finishSession(id, finishedAt, session.notes)
+        true
+    }
+
     override suspend fun updateSessionNotes(id: UUID, notes: String) = db.withTransaction {
         require(notes.length <= 10_000)
         requireActiveSession(id)
