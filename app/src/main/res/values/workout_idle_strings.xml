@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_idle_channel">Treino sem atividade</string>
+    <string name="workout_idle_title">Treino sem atividade</string>
+    <string name="workout_idle_warning">Seu treino está sem interação há pelo menos 15 minutos. Se chegar a 30 minutos, ele será encerrado automaticamente.</string>
+    <string name="workout_idle_continue">Continuar treino</string>
+</resources>

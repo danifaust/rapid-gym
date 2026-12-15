@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_idle_channel">Inactividad del entrenamiento</string>
+    <string name="workout_idle_title">Entrenamiento inactivo</string>
+    <string name="workout_idle_warning">Tu entrenamiento lleva al menos 15 minutos sin actividad. Se finalizará automáticamente tras 30 minutos de inactividad.</string>
+    <string name="workout_idle_continue">Continuar entrenamiento</string>
+</resources>

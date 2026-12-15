@@ -31,6 +31,7 @@ class AppViewModel(private val container: AppContainer) : ViewModel() {
     val settingsError = _settingsError.asStateFlow()
 
     init {
+        viewModelScope.launch { container.workoutIdle.observe() }
         viewModelScope.launch {
             try { container.maintenance.recoverSettings() }
             catch (error: Exception) {

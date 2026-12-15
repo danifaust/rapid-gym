@@ -51,7 +51,8 @@ fun WorkoutScreen(container: AppContainer, id: UUID, onBack: () -> Unit, onFinis
     onExerciseHistory: (UUID) -> Unit, onDiscarded: () -> Unit = onFinished) {
     val vm: WorkoutViewModel = viewModel(factory = simpleViewModelFactory {
         WorkoutViewModel(id, container.sessions, container.settings, container.restTimer, container.workoutWrites,
-            exerciseTimer = container.exerciseTimer, onWorkoutSaved = container.automaticBackups::afterWorkout)
+            exerciseTimer = container.exerciseTimer, onWorkoutSaved = container.automaticBackups::afterWorkout,
+            onWorkoutInteraction = { container.workoutIdle.interactionFor(id) })
     })
     val choices by remember(container.exercises) { container.exercises.observeExercises() }.collectAsStateWithLifecycle(initialValue = emptyList())
     val state by vm.state.collectAsStateWithLifecycle()
@@ -65,12 +66,19 @@ fun WorkoutScreen(container: AppContainer, id: UUID, onBack: () -> Unit, onFinis
     }
     val countdownRunning = state.exerciseCountdown?.reached == false ||
         (state.settings.restTimerEnabled && state.session?.restEndsAt != null)
+    val idleWarning by container.workoutIdle.warning.collectAsStateWithLifecycle()
     var showAlerts by rememberSaveable { mutableStateOf(false) }
     val needsAlerts = !exact || !notifications.allowed
     LaunchedEffect(needsAlerts) { if (!needsAlerts) showAlerts = false }
     WorkoutContent(vm, onBack, onFinished, onExerciseHistory, choices, onDiscarded,
-        onConfigureAlerts = if (countdownRunning && needsAlerts) { { showAlerts = true } } else null)
-    if (showAlerts && needsAlerts) {
+        onConfigureAlerts = if ((countdownRunning || state.session?.let { it.finishedAt == null } == true) && needsAlerts) { { showAlerts = true } } else null)
+    if (idleWarning == id && state.session?.finishedAt == null) {
+        val keepWorkout = { container.workoutIdle.interactionFor(id) }
+        AlertDialog(onDismissRequest = keepWorkout,
+            title = { Text(stringResource(R.string.workout_idle_title)) },
+            text = { Text(stringResource(R.string.workout_idle_warning)) },
+            confirmButton = { TextButton(onClick = keepWorkout) { Text(stringResource(R.string.workout_idle_continue)) } })
+    } else if (showAlerts && needsAlerts) {
         WorkoutAlertPermissionsDialog(
             needsExact = !exact,
             needsNotifications = !notifications.allowed,

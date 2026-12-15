@@ -42,6 +42,7 @@ interface SessionRepository {
     /** Atomically acknowledges one expired deadline, so UI and background alarms cannot alert twice. */
     suspend fun consumeRest(sessionId: UUID, expectedDeadline: Instant): Boolean
     suspend fun finishSession(id: UUID, notes: String? = null)
+    suspend fun finishIdleSession(id: UUID, cutoff: Instant, stillIdle: () -> Boolean): Boolean
     suspend fun updateSessionNotes(id: UUID, notes: String)
     suspend fun updateExerciseNotes(id: UUID, notes: String)
     suspend fun replaceExercise(id: UUID, exerciseId: UUID, futureTemplate: Boolean)

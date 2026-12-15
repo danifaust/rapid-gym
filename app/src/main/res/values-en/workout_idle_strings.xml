@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_idle_channel">Workout inactivity</string>
+    <string name="workout_idle_title">Workout inactive</string>
+    <string name="workout_idle_warning">There has been no activity in your workout for at least 15 minutes. It will end automatically after 30 minutes of inactivity.</string>
+    <string name="workout_idle_continue">Keep workout going</string>
+</resources>
