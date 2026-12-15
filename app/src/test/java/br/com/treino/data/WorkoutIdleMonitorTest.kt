@@ -1,6 +1,8 @@
 package br.com.treino.data
 
 import android.app.Application
+import android.app.Notification
+import android.app.NotificationManager
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import br.com.treino.data.db.TreinoDatabase
@@ -8,6 +10,9 @@ import br.com.treino.data.repository.RoomDataMaintenance
 import br.com.treino.data.repository.RoomSessionRepository
 import br.com.treino.data.timer.TimedExerciseTimer
 import br.com.treino.data.timer.WorkoutIdleMonitor
+import br.com.treino.data.timer.AlertPlayback
+import br.com.treino.data.timer.RestAlertOutput
+import br.com.treino.domain.model.AppSettings
 import br.com.treino.domain.model.SetStatus
 import br.com.treino.domain.model.WorkoutSession
 import br.com.treino.domain.repository.RestTimer
@@ -31,6 +36,7 @@ import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows
 import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
@@ -112,17 +118,48 @@ class WorkoutIdleMonitorTest {
         assertEquals(1, saved)
     }
 
-    @Test fun longTimedExerciseKeepsWorkoutOpenAndMovesIdleWindowPastItsGoal() = runBlocking {
+    @Test fun timedWorkoutOnlyNotifiesAtTwoHoursEvenAfterAutomaticSetCompletion() = runBlocking {
         val setId = sessions.getSession(id)!!.exercises.last().sets.single().id
-        exerciseTimer.start(id, setId, automaticRest = false)
+        exerciseTimer.start(id, setId, automaticRest = true)
+        val stopwatch = exerciseTimer.countdown.value!!
         clock.now = BackupFixture.at.plusSeconds(1800)
         monitor.onAlarm()
         assertNull(monitor.warning.value)
         assertNull(sessions.getSession(id)!!.finishedAt)
-        clock.now = BackupFixture.at.plusSeconds(2400 + 900)
+
+        clock.now = stopwatch.deadline
+        exerciseTimer.expire(stopwatch.token, object : RestAlertOutput {
+            override suspend fun play(settings: AppSettings) = AlertPlayback(false, false, false, false)
+        })
+        assertNull(exerciseTimer.countdown.value)
+        clock.now = BackupFixture.at.plusSeconds(7199)
+        monitor.onAlarm()
+        val notifications = Shadows.shadowOf(context.getSystemService(NotificationManager::class.java))
+        assertNull(monitor.warning.value)
+        assertNull(sessions.getSession(id)!!.finishedAt)
+        assertTrue(notifications.allNotifications.isEmpty())
+
+        clock.now = BackupFixture.at.plusSeconds(7200)
+        monitor.onAlarm()
+        monitor.onAlarm()
+        assertEquals(stopwatch.deadline, sessions.getSession(id)!!.finishedAt)
+        assertEquals(context.getString(br.com.treino.R.string.workout_idle_closed_title),
+            notifications.allNotifications.single().extras.getCharSequence(Notification.EXTRA_TITLE).toString())
+        assertEquals(1, saved)
+    }
+
+    @Test fun newInteractionAfterStoppingTheTimerRestartsTheNormalIdleWindow() = runBlocking {
+        val setId = sessions.getSession(id)!!.exercises.last().sets.single().id
+        exerciseTimer.start(id, setId, automaticRest = false)
+        clock.now = BackupFixture.at.plusSeconds(1200)
+        monitor.onAlarm()
+        assertNull(monitor.warning.value)
+        exerciseTimer.stop(id)
+        monitor.interactionFor(id)
+        clock.now = BackupFixture.at.plusSeconds(2100)
         monitor.onAlarm()
         assertEquals(id, monitor.warning.value)
-        clock.now = BackupFixture.at.plusSeconds(2400 + 1800)
+        clock.now = BackupFixture.at.plusSeconds(3000)
         monitor.onAlarm()
         assertEquals(BackupFixture.at, sessions.getSession(id)!!.finishedAt)
         assertEquals(1, saved)

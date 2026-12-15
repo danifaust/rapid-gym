@@ -49,7 +49,11 @@ class WorkoutIdleMonitor(
     private val alarms get() = context.getSystemService(AlarmManager::class.java)
     private val mutableWarning = MutableStateFlow<UUID?>(null)
     val warning = mutableWarning.asStateFlow()
+    private val mutableTimedWorkoutClosed = MutableStateFlow<UUID?>(null)
+    val timedWorkoutClosed = mutableTimedWorkoutClosed.asStateFlow()
     private var nextAlarm: Instant? = null
+
+    fun acknowledgeTimedClosure(id: UUID) { mutableTimedWorkoutClosed.compareAndSet(id, null) }
 
     suspend fun observe() {
         combine(sessions.observeActiveSession(), exerciseTimer.countdown) { session, _ -> session }
@@ -65,6 +69,7 @@ class WorkoutIdleMonitor(
         if (storage.getString(SESSION, null) != id.toString()) return
         storage.edit {
             putLong(ACTIVITY, clock.millis())
+            putBoolean(TIMED, exerciseTimer.countdown.value?.sessionId == id)
             remove(WARNED_AT)
         }
         clearWarning()
@@ -99,19 +104,25 @@ class WorkoutIdleMonitor(
         }
 
         val now = clock.instant()
-        val recorded = activityFor(session, now)
+        val timed = currentExercise(session)
+        val activity = activityFor(session, now, hasTimer = timed != null)
         val lastSet = session.exercises.asSequence().flatMap { it.sets.asSequence() }
             .filter { it.status == SetStatus.COMPLETED }.mapNotNull { it.completedAt }.maxOrNull()
-        val timed = currentExercise(session)
-        val anchor = maxOf(recorded, lastSet ?: session.startedAt, timed?.deadline ?: session.startedAt)
+        val anchor = if (activity.timed) maxOf(activity.at, timed?.startedAt ?: activity.at)
+            else maxOf(activity.at, lastSet ?: session.startedAt)
+        val timeout = if (activity.timed) TIMED_FINISH_AFTER else FINISH_AFTER
+        val finishAt = anchor.plus(timeout)
 
         when {
-            now >= anchor.plus(FINISH_AFTER) -> {
-                val cutoff = now.minus(FINISH_AFTER)
+            now >= finishAt -> {
+                val cutoff = now.minus(timeout)
+                // An automatic set completion may be newer than the last gym interaction.
+                val finishCutoff = if (activity.timed) maxOf(cutoff, lastSet ?: cutoff) else cutoff
                 val saved = writes.submit {
-                    sessions.finishIdleSession(session.id, cutoff) {
+                    sessions.finishIdleSession(session.id, finishCutoff) {
                         stillIdle(session.id, cutoff) &&
-                            currentExercise(session)?.deadline?.let { it <= cutoff } != false
+                            storage.getBoolean(TIMED, false) == activity.timed &&
+                            currentExercise(session)?.token == timed?.token
                     }.also { finished ->
                         if (finished) {
                             restTimer.sync(null)
@@ -123,11 +134,16 @@ class WorkoutIdleMonitor(
                 if (saved) {
                     clearWarning()
                     arm(null)
+                    if (activity.timed) notifyTimedClosure(session.id)
                 } else arm(now.plusSeconds(5))
             }
+            activity.timed -> {
+                clearWarning()
+                arm(finishAt)
+            }
             now >= anchor.plus(WARN_AFTER) -> {
-                showWarning(session.id, recorded, anchor)
-                arm(anchor.plus(FINISH_AFTER))
+                showWarning(session.id, activity.at, anchor)
+                arm(finishAt)
             }
             else -> {
                 clearWarning()
@@ -136,17 +152,22 @@ class WorkoutIdleMonitor(
         }
     }
 
-    /** Start fresh on upgrade or restore when no interaction timestamp exists for this workout. */
+    private data class Activity(val at: Instant, val timed: Boolean)
+
+    /** Keep the longer window after the timer completes until the person uses the app again. */
     @Synchronized
-    private fun activityFor(session: WorkoutSession, now: Instant): Instant {
+    private fun activityFor(session: WorkoutSession, now: Instant, hasTimer: Boolean): Activity {
         if (storage.getString(SESSION, null) != session.id.toString()) {
             storage.edit {
                 putString(SESSION, session.id.toString())
                 putLong(ACTIVITY, now.toEpochMilli())
+                putBoolean(TIMED, hasTimer)
                 remove(WARNED_AT)
             }
+        } else if (hasTimer && !storage.getBoolean(TIMED, false)) {
+            storage.edit { putBoolean(TIMED, true) }
         }
-        return Instant.ofEpochMilli(storage.getLong(ACTIVITY, now.toEpochMilli()))
+        return Activity(Instant.ofEpochMilli(storage.getLong(ACTIVITY, now.toEpochMilli())), storage.getBoolean(TIMED, false))
     }
 
     private fun stillIdle(id: UUID, cutoff: Instant): Boolean =
@@ -166,32 +187,46 @@ class WorkoutIdleMonitor(
         val marker = anchor.toEpochMilli()
         if (storage.getLong(WARNED_AT, Long.MIN_VALUE) == marker) return
         storage.edit { putLong(WARNED_AT, marker) }
+        postNotification(id, ended = false)
+    }
+
+    private fun notifyTimedClosure(id: UUID) {
+        if (RestAlertVisibility.resumed || !postNotification(id, ended = true)) {
+            mutableTimedWorkoutClosed.value = id
+        }
+    }
+
+    private fun postNotification(id: UUID, ended: Boolean): Boolean {
         if (Build.VERSION.SDK_INT >= 33 && ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS)
-            != PackageManager.PERMISSION_GRANTED) return
-        if (!notificationManager.areNotificationsEnabled()) return
+            != PackageManager.PERMISSION_GRANTED) return false
+        if (!notificationManager.areNotificationsEnabled()) return false
 
         val localized = AppLocales.wrap(context)
         notificationManager.createNotificationChannel(NotificationChannel(CHANNEL,
             localized.getString(R.string.workout_idle_channel), NotificationManager.IMPORTANCE_DEFAULT))
-        val open = PendingIntent.getActivity(context, 7012, WorkoutNotificationIntent.intent(context, id)
-            .putExtra(EXTRA_CONTINUE, true), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
-        val body = localized.getString(R.string.workout_idle_warning)
-        val notification = Notification.Builder(localized, CHANNEL)
+        if (notificationManager.getNotificationChannel(CHANNEL)?.importance == NotificationManager.IMPORTANCE_NONE) return false
+        val notificationId = if (ended) ENDED_NOTIFICATION else WARNING_NOTIFICATION
+        val intent = WorkoutNotificationIntent.intent(context, id)
+        if (!ended) intent.putExtra(EXTRA_CONTINUE, true)
+        val open = PendingIntent.getActivity(context, notificationId, intent,
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
+        val body = localized.getString(if (ended) R.string.workout_idle_timed_closed else R.string.workout_idle_warning)
+        val builder = Notification.Builder(localized, CHANNEL)
             .setSmallIcon(R.drawable.rapid_gym_notification)
-            .setContentTitle(localized.getString(R.string.workout_idle_title))
+            .setContentTitle(localized.getString(if (ended) R.string.workout_idle_closed_title else R.string.workout_idle_title))
             .setContentText(body)
             .setStyle(Notification.BigTextStyle().bigText(body))
             .setContentIntent(open)
-            .addAction(Notification.Action.Builder(null, localized.getString(R.string.workout_idle_continue), open).build())
             .setVisibility(Notification.VISIBILITY_PRIVATE)
             .setAutoCancel(true)
-            .build()
-        notificationManager.notify(NOTIFICATION, notification)
+        if (!ended) builder.addAction(Notification.Action.Builder(null, localized.getString(R.string.workout_idle_continue), open).build())
+        notificationManager.notify(notificationId, builder.build())
+        return true
     }
 
     private fun clearWarning() {
         mutableWarning.value = null
-        notificationManager.cancel(NOTIFICATION)
+        notificationManager.cancel(WARNING_NOTIFICATION)
     }
 
     private fun arm(at: Instant?) {
@@ -214,10 +249,13 @@ class WorkoutIdleMonitor(
         const val EXTRA_CONTINUE = "workout_idle_continue"
         private const val SESSION = "session"
         private const val ACTIVITY = "last_interaction"
+        private const val TIMED = "timed_workout"
         private const val WARNED_AT = "warned_at"
         private const val CHANNEL = "workout_idle"
-        private const val NOTIFICATION = 7012
+        private const val WARNING_NOTIFICATION = 7012
+        private const val ENDED_NOTIFICATION = 7013
         private val WARN_AFTER = Duration.ofMinutes(15)
         private val FINISH_AFTER = Duration.ofMinutes(30)
+        private val TIMED_FINISH_AFTER = Duration.ofHours(2)
     }
 }

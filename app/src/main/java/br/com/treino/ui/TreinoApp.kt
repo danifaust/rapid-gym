@@ -65,6 +65,13 @@ fun TreinoApp(container: AppContainer, notificationRequest: br.com.treino.data.t
         val snackbar = remember { SnackbarHostState() }
         val messageText = message?.let { stringResource(it) }
         LaunchedEffect(messageText) { if (messageText != null) { snackbar.showSnackbar(messageText); message = null } }
+        val timedWorkoutClosed by container.workoutIdle.timedWorkoutClosed.collectAsStateWithLifecycle()
+        val timedClosedMessage = stringResource(R.string.workout_idle_timed_closed)
+        LaunchedEffect(timedWorkoutClosed) {
+            val id = timedWorkoutClosed ?: return@LaunchedEffect
+            snackbar.showSnackbar(timedClosedMessage)
+            container.workoutIdle.acknowledgeTimedClosure(id)
+        }
         val nav = rememberNavController()
         val entry by nav.currentBackStackEntryAsState()
         val destinations = listOf(
